@@ -1,8 +1,8 @@
 name: Media check
 
-# Every pull request that adds or changes media is checked for a hard-edged box behind the words
-# (tools/check_media.py): the Reel of 11 Nov 2026 went out with one. The hub feed won't merge a pull request
-# whose check failed. Run it by hand from Actions to check everything still waiting to be posted.
+# Every pull request that adds or changes media is checked by tools/check_media.py for a hard-edged box behind
+# the words (the Reel of 11 Nov 2026 went out with one) and for Reels whose sound is silent (23, 25 and 27 Nov
+# 2026 went out silent). The hub feed won't merge a pull request whose check failed. Run it by hand from Actions to check everything still waiting to be posted.
 
 on:
   pull_request:
