@@ -73,15 +73,19 @@ function tokens(text) {
 // times for each word: explicit `at`, or spread evenly between `from` and `to`
 function wordTimes(line, n) {
   if (Array.isArray(line.at)) { const a = line.at.slice(); while (a.length < n) a.push(a[a.length - 1] + .12); return a; }
-  const from = line.from ?? 0, to = line.to ?? from + .14 * n;
-  return Array.from({ length: n }, (_, i) => n === 1 ? from : lerp(from, to, i / (n - 1)));
+  // lead: the first words are there from the start (so a line is always on screen), the rest build in
+  const lead = Math.min(line.lead ?? 0, n), m = n - lead;
+  const from = line.from ?? 0, to = line.to ?? from + .14 * m;
+  return Array.from({ length: n }, (_, i) => i < lead ? -1 : (m === 1 ? from : lerp(from, to, (i - lead) / (m - 1))));
 }
 function wordsHTML(text, cls = '') {
   return tokens(text).map((w, i) => (w.bold ? `<strong class="w ${cls}" data-i="${i}">` : `<span class="w ${cls}" data-i="${i}">`) + esc(w.t) + (w.bold ? '</strong>' : '</span>')).join('<span class="w sp"> </span>');
 }
 // appear: fade up over .3 s
 function wordStyle(t, at) {
-  const k = easeOut(prog(t, at, at + .32));
+  let k = easeOut(prog(t, at, at + .32));
+  // looping slides: the words that built in leave again just before the loop, the lead words stay
+  if (SPEC.loop && SPEC.fadeAtLoop && at >= 0) k *= 1 - easeInOut(prog(t, SPEC.duration - .45, SPEC.duration));
   return `opacity:${k.toFixed(3)};transform:translateY(${((1 - k) * 22).toFixed(1)}px)`;
 }
 
@@ -368,14 +372,16 @@ function frameAt(t) {
     if (t < start || t > end) op = 0;
     else {
       if (b.fadeIn !== false && start > 0) op = Math.min(op, easeOut(prog(t, start, start + .35)));
-      if (end < SPEC.duration) { const k = prog(t, end - .4, end); op = Math.min(op, 1 - easeInOut(k)); dy = -16 * easeInOut(k); }
-      if (P && SPEC.fadeAtLoop) { const k = prog(t, P - .5, P); op = Math.min(op, 1 - easeInOut(k)); }
+      if (end < SPEC.duration) { const k = prog(t, end - .25, end); op = Math.min(op, 1 - easeInOut(k)); dy = -16 * easeInOut(k); }
     }
     el.style.opacity = op.toFixed(3); el.style.transform = `translateY(${dy.toFixed(1)}px)`;
     if (op === 0) return;
     const lab = el.querySelector('.label');
     if (lab) { const k = b.labelAt != null ? easeOut(prog(t, b.labelAt, b.labelAt + .4)) : 1; lab.style.opacity = k; }
-    if (b.main) { const ws = el.querySelectorAll('.mw'); const at = wordTimes(b.main, ws.length); ws.forEach((w, i) => w.style.cssText = wordStyle(t, at[i])); }
+    if (b.main) {
+      const ws = el.querySelectorAll('.mw'), at = wordTimes(b.main, ws.length);
+      // a line is always on screen: the first three words of a section arrive with it, even ahead of the voice
+      for (let i = 0; i < Math.min(3, at.length); i++) at[i] = Math.min(at[i], start + .02 + .07 * i); ws.forEach((w, i) => w.style.cssText = wordStyle(t, at[i])); }
     if (b.en) {
       const ws = el.querySelectorAll('.ew'); const at = wordTimes(b.en, ws.length); ws.forEach((w, i) => w.style.cssText = wordStyle(t, at[i]));
       const l = el.querySelector('.ew-lab'); if (l) l.style.cssText = wordStyle(t, at[0] - .12);
@@ -393,7 +399,22 @@ function frameAt(t) {
     if (svg) { const D = Object.assign({}, L.dia, b.diagram.box || {}); svg.innerHTML = DIAGRAMS[b.diagram.type](t, b.diagram, D.w, D.h, P); }
   });
 }
-window.build = build; window.frameAt = frameAt;
+// how many words of a line (main, English, list, note) are readable at time t: the renderer's empty-frame check
+function wordsOnScreen(t) {
+  frameAt(t);
+  let n = 0;
+  document.querySelectorAll('.beat').forEach(el => {
+    const bo = parseFloat(el.style.opacity || '1'); if (bo < .35) return;
+    el.querySelectorAll('.mw, .ew, .nw').forEach(w => {
+      const o = parseFloat(w.style.opacity === '' ? '1' : w.style.opacity) * bo; if (o >= .35) n++;
+    });
+    el.querySelectorAll('.item').forEach(it => {
+      const o = parseFloat(it.style.opacity === '' ? '1' : it.style.opacity) * bo; if (o >= .35) n += it.querySelectorAll('.itxt .w:not(.sp)').length;
+    });
+  });
+  return n;
+}
+window.build = build; window.frameAt = frameAt; window.wordsOnScreen = wordsOnScreen;
 </script>
 </body>
 </html>

@@ -4,14 +4,13 @@
  "duration": 44.5,
  "voiceover": {
   "from": "docs/media/2027-01-11-1930-reel-v2.mp4",
-  "until": 29.0,
-  "fade": 0.9
+  "until": 29.6,
+  "fade": 1.0
  },
  "chimes": [
-  16.3,
-  30.0,
-  34.0,
-  38.0
+  29.1,
+  33.2,
+  37.3
  ],
  "stills": [
   {
@@ -37,14 +36,14 @@
    "end": 10.4,
    "num": "01",
    "label": "A question",
-   "labelAt": 0.4,
+   "labelAt": 0.0,
    "main": {
     "text": "When it really matters, which language do you *reach* for?",
     "at": [
-     0.9,
-     1.22,
-     1.58,
-     1.86,
+     0.0,
+     0.2,
+     0.45,
+     0.7,
      7.74,
      8.0,
      8.46,
@@ -79,9 +78,9 @@
    "main": {
     "text": "In emotional moments, people return to their *first* language.",
     "at": [
-     12.94,
-     13.1,
-     13.52,
+     10.42,
+     10.55,
+     10.7,
      14.8,
      15.1,
      15.58,
@@ -107,10 +106,10 @@
    "main": {
     "text": "For couples with two first languages, it's one of the *quietest* questions.",
     "at": [
-     17.82,
-     18.34,
-     18.7,
-     19.08,
+     17.35,
+     17.55,
+     17.75,
+     17.95,
      19.34,
      19.56,
      20.42,
@@ -156,22 +155,22 @@
     "items": [
      {
       "text": "Ask which language they *count* in.",
-      "at": 30.0
+      "at": 29.1
      },
      {
       "text": "Learn how they say sorry at *home*.",
-      "at": 34.0
+      "at": 33.2
      },
      {
       "text": "When it matters, let them *choose* the language.",
-      "at": 38.0
+      "at": 37.3
      }
     ],
-    "allAt": 41.5
+    "allAt": 41.0
    },
    "foot": {
     "text": "Every culture starts with a conversation",
-    "at": 41.5
+    "at": 41.0
    }
   }
  ],

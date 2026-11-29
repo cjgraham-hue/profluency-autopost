@@ -19,7 +19,7 @@ python3 tools/explainer/make.py tools/explainer/specs/2027-01-11-explainer.json 
 python3 tools/check_media.py work/explainer/2027-01-11-1930-reel-explainer.mp4
 ```
 
-A 45 second Reel takes about two minutes. Add `--only-stills` to `render.mjs` to see the listed stills in a second while you lay out a spec.
+A 45 second Reel takes about two minutes. `render.mjs` first counts the frames with fewer than three readable words and stops (exit 3) if any gap lasts more than 0.4 s, so there's always a line on screen. Then check the voice with `python3 tools/check_voice.py --deep <file>` (needs faster-whisper and librosa) and listen to it. Add `--only-stills` to `render.mjs` to see the listed stills in a second while you lay out a spec.
 
 ## A Reel spec
 
@@ -44,7 +44,9 @@ A 45 second Reel takes about two minutes. Add `--only-stills` to `render.mjs` to
 
 - `*word*` is the one bold word (Carlito 700).
 - `at` gives each word's time in seconds. Take them from the voiceover: the pilots used faster-whisper's word timestamps, run locally (`pip install faster-whisper`, model `small`), which costs nothing. Without `at`, `from` and `to` spread the words evenly.
-- A beat with no `end` runs to the end. Beats lift and fade over 0.4 s into the next.
+- A beat with no `end` runs to the end. Beats lift and fade over 0.25 s into the next, and each section's first three words arrive with it, even ahead of the voice.
+- `lead` (carousel slides) is how many words are there from frame 0. The rest build in from `from` to `to`.
+- `chimes` go only where nobody is speaking.
 
 ## A carousel spec
 

@@ -29,9 +29,26 @@ function ffmpeg(args) {
 }
 async function write(stream, buf) { if (!stream.write(buf)) await new Promise(r => stream.once('drain', r)); }
 
+// Every frame should carry a readable line (Cameron, 29 Nov 2026: about a third of the first pilot's frames were
+// nearly empty cream). Allowed: the quick swap between two sections, up to MAX_GAP seconds.
+const MAX_GAP = 0.4, MIN_WORDS = 3;   // a line: at least three readable words
+const problems = [];
+async function checkText(page, s, name) {
+  const n = Math.round(s.duration * fps);
+  let empty = 0, run = 0, worst = 0, worstAt = 0;
+  for (let i = 0; i < n; i++) {
+    const w = await page.evaluate(t => window.wordsOnScreen(t), i / fps);
+    if (w < MIN_WORDS) { empty++; run++; if (run > worst) { worst = run; worstAt = (i - run + 1) / fps; } } else run = 0;
+  }
+  const line = `${name}: ${(100 * empty / n).toFixed(1)}% of frames with fewer than 3 words, longest gap ${(worst / fps).toFixed(2)} s at ${worstAt.toFixed(2)} s`;
+  console.log('  text check ' + line);
+  if (worst / fps > MAX_GAP) problems.push(line);
+}
+
 async function renderOne(page, s, videoOut, stills, silentTrack) {
   const ok = await page.evaluate(sp => window.build(sp), s);
   if (!ok) throw new Error('build failed');
+  await checkText(page, s, path.basename(videoOut || s.id || 'spec'));
   const W = s.format === 'reel' ? 1080 : 1080, H = s.format === 'reel' ? 1920 : 1350;
   for (const st of stills || []) {
     await page.evaluate(t => window.frameAt(t), st.t);
@@ -67,3 +84,4 @@ if (spec.kind === 'carousel') {
   await renderOne(page, Object.assign({ format: 'reel' }, spec), path.join(outDir, `${spec.id}-picture.mp4`), spec.stills, false);
 }
 await browser.close();
+if (problems.length) { console.error('Frames without a line of text:\n  ' + problems.join('\n  ')); process.exit(3); }
