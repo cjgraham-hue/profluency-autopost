@@ -35,7 +35,7 @@ READ_EVERY = dt.timedelta(minutes=110)   # a full Instagram read at most this of
 # so anything touching publish.py, tools/ or workflows has to be reviewed and merged on GitHub.
 SAFE_FILES = re.compile(r'^(schedule\.json|posted\.json|token-status\.json|platforms/[^/]+\.json|docs/.+|[^/]+\.md)$')
 COMMENT_DAYS = 60          # comments on posts from the last 60 days
-INSIGHT_POSTS = 20         # posts whose reach and saves are refreshed each run
+INSIGHT_POSTS = 60         # posts whose reach and saves are refreshed each run (all of those fetched)
 
 
 def setting(name, required=True):
@@ -242,7 +242,7 @@ def instagram(previous):
         series.append({'date': today, 'value': me['followers_count']})
     out['followers_series'] = series
 
-    media = ig(f"{setting('IG_USER_ID')}/media", fields='id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit=40).get('data', [])
+    media = ig(f"{setting('IG_USER_ID')}/media", fields='id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit=60).get('data', [])
     posts = []
     for m in media:
         kind = 'reel' if m.get('media_product_type') == 'REELS' else 'carousel' if m.get('media_type') == 'CAROUSEL_ALBUM' else 'post'
