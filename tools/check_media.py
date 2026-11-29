@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks Reels, stories and covers for a hard-edged box behind the words.
+"""Checks Reels, stories and covers for a hard-edged box behind the words, and Reels for silent sound.
 
 The Reel of 11 Nov 2026 went out with a translucent dark rectangle behind its words: the 4:5 grid crop
 (rows 285 to 1635) was darkened and the strips above and below it weren't, so two straight lines crossed the
@@ -11,6 +11,10 @@ What it looks for:
           of the video while the picture on both sides of it moves (a fixed overlay over moving footage);
   stills  9:16 pictures (covers, story images) whose 4:5 crop is darker or lighter than the strips above and
           below it, with picture detail on both sides of each edge (so a deliberate flat colour panel passes).
+  sound   every Reel (a video with "reel" in its name) must have an audio track you can hear. The Reels of 23, 25
+          and 27 Nov 2026 went out with an AAC track of pure digital silence, so the file looked fine but played
+          nothing. A Reel fails with no audio track, a peak below -50 dBFS or a loudness below -40 LUFS (the Reel
+          rule is about -16 LUFS). Stories keep their silent track (Instagram's API expects one), so they pass.
 
 usage:
   python3 tools/check_media.py FILE...          check these files (.mp4, .jpg, .png)
@@ -142,10 +146,41 @@ def check_still(path):
     return []
 
 
+SILENT_PEAK_DB = -50.0     # loudest sample, dBFS
+SILENT_LUFS = -40.0        # integrated loudness
+
+
+def check_sound(path):
+    probe = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index',
+                            '-of', 'csv=p=0', path], capture_output=True, text=True, check=True)
+    if not probe.stdout.strip():
+        return ['it has no audio track, so the Reel plays in silence']
+    r = subprocess.run(['ffmpeg', '-nostdin', '-nostats', '-i', path, '-map', '0:a:0', '-af', 'volumedetect,ebur128',
+                        '-f', 'null', '-'], capture_output=True, text=True)
+    peak = loud = None
+    for line in r.stderr.splitlines():
+        line = line.strip()
+        if line.startswith('[Parsed_volumedetect') and 'max_volume:' in line:
+            peak = float(line.split('max_volume:')[1].split()[0])
+        if line.startswith('I:') and 'LUFS' in line:
+            v = line.split()[1]
+            loud = float('-inf') if v == '-inf' else float(v)
+    if peak is None or loud is None:
+        return ['its sound could not be measured']
+    if peak < SILENT_PEAK_DB or loud < SILENT_LUFS:
+        return [f'its sound is silent (peak {peak:.1f} dBFS, loudness {loud:.1f} LUFS); a Reel needs its voiceover '
+                f'or sound bed, at about -16 LUFS']
+    return []
+
+
+def is_reel(path):
+    return 'reel' in os.path.basename(path).lower()
+
+
 def check(path):
     ext = os.path.splitext(path)[1].lower()
     if ext in ('.mp4', '.mov', '.m4v'):
-        return check_video(path)
+        return check_video(path) + (check_sound(path) if is_reel(path) else [])
     if ext in ('.jpg', '.jpeg', '.png'):
         return check_still(path)
     return []
@@ -195,8 +230,8 @@ def main(argv):
         for p in problems:
             print(f'✗  {os.path.basename(path)}: {p}')
         bad += bool(problems)
-    print(f'{len(files)} files checked, {bad} with a box behind the words.' if bad
-          else f'{len(files)} files checked, no boxes behind the words.')
+    print(f'{len(files)} files checked, {bad} flagged (a box behind the words, or a silent Reel).' if bad
+          else f'{len(files)} files checked, no boxes behind the words and no silent Reels.')
     return 1 if bad else 0
 
 
