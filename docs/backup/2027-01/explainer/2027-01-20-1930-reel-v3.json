@@ -1,0 +1,217 @@
+{
+ "id": "2027-01-20-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 37.5,
+ "voiceover": {
+  "from": "docs/media/2027-01-20-1930-reel-v2.mp4",
+  "until": 23.0,
+  "fade": 0.8
+ },
+ "chimes": [
+  24.3,
+  28.5,
+  32.7
+ ],
+ "stills": [
+  {
+   "t": 6.5,
+   "name": "2027-01-20-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 11.5,
+   "name": "2027-01-20-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 22.8,
+   "name": "2027-01-20-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 37.0,
+   "name": "2027-01-20-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 6.9,
+   "num": "01",
+   "label": "La pregunta · The question",
+   "labelAt": 0.0,
+   "mainSize": 70,
+   "main": {
+    "text": "Hay una pregunta que casi todo el mundo hace cuando alguien *nuevo* llega a la mesa.",
+    "from": 0.0,
+    "to": 4.2
+   },
+   "en": {
+    "text": "There's a question almost everyone asks when someone new arrives at the table.",
+    "at": [
+     0.87,
+     1.36,
+     1.48,
+     1.84,
+     2.14,
+     2.8,
+     3.38,
+     4.08,
+     4.44,
+     4.74,
+     5.32,
+     5.58,
+     5.66
+    ]
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.4,
+    "arrive": 4.5,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 6.9,
+   "end": 15.9,
+   "num": "02",
+   "label": "La de siempre · The usual one",
+   "main": {
+    "text": "¿De dónde *eres*?",
+    "at": [
+     6.95,
+     7.1,
+     7.3
+    ]
+   },
+   "en": {
+    "text": "Where are you from?",
+    "at": [
+     8.26,
+     8.46,
+     8.54,
+     8.64
+    ]
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 7.2,
+    "keys": [
+     {
+      "at": 9.9,
+      "open": 0.55,
+      "dur": 0.9
+     },
+     {
+      "at": 12.2,
+      "open": 0,
+      "dur": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "start": 15.9,
+   "end": 19.2,
+   "num": "03",
+   "label": "La que abre · The one that opens",
+   "main": {
+    "text": "Una sola pregunta cambia todo el *ambiente*.",
+    "at": [
+     15.95,
+     16.1,
+     16.3,
+     17.0,
+     17.5,
+     17.7,
+     17.9
+    ]
+   },
+   "en": {
+    "text": "One question changes the whole room.",
+    "at": [
+     16.46,
+     16.82,
+     17.24,
+     17.8,
+     18.14,
+     18.34
+    ]
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "connect": 17.24,
+    "seats": 5
+   }
+  },
+  {
+   "start": 19.2,
+   "end": 24.2,
+   "num": "03",
+   "label": "La que abre · The one that opens",
+   "fadeIn": true,
+   "main": {
+    "text": "¿Qué te *trajo* aquí?",
+    "at": [
+     19.22,
+     19.32,
+     19.45,
+     20.2
+    ]
+   },
+   "en": {
+    "text": "What brought you here?",
+    "at": [
+     21.14,
+     21.34,
+     21.56,
+     21.8
+    ]
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 18.0,
+    "keys": [
+     {
+      "at": 20.1,
+      "open": 1,
+      "dur": 1.3
+     }
+    ]
+   }
+  },
+  {
+   "start": 24.2,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "¿Qué echas de *menos* de tu tierra?",
+      "en": "What do you miss from home?",
+      "at": 24.3
+     },
+     {
+      "text": "¿Cómo es un domingo en tu *casa*?",
+      "en": "What's a Sunday like at your house?",
+      "at": 28.5
+     },
+     {
+      "text": "¿Qué plato de allí tengo que *probar*?",
+      "en": "Which dish from there do I have to try?",
+      "at": 32.7
+     }
+    ],
+    "allAt": 35.0
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 35.0
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

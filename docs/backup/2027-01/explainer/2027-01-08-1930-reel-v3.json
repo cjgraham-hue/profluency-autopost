@@ -1,0 +1,166 @@
+{
+ "id": "2027-01-08-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 37.7,
+ "voiceover": {
+  "from": "docs/media/2027-01-08-1930-reel-v2.mp4",
+  "until": 24.26,
+  "fade": 0.9
+ },
+ "chimes": [
+  24.16,
+  28.26,
+  32.36
+ ],
+ "stills": [
+  {
+   "t": 4.74,
+   "name": "2027-01-08-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 12.52,
+   "name": "2027-01-08-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 23.66,
+   "name": "2027-01-08-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 37.2,
+   "name": "2027-01-08-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 5.14,
+   "num": "01",
+   "label": "La familia · The family",
+   "labelAt": 0.0,
+   "mainSize": 70,
+   "main": {
+    "text": "Conocer a la familia de tu pareja por primera vez ya es *mucho*.",
+    "from": 0.68,
+    "to": 4.32
+   },
+   "en": {
+    "text": "Meeting a partner’s family for the first time is already a lot.",
+    "from": 1.03,
+    "to": 4.64
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 0.5,
+    "keys": []
+   }
+  },
+  {
+   "start": 5.14,
+   "end": 12.92,
+   "num": "02",
+   "label": "Los nervios · The nerves",
+   "mainSize": 70,
+   "main": {
+    "text": "Añade otro idioma y ya no puedes tirar del *humor* de siempre.",
+    "from": 5.22,
+    "to": 11.64
+   },
+   "en": {
+    "text": "Add a language gap and you can’t fall back on the humour you know works.",
+    "from": 5.57,
+    "to": 12.14
+   },
+   "diagram": {
+    "type": "table",
+    "start": 5.22,
+    "arrive": 9.4,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 12.92,
+   "end": 20.26,
+   "num": "03",
+   "label": "La sobremesa · The long dinner",
+   "mainSize": 66,
+   "main": {
+    "text": "En España la *sobremesa* es larga, y las pausas solo te pesan a ti.",
+    "from": 13.0,
+    "to": 18.96
+   },
+   "en": {
+    "text": "In Spain the dinner is long, and the pauses that feel like silence to you feel like nothing to everyone else.",
+    "from": 13.35,
+    "to": 19.22
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "talk": true,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 20.26,
+   "end": 24.06,
+   "num": "03",
+   "label": "La sobremesa · The long dinner",
+   "fadeIn": true,
+   "main": {
+    "text": "Dejarte llevar por ese *ritmo* también es una forma de pertenecer.",
+    "from": 20.34,
+    "to": 23.0
+   },
+   "en": {
+    "text": "Sitting inside that rhythm can be its own kind of belonging.",
+    "from": 20.69,
+    "to": 23.36
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "talk": true,
+    "seats": 5,
+    "connect": 20.58,
+    "below": 40
+   }
+  },
+  {
+   "start": 24.06,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "Pregunta por las fotos que hay en la *pared*.",
+      "en": "Ask about the photos on the walls.",
+      "at": 24.16
+     },
+     {
+      "text": "Ofrécete a *ayudar* a recoger la mesa.",
+      "en": "Offer to help clear the table.",
+      "at": 28.26
+     },
+     {
+      "text": "En la sobremesa, escucha y no rellenes cada *silencio*.",
+      "en": "At the long dinner, let the silences be.",
+      "at": 32.36
+     }
+    ],
+    "allAt": 34.66
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 34.66
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

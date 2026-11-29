@@ -1,0 +1,181 @@
+{
+ "id": "2027-01-29-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 31.7,
+ "voiceover": {
+  "from": "docs/media/2027-01-29-1930-reel-v2.mp4",
+  "until": 18.3,
+  "fade": 0.9
+ },
+ "chimes": [
+  18.2,
+  22.3,
+  26.4
+ ],
+ "stills": [
+  {
+   "t": 4.78,
+   "name": "2027-01-29-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 10.68,
+   "name": "2027-01-29-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 17.7,
+   "name": "2027-01-29-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 31.2,
+   "name": "2027-01-29-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 5.18,
+   "num": "01",
+   "label": "Una palabra · A word",
+   "labelAt": 0.0,
+   "main": {
+    "text": "El español tiene una palabra para esta *hora*.",
+    "from": 2.62,
+    "to": 4.28
+   },
+   "en": {
+    "text": "Spanish has a word for this hour.",
+    "from": 2.97,
+    "to": 4.6
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "MADRUGADA",
+      "at": 5.26
+     }
+    ]
+   }
+  },
+  {
+   "start": 5.18,
+   "end": 11.08,
+   "num": "02",
+   "label": "La idea · The idea",
+   "mainSize": 70,
+   "main": {
+    "text": "*Madrugada*: cuando todos ya se han ido a casa y aún falta para que todo vuelva a empezar.",
+    "from": 5.26,
+    "to": 10.0
+   },
+   "en": {
+    "text": "After everyone has gone home, and before everything begins again.",
+    "from": 5.61,
+    "to": 10.38
+   },
+   "diagram": {
+    "type": "doors",
+    "draw": 5.26,
+    "leave": 6.8,
+    "arrive": 7.9,
+    "a": "CASA",
+    "b": "LA CALLE"
+   }
+  },
+  {
+   "start": 11.08,
+   "end": 15.88,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "mainSize": 70,
+   "main": {
+    "text": "El inglés lo llama «the small hours». Se parece, pero no del *todo*.",
+    "from": 11.16,
+    "to": 14.72
+   },
+   "en": {
+    "text": "English calls it the small hours. It’s close, but not quite.",
+    "from": 11.51,
+    "to": 15.02
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "MEDIANOCHE",
+      "at": 11.56
+     },
+     {
+      "text": "AMANECER",
+      "at": 12.48
+     }
+    ],
+    "rise": "MADRUGADA"
+   }
+  },
+  {
+   "start": 15.88,
+   "end": 18.1,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "fadeIn": true,
+   "main": {
+    "text": "¿Cómo se dice en tu *idioma*?",
+    "from": 15.96,
+    "to": 17.18
+   },
+   "en": {
+    "text": "What do you call it where you are?",
+    "from": 16.31,
+    "to": 17.4
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "MEDIANOCHE",
+      "at": -5
+     },
+     {
+      "text": "AMANECER",
+      "at": -5
+     }
+    ],
+    "rise": "MADRUGADA"
+   }
+  },
+  {
+   "start": 18.1,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "Nos quedamos hablando hasta la *madrugada*.",
+      "en": "We stayed up talking until the small hours.",
+      "at": 18.2
+     },
+     {
+      "text": "Me desvelé de *madrugada*.",
+      "en": "I lay awake in the small hours.",
+      "at": 22.3
+     },
+     {
+      "text": "¿Qué haces sin dormir a estas *horas*?",
+      "en": "What are you doing awake at this hour?",
+      "at": 26.4
+     }
+    ],
+    "allAt": 28.7
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 28.7
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

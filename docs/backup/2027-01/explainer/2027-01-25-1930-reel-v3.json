@@ -1,0 +1,174 @@
+{
+ "id": "2027-01-25-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 37.7,
+ "voiceover": {
+  "from": "docs/media/2027-01-25-1930-reel-v2.mp4",
+  "until": 24.3,
+  "fade": 0.9
+ },
+ "chimes": [
+  24.2,
+  28.3,
+  32.4
+ ],
+ "stills": [
+  {
+   "t": 6.04,
+   "name": "2027-01-25-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 14.52,
+   "name": "2027-01-25-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 23.7,
+   "name": "2027-01-25-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 37.2,
+   "name": "2027-01-25-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 6.44,
+   "num": "01",
+   "label": "Enero · January",
+   "labelAt": 0.0,
+   "mainSize": 70,
+   "main": {
+    "text": "Después de Reyes, España se calma un poco y enero encuentra su propia *quietud*.",
+    "from": 0.6,
+    "to": 5.36
+   },
+   "en": {
+    "text": "After Reyes, Spain calms down a little and January finds its own quiet.",
+    "from": 0.95,
+    "to": 5.72
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.3,
+    "arrive": -5,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 6.44,
+   "end": 14.92,
+   "num": "02",
+   "label": "Una palabra · A word",
+   "mainSize": 70,
+   "main": {
+    "text": "*Madrugada*: las horas entre la medianoche y el amanecer.",
+    "from": 6.52,
+    "to": 13.78
+   },
+   "en": {
+    "text": "Spanish has a word for the stillest part: madrugada, the hours between midnight and dawn.",
+    "from": 6.87,
+    "to": 14.06
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "MEDIANOCHE",
+      "at": 13.04
+     },
+     {
+      "text": "AMANECER",
+      "at": 13.78
+     }
+    ],
+    "rise": "MADRUGADA"
+   }
+  },
+  {
+   "start": 14.92,
+   "end": 21.4,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "mainSize": 70,
+   "main": {
+    "text": "El inglés lo llama «the small hours». Se parece, pero no es *igual*.",
+    "from": 15.0,
+    "to": 20.24
+   },
+   "en": {
+    "text": "English calls it the small hours. It’s close, but not quite the same.",
+    "from": 15.35,
+    "to": 20.52
+   },
+   "diagram": {
+    "type": "doors",
+    "draw": 15.0,
+    "leave": 18.34,
+    "arrive": 20.24,
+    "a": "MADRUGADA",
+    "b": "SMALL HOURS"
+   }
+  },
+  {
+   "start": 21.4,
+   "end": 24.1,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "fadeIn": true,
+   "main": {
+    "text": "¿Y en tu idioma, cómo se *dice*?",
+    "from": 21.48,
+    "to": 23.16
+   },
+   "en": {
+    "text": "What’s the word for it where you are?",
+    "from": 21.83,
+    "to": 23.4
+   },
+   "diagram": {
+    "type": "doors",
+    "draw": -5,
+    "leave": -5,
+    "arrive": -4.5,
+    "a": "MADRUGADA",
+    "b": "SMALL HOURS"
+   }
+  },
+  {
+   "start": 24.1,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "Llegamos a casa de *madrugada*.",
+      "en": "We got home in the small hours.",
+      "at": 24.2
+     },
+     {
+      "text": "¿Te despertaste de *madrugada*?",
+      "en": "Did you wake up in the small hours?",
+      "at": 28.3
+     },
+     {
+      "text": "Me encanta la ciudad a estas *horas*.",
+      "en": "I love the city at this hour.",
+      "at": 32.4
+     }
+    ],
+    "allAt": 34.7
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 34.7
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

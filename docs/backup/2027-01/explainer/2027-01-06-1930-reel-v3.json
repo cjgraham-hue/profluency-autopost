@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-06-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 37.3,
+ "voiceover": {
+  "from": "docs/media/2027-01-06-1930-reel-v2.mp4",
+  "until": 23.86,
+  "fade": 0.9
+ },
+ "chimes": [
+  23.76,
+  27.86,
+  31.96
+ ],
+ "stills": [
+  {
+   "t": 3.64,
+   "name": "2027-01-06-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 12.64,
+   "name": "2027-01-06-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 23.26,
+   "name": "2027-01-06-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 36.8,
+   "name": "2027-01-06-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 4.04,
+   "num": "01",
+   "label": "Reyes · Three Kings",
+   "labelAt": 0.0,
+   "main": {
+    "text": "Anoche pasaron los *Reyes*.",
+    "from": 0.86,
+    "to": 2.88
+   },
+   "en": {
+    "text": "Last night the Kings came by.",
+    "from": 1.21,
+    "to": 3.2
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "LA NOCHE DE REYES",
+      "at": 1.84
+     }
+    ]
+   }
+  },
+  {
+   "start": 4.04,
+   "end": 13.04,
+   "num": "02",
+   "label": "La noche · The night",
+   "mainSize": 70,
+   "main": {
+    "text": "Pasó la *cabalgata* y los niños dejaron los zapatos junto a la puerta.",
+    "from": 4.12,
+    "to": 11.24
+   },
+   "en": {
+    "text": "The Kings rode through town, and children left their shoes by the door.",
+    "from": 4.47,
+    "to": 11.68
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "LA CABALGATA",
+      "at": 5.74
+     },
+     {
+      "text": "LOS ZAPATOS",
+      "at": 7.96
+     },
+     {
+      "text": "UN POCO DE PAJA",
+      "at": 10.54
+     }
+    ]
+   }
+  },
+  {
+   "start": 13.04,
+   "end": 16.06,
+   "num": "02",
+   "label": "La mañana · The morning",
+   "main": {
+    "text": "Esta mañana, el *roscón* estaba en la mesa.",
+    "from": 13.12,
+    "to": 14.8
+   },
+   "en": {
+    "text": "This morning, the roscón was on the table.",
+    "from": 13.47,
+    "to": 15.14
+   },
+   "diagram": {
+    "type": "table",
+    "start": 13.12,
+    "arrive": -5,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 16.06,
+   "end": 23.66,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "mainSize": 62,
+   "main": {
+    "text": "Si has vivido los Reyes en la familia de otra persona, ya lo sabes: es precioso, y muy *suyo*.",
+    "from": 16.14,
+    "to": 22.64
+   },
+   "en": {
+    "text": "If you’ve spent Reyes with someone else’s family, you know: beautiful, and very much theirs.",
+    "from": 16.49,
+    "to": 22.96
+   },
+   "diagram": {
+    "type": "rooms",
+    "start": 16.14,
+    "room": 21.02,
+    "end": 22.64,
+    "a": "SU FAMILIA",
+    "b": "TÚ"
+   }
+  },
+  {
+   "start": 23.66,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "¿Qué os traían los *Reyes* de pequeños?",
+      "en": "What did the Kings bring you as children?",
+      "at": 23.76
+     },
+     {
+      "text": "¿A quién le ha tocado la *sorpresa*?",
+      "en": "Who found the little figure in the roscón?",
+      "at": 27.86
+     },
+     {
+      "text": "¿Me enseñáis a hacer el *roscón*?",
+      "en": "Will you show me how to make the roscón?",
+      "at": 31.96
+     }
+    ],
+    "allAt": 34.26
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 34.26
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

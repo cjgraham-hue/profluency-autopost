@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-15-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 37.1,
+ "voiceover": {
+  "from": "docs/media/2027-01-15-1930-reel-v2.mp4",
+  "until": 23.74,
+  "fade": 0.9
+ },
+ "chimes": [
+  23.64,
+  27.74,
+  31.84
+ ],
+ "stills": [
+  {
+   "t": 4.74,
+   "name": "2027-01-15-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 10.94,
+   "name": "2027-01-15-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 23.14,
+   "name": "2027-01-15-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 36.6,
+   "name": "2027-01-15-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 5.14,
+   "num": "01",
+   "label": "Un sitio nuevo · A new place",
+   "labelAt": 0.0,
+   "mainSize": 70,
+   "main": {
+    "text": "Quien se ha mudado lejos sabe decir en qué *momento* cambió todo.",
+    "from": 0.25,
+    "to": 4.12
+   },
+   "en": {
+    "text": "Most people who have moved somewhere new can point to the moment it changed.",
+    "from": 0.6,
+    "to": 4.5
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 0.5,
+    "keys": []
+   }
+  },
+  {
+   "start": 5.14,
+   "end": 11.34,
+   "num": "02",
+   "label": "El momento · The moment",
+   "mainSize": 70,
+   "main": {
+    "text": "Ese momento suele ser una *conversación*, a veces con alguien inesperado.",
+    "from": 5.22,
+    "to": 9.78
+   },
+   "en": {
+    "text": "Often it’s a conversation, with someone they hadn’t expected.",
+    "from": 5.57,
+    "to": 10.34
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "EL PISO",
+      "at": 5.66
+     },
+     {
+      "text": "EL TRABAJO",
+      "at": 6.54
+     },
+     {
+      "text": "UNA CONVERSACIÓN",
+      "at": 7.74
+     }
+    ]
+   }
+  },
+  {
+   "start": 11.34,
+   "end": 18.24,
+   "num": "03",
+   "label": "Arraigo · Roots",
+   "mainSize": 70,
+   "main": {
+    "text": "El español tiene una palabra para eso: *arraigo*.",
+    "from": 11.42,
+    "to": 16.82
+   },
+   "en": {
+    "text": "Spanish has a word for this: arraigo, the sense of being rooted somewhere.",
+    "from": 11.77,
+    "to": 17.34
+   },
+   "diagram": {
+    "type": "doors",
+    "draw": 11.42,
+    "leave": 14.4,
+    "arrive": 16.82,
+    "a": "AQUÍ",
+    "b": "ANTES"
+   }
+  },
+  {
+   "start": 18.24,
+   "end": 23.54,
+   "num": "03",
+   "label": "Arraigo · Roots",
+   "fadeIn": true,
+   "mainSize": 70,
+   "main": {
+    "text": "Viene de *raíz*, y el idioma suele ser la raíz que sostiene a las demás.",
+    "from": 18.32,
+    "to": 22.54
+   },
+   "en": {
+    "text": "It comes from raíz, root, and language is often the root that makes the others hold.",
+    "from": 18.67,
+    "to": 22.84
+   },
+   "diagram": {
+    "type": "doors",
+    "draw": -5,
+    "leave": -5,
+    "arrive": -4.5,
+    "a": "AQUÍ",
+    "b": "ANTES"
+   }
+  },
+  {
+   "start": 23.54,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "¿Cuándo empezaste a sentirte de *aquí*?",
+      "en": "When did you start to feel at home here?",
+      "at": 23.64
+     },
+     {
+      "text": "¿Qué conversación te hizo *quedarte*?",
+      "en": "Which conversation made you stay?",
+      "at": 27.74
+     },
+     {
+      "text": "¿Dónde tomas el *café* de siempre?",
+      "en": "Where do you have your usual coffee?",
+      "at": 31.84
+     }
+    ],
+    "allAt": 34.14
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 34.14
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

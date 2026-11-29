@@ -1,0 +1,168 @@
+{
+ "id": "2027-01-27-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 35.9,
+ "voiceover": {
+  "from": "docs/media/2027-01-27-1930-reel-v2.mp4",
+  "until": 22.5,
+  "fade": 0.9
+ },
+ "chimes": [
+  22.4,
+  26.5,
+  30.6
+ ],
+ "stills": [
+  {
+   "t": 4.14,
+   "name": "2027-01-27-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 9.4,
+   "name": "2027-01-27-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 21.9,
+   "name": "2027-01-27-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 35.4,
+   "name": "2027-01-27-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 4.54,
+   "num": "01",
+   "label": "La pregunta · The question",
+   "labelAt": 0.0,
+   "main": {
+    "text": "Hay preguntas que nunca llegamos a *hacer*.",
+    "from": 0.62,
+    "to": 3.46
+   },
+   "en": {
+    "text": "Some questions you never quite get around to asking.",
+    "from": 0.97,
+    "to": 3.74
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 0.5,
+    "keys": []
+   }
+  },
+  {
+   "start": 4.54,
+   "end": 9.8,
+   "num": "02",
+   "label": "El momento · The moment",
+   "mainSize": 70,
+   "main": {
+    "text": "La noche se llenó de cosas, se pasó el momento y luego ya era *tarde*.",
+    "from": 4.62,
+    "to": 8.66
+   },
+   "en": {
+    "text": "The evening was full, the moment passed, and then it was too late.",
+    "from": 4.97,
+    "to": 8.9
+   },
+   "diagram": {
+    "type": "table",
+    "start": 4.62,
+    "arrive": -5,
+    "talk": true,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 9.8,
+   "end": 14.86,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "mainSize": 70,
+   "main": {
+    "text": "Una buena pregunta da *permiso* para decir lo que llevas tiempo queriendo decir.",
+    "from": 9.88,
+    "to": 13.32
+   },
+   "en": {
+    "text": "A good question is permission to say the thing you’ve been waiting to say.",
+    "from": 10.23,
+    "to": 13.62
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 9.88,
+    "keys": [
+     {
+      "at": 10.84,
+      "open": 1,
+      "dur": 1.3
+     }
+    ]
+   }
+  },
+  {
+   "start": 14.86,
+   "end": 22.3,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "fadeIn": true,
+   "main": {
+    "text": "Dime Más: cartas para las conversaciones que *importan*.",
+    "from": 14.94,
+    "to": 20.6
+   },
+   "en": {
+    "text": "Cards for the conversations that matter.",
+    "from": 15.29,
+    "to": 21.6
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "seats": 5,
+    "connect": 16.36,
+    "below": 40
+   }
+  },
+  {
+   "start": 22.3,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "¿Qué te habría gustado preguntar a tus *abuelos*?",
+      "en": "What would you have liked to ask your grandparents?",
+      "at": 22.4
+     },
+     {
+      "text": "¿Qué *decisión* te cambió la vida?",
+      "en": "Which decision changed your life?",
+      "at": 26.5
+     },
+     {
+      "text": "¿Qué no me has contado *todavía*?",
+      "en": "What haven’t you told me yet?",
+      "at": 30.6
+     }
+    ],
+    "allAt": 32.9
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 32.9
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}
