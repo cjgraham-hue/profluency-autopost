@@ -1,0 +1,178 @@
+{
+ "id": "2027-01-11-1930-reel-explainer",
+ "brand": "profluency",
+ "duration": 44.5,
+ "voiceover": {
+  "from": "docs/media/2027-01-11-1930-reel-v2.mp4",
+  "until": 29.6,
+  "fade": 1.0
+ },
+ "chimes": [
+  29.1,
+  33.2,
+  37.3
+ ],
+ "stills": [
+  {
+   "t": 9.9,
+   "name": "2027-01-11-1930-reel-explainer-cover.jpg"
+  },
+  {
+   "t": 16.9,
+   "name": "2027-01-11-1930-reel-explainer-beat2.jpg"
+  },
+  {
+   "t": 28.4,
+   "name": "2027-01-11-1930-reel-explainer-beat3.jpg"
+  },
+  {
+   "t": 44.0,
+   "name": "2027-01-11-1930-reel-explainer-end.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 10.4,
+   "num": "01",
+   "label": "A question",
+   "labelAt": 0.0,
+   "main": {
+    "text": "When it really matters, which language do you *reach* for?",
+    "at": [
+     0.0,
+     0.2,
+     0.45,
+     0.7,
+     7.74,
+     8.0,
+     8.46,
+     8.8,
+     8.9,
+     9.12
+    ]
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "A DIAGNOSIS",
+      "at": 3.1
+     },
+     {
+      "text": "A DISAGREEMENT",
+      "at": 4.45
+     },
+     {
+      "text": "A DECLARATION",
+      "at": 5.9
+     }
+    ]
+   }
+  },
+  {
+   "start": 10.4,
+   "end": 17.3,
+   "num": "02",
+   "label": "The idea",
+   "main": {
+    "text": "In emotional moments, people return to their *first* language.",
+    "at": [
+     10.42,
+     10.55,
+     10.7,
+     14.8,
+     15.1,
+     15.58,
+     15.8,
+     15.98,
+     16.28
+    ]
+   },
+   "diagram": {
+    "type": "doors",
+    "draw": 10.6,
+    "leave": 14.9,
+    "arrive": 16.2,
+    "a": "FIRST LANGUAGE",
+    "b": "SECOND"
+   }
+  },
+  {
+   "start": 17.3,
+   "end": 29.0,
+   "num": "03",
+   "label": "Why it matters",
+   "main": {
+    "text": "For couples with two first languages, it's one of the *quietest* questions.",
+    "at": [
+     17.35,
+     17.55,
+     17.75,
+     17.95,
+     19.34,
+     19.56,
+     20.42,
+     20.74,
+     20.94,
+     21.1,
+     21.28,
+     21.76
+    ]
+   },
+   "diagram": {
+    "type": "rooms",
+    "start": 17.6,
+    "room": 26.0,
+    "end": 28.6,
+    "a": "YOURS",
+    "b": "THEIRS"
+   },
+   "note": {
+    "text": "A room you're still finding a way into.",
+    "at": [
+     26.1,
+     26.3,
+     26.52,
+     26.84,
+     27.06,
+     27.42,
+     27.66,
+     27.82
+    ],
+    "top": 1236,
+    "size": 38
+   }
+  },
+  {
+   "start": 29.0,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Ask which language they *count* in.",
+      "at": 29.1
+     },
+     {
+      "text": "Learn how they say sorry at *home*.",
+      "at": 33.2
+     },
+     {
+      "text": "When it matters, let them *choose* the language.",
+      "at": 37.3
+     }
+    ],
+    "allAt": 41.0
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 41.0
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}
