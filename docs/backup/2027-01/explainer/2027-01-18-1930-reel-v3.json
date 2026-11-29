@@ -1,0 +1,152 @@
+{
+ "id": "2027-01-18-1930-reel-v3",
+ "brand": "dimemas",
+ "duration": 30.6,
+ "voiceover": {
+  "from": "docs/media/2027-01-18-1930-reel-v2.mp4",
+  "until": 19.9,
+  "fade": 1.6
+ },
+ "chimes": [
+  17.1,
+  21.2,
+  25.3
+ ],
+ "stills": [
+  {
+   "t": 5.9,
+   "name": "2027-01-18-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 11.1,
+   "name": "2027-01-18-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 16.6,
+   "name": "2027-01-18-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 30.1,
+   "name": "2027-01-18-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 6.3,
+   "num": "01",
+   "label": "Una palabra · A word",
+   "labelAt": 0.0,
+   "mainSize": 70,
+   "main": {
+    "text": "Hay palabras que solo se entienden cuando las *oyes*.",
+    "from": 0.3,
+    "to": 2.6
+   },
+   "en": {
+    "text": "Some words only make sense when you hear them in the room.",
+    "from": 2.4,
+    "to": 4.6
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.3,
+    "arrive": -5,
+    "talk": true,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 6.3,
+   "end": 11.5,
+   "num": "02",
+   "label": "Tranquilo · Calm",
+   "main": {
+    "text": "*Tranquilo*, tranquilo.",
+    "from": 6.42,
+    "to": 7.82
+   },
+   "en": {
+    "text": "Somewhere between calm down, it’s fine and no rush.",
+    "from": 6.5,
+    "to": 8.8
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "CALMA",
+      "at": 8.3
+     },
+     {
+      "text": "NO PASA NADA",
+      "at": 8.9
+     },
+     {
+      "text": "SIN PRISA",
+      "at": 9.6
+     }
+    ]
+   }
+  },
+  {
+   "start": 11.5,
+   "end": 17.0,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "mainSize": 70,
+   "main": {
+    "text": "Dicho en voz baja, *tranquilo* calma la mesa entera.",
+    "from": 11.6,
+    "to": 13.4
+   },
+   "en": {
+    "text": "Said quietly, tranquilo settles the whole table.",
+    "from": 13.3,
+    "to": 15.2
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "seats": 5,
+    "connect": 13.0,
+    "below": 40
+   }
+  },
+  {
+   "start": 17.0,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "*Tranquilo*, no pasa nada.",
+      "en": "Don’t worry, it’s fine.",
+      "at": 17.1
+     },
+     {
+      "text": "Tranquila, que hay *tiempo*.",
+      "en": "Relax, there’s time.",
+      "at": 21.2
+     },
+     {
+      "text": "Vamos *tranquilos*.",
+      "en": "Let’s take it easy.",
+      "at": 25.3
+     }
+    ],
+    "allAt": 27.6
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 27.6
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

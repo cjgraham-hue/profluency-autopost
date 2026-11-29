@@ -79,7 +79,7 @@ function wordTimes(line, n) {
   return Array.from({ length: n }, (_, i) => i < lead ? -1 : (m === 1 ? from : lerp(from, to, (i - lead) / (m - 1))));
 }
 function wordsHTML(text, cls = '') {
-  return tokens(text).map((w, i) => (w.bold ? `<strong class="w ${cls}" data-i="${i}">` : `<span class="w ${cls}" data-i="${i}">`) + esc(w.t) + (w.bold ? '</strong>' : '</span>')).join('<span class="w sp"> </span>');
+  return tokens(text).map((w, i) => (w.bold ? `<strong class="w ${cls}" data-i="${i}">` : `<span class="w ${cls}" data-i="${i}">`) + esc(w.t) + (w.bold ? '</strong>' : '</span>')).join(' ');   // a plain space, so a wrapped line never starts with one
 }
 // appear: fade up over .3 s
 function wordStyle(t, at) {

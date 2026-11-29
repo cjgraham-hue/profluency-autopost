@@ -1,0 +1,123 @@
+{
+ "id": "2027-01-04-1930-reel-v3",
+ "brand": "profluency",
+ "duration": 32.1,
+ "voiceover": {
+  "from": "docs/media/2027-01-04-1930-reel-v2.mp4",
+  "until": 18.68,
+  "fade": 0.9
+ },
+ "chimes": [
+  18.58,
+  22.68,
+  26.78
+ ],
+ "stills": [
+  {
+   "t": 7.62,
+   "name": "2027-01-04-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 14.0,
+   "name": "2027-01-04-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 18.08,
+   "name": "2027-01-04-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 31.6,
+   "name": "2027-01-04-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 8.02,
+   "num": "01",
+   "label": "Thin talk",
+   "labelAt": 0.0,
+   "main": {
+    "text": "You understand everything being said, and something still stays out of *reach*.",
+    "from": 0.9,
+    "to": 7.06
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.3,
+    "arrive": 0.3,
+    "talk": true,
+    "apart": true,
+    "seats": 5
+   }
+  },
+  {
+   "start": 8.02,
+   "end": 14.4,
+   "num": "02",
+   "label": "The idea",
+   "main": {
+    "text": "*Cháchara*: the light noise that fills a room before anyone says anything real.",
+    "from": 8.1,
+    "to": 13.1
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "talk": true,
+    "apart": true,
+    "seats": 5
+   }
+  },
+  {
+   "start": 14.4,
+   "end": 18.48,
+   "num": "03",
+   "label": "Why it matters",
+   "main": {
+    "text": "All it takes is one question that asks a little *more*.",
+    "from": 14.48,
+    "to": 17.46
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "talk": true,
+    "seats": 5,
+    "connect": 15.56
+   }
+  },
+  {
+   "start": 18.48,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Ask how they know the *host*.",
+      "at": 18.58
+     },
+     {
+      "text": "Swap “How are you?” for “What’s been good this *week*?”",
+      "at": 22.68
+     },
+     {
+      "text": "When they answer, ask one *more*.",
+      "at": 26.78
+     }
+    ],
+    "allAt": 29.08
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 29.08
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

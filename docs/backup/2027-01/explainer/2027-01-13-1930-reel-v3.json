@@ -1,0 +1,148 @@
+{
+ "id": "2027-01-13-1930-reel-v3",
+ "brand": "profluency",
+ "duration": 37.4,
+ "voiceover": {
+  "from": "docs/media/2027-01-13-1930-reel-v2.mp4",
+  "until": 23.98,
+  "fade": 0.9
+ },
+ "chimes": [
+  23.88,
+  27.98,
+  32.08
+ ],
+ "stills": [
+  {
+   "t": 5.4,
+   "name": "2027-01-13-1930-reel-v3-f1.jpg"
+  },
+  {
+   "t": 12.04,
+   "name": "2027-01-13-1930-reel-v3-f2.jpg"
+  },
+  {
+   "t": 23.38,
+   "name": "2027-01-13-1930-reel-v3-f3.jpg"
+  },
+  {
+   "t": 36.9,
+   "name": "2027-01-13-1930-reel-v3-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 5.8,
+   "num": "01",
+   "label": "At the table",
+   "labelAt": 0.0,
+   "main": {
+    "text": "You’re at a table where everyone shares a language you’re still *learning*.",
+    "from": 0.86,
+    "to": 4.92
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.3,
+    "arrive": 0.3,
+    "talk": true,
+    "apart": true,
+    "seats": 5
+   }
+  },
+  {
+   "start": 5.8,
+   "end": 12.44,
+   "num": "02",
+   "label": "The idea",
+   "main": {
+    "text": "It’s just fast, and you’re half a beat behind every *word*.",
+    "from": 5.88,
+    "to": 11.16
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "THE TALK",
+      "at": 8.5
+     },
+     {
+      "text": "HALF A BEAT BEHIND",
+      "at": 9.92
+     }
+    ]
+   }
+  },
+  {
+   "start": 12.44,
+   "end": 20.74,
+   "num": "03",
+   "label": "Why it matters",
+   "main": {
+    "text": "What shifts it is rarely big. Someone slows down. Someone asks you *directly*.",
+    "from": 12.52,
+    "to": 19.18
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "talk": true,
+    "apart": true,
+    "seats": 5,
+    "connect": 18.32
+   }
+  },
+  {
+   "start": 20.74,
+   "end": 23.78,
+   "num": "03",
+   "label": "Why it matters",
+   "fadeIn": true,
+   "main": {
+    "text": "What made you feel you *belonged* at the table?",
+    "from": 20.82,
+    "to": 22.74
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "seats": 5,
+    "connect": -5
+   }
+  },
+  {
+   "start": 23.78,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Slow down for the first few *minutes*.",
+      "at": 23.88
+     },
+     {
+      "text": "Ask the quiet one something *directly*.",
+      "at": 27.98
+     },
+     {
+      "text": "Save them a seat in the *middle*.",
+      "at": 32.08
+     }
+    ],
+    "allAt": 34.38
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 34.38
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}

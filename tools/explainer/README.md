@@ -59,3 +59,7 @@ A 45 second Reel takes about two minutes. `render.mjs` first counts the frames w
 - `2027-01-explainer-carousel.json`: ProFluency, 8 moving slides from the 13 Jan topic (a table in a language you're still learning).
 
 They aren't in `schedule.json`. Their files are in `docs/previews/explainer-pilot/` for review only.
+
+## January 2027 (29 Nov 2026)
+
+All 13 January Reels were rebuilt as explainers from their existing voiceovers (no credits): `docs/media/2027-01-*-1930-reel-v3.mp4`, specs in `docs/backup/2027-01/explainer/`. The covers stayed as they were, so the grid keeps its look. From February a month's specs go in `docs/backup/<YYYY-MM>/explainer/` too, so the month's pull request only changes `schedule.json`, `platforms/` and `docs/`. On 29 Nov 2026 `engine.html` stopped putting the space between words in its own box, which had left a wrapped line starting with a space, and `make.py` fades the sound in over 0.15 s, because a voiceover cut from a mixed Reel can start on its bed.

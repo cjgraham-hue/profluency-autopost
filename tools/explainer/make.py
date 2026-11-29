@@ -8,7 +8,7 @@ Reel: renders the picture with render.mjs, then builds the sound with no credits
   2. a quiet pad made here (a soft held chord with slow swells and a little room noise) for the whole length,
      rising once the voiceover ends so the "things to try" section still has sound,
   3. a soft chime at each time in "chimes" (a list item arriving, a door opening),
-then normalises the mix to about -16 LUFS and muxes it as AAC: <out>/<id>.mp4.
+then normalises the mix to about -16 LUFS, fades it in over 0.15 s so nothing starts abruptly, and muxes it as AAC: <out>/<id>.mp4.
 Carousel: render.mjs makes one looping MP4 per slide with a silent track (slides aren't Reels), plus <id>-1.jpg.
 
 Needs node with Playwright, ffmpeg and numpy. Run it from the autopost repository's root.
@@ -136,7 +136,7 @@ def main():
     ln = (f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     run(['ffmpeg', '-v', 'error', '-y', '-i', pic, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-         '-af', ln + f",afade=t=out:st={spec['duration'] - 1}:d=1", '-ar', '48000', '-c:a', 'aac', '-b:a', '192k',
+         '-af', ln + f",afade=t=in:st=0:d=0.15,afade=t=out:st={spec['duration'] - 1}:d=1", '-ar', '48000', '-c:a', 'aac', '-b:a', '192k',
          '-shortest', '-movflags', '+faststart', final])
     i, p = loudness(final)
     size = os.path.getsize(final) / 1e6
