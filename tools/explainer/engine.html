@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Explainer engine</title>
+<style>
+@font-face { font-family: Lato; font-weight: 300; font-style: normal; src: url(assets/fonts/lato-latin-300.woff2) format('woff2'); }
+@font-face { font-family: Lato; font-weight: 300; font-style: italic; src: url(assets/fonts/lato-latin-300-italic.woff2) format('woff2'); }
+@font-face { font-family: Carlito; font-weight: 700; src: url(assets/fonts/carlito-latin-700.woff2) format('woff2'); }
+@font-face { font-family: 'DM Mono'; font-weight: 400; src: url(assets/fonts/dm-mono-latin-400.woff2) format('woff2'); }
+:root { --charcoal: #252321; --peach: #DE8566; --shell: #F2DACD; --cream: #F3EEE6; --stone: #E3DACB; --teal: #33897C; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: var(--cream); overflow: hidden; }
+#stage { position: relative; overflow: hidden; background: var(--cream); color: var(--charcoal); }
+#light { position: absolute; inset: -8%; background: url(assets/lit-cream-tall.webp) center / cover no-repeat; opacity: .55; }
+#tint { position: absolute; inset: 0; background: var(--cream); opacity: .45; }
+#glow { position: absolute; width: 140%; height: 70%; left: -20%; border-radius: 50%;
+        background: radial-gradient(closest-side, rgba(222,133,102,.16), rgba(222,133,102,0)); }
+#mark { position: absolute; }
+.beat { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.label { position: absolute; font-family: 'DM Mono'; font-size: 25px; letter-spacing: .18em; text-transform: uppercase; color: rgba(37,35,33,.78); white-space: nowrap; }
+.label b { font-weight: 400; color: var(--peach); margin-right: .9em; }
+.main { position: absolute; font-family: Lato; font-weight: 300; color: var(--charcoal); letter-spacing: -.005em; }
+.main strong, .item strong { font-family: Carlito; font-weight: 700; }
+.en { position: absolute; font-family: Lato; font-weight: 300; color: rgba(37,35,33,.82); }
+.en .lab { font-family: Carlito; font-weight: 700; margin-right: .3em; }
+.w { display: inline-block; white-space: pre; will-change: transform, opacity; }
+.item { position: absolute; font-family: Lato; font-weight: 300; }
+.item .num { font-family: 'DM Mono'; font-size: 26px; letter-spacing: .16em; color: var(--peach); display: block; margin-bottom: 10px; }
+.item .ien { display: block; margin-top: 10px; color: rgba(37,35,33,.82); }
+.item .ien .lab { font-family: Carlito; font-weight: 700; margin-right: .3em; }
+.foot { position: absolute; font-family: 'DM Mono'; font-size: 24px; letter-spacing: .2em; text-transform: uppercase; color: rgba(37,35,33,.7); white-space: nowrap; }
+.note { position: absolute; font-family: Lato; font-style: italic; font-weight: 300; color: rgba(37,35,33,.85); }
+svg.dia { position: absolute; overflow: visible; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="light"></div><div id="tint"></div><div id="glow"></div>
+  <div id="beats"></div>
+  <img id="mark" alt="">
+</div>
+<script>
+// ---------- maths ----------
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const easeOut = k => 1 - Math.pow(1 - clamp(k), 3);
+const easeInOut = k => { k = clamp(k); return k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
+const prog = (t, a, b) => clamp((t - a) / Math.max(1e-6, b - a));
+const TAU = Math.PI * 2;
+const C = { charcoal: '#252321', peach: '#DE8566', shell: '#F2DACD', cream: '#F3EEE6', stone: '#E3DACB', teal: '#33897C' };
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// ---------- layouts ----------
+// reel: 1080 x 1920, words between 300 and 1300 px from the top, 90 px left, 170 px right (Instagram and YouTube buttons)
+// slide: 1080 x 1350 carousel slide (also the pin)
+const LAYOUT = {
+  reel:  { w: 1080, h: 1920, left: 90, textW: 820, labelY: 304, mainY: 392, mainSize: 84, enSize: 40,
+           dia: { x: 90, y: 820, w: 900, h: 560 }, mark: { right: 90, top: 292 }, listY: 400, footY: 1262 },
+  slide: { w: 1080, h: 1350, left: 90, textW: 860, labelY: 96, mainY: 168, mainSize: 80, enSize: 40,
+           dia: { x: 90, y: 640, w: 900, h: 470 }, mark: { right: 90, top: 84 }, listY: 180, footY: 1236 },
+};
+
+let SPEC, L, BRAND;
+
+// words: "When it really *matters*" -> [{t:'When', bold:false}, ...]; bold words wrapped in *...*
+function tokens(text) {
+  return text.split(/\s+/).filter(Boolean).map(w => {
+    const bold = /^\*.*\*[^\w]*$/.test(w) || /^\*.*\*$/.test(w);
+    return { t: w.replace(/\*/g, ''), bold };
+  });
+}
+// times for each word: explicit `at`, or spread evenly between `from` and `to`
+function wordTimes(line, n) {
+  if (Array.isArray(line.at)) { const a = line.at.slice(); while (a.length < n) a.push(a[a.length - 1] + .12); return a; }
+  const from = line.from ?? 0, to = line.to ?? from + .14 * n;
+  return Array.from({ length: n }, (_, i) => n === 1 ? from : lerp(from, to, i / (n - 1)));
+}
+function wordsHTML(text, cls = '') {
+  return tokens(text).map((w, i) => (w.bold ? `<strong class="w ${cls}" data-i="${i}">` : `<span class="w ${cls}" data-i="${i}">`) + esc(w.t) + (w.bold ? '</strong>' : '</span>')).join('<span class="w sp"> </span>');
+}
+// appear: fade up over .3 s
+function wordStyle(t, at) {
+  const k = easeOut(prog(t, at, at + .32));
+  return `opacity:${k.toFixed(3)};transform:translateY(${((1 - k) * 22).toFixed(1)}px)`;
+}
+
+// ---------- diagrams ----------
+// each returns SVG markup for a w x h box. t = time (s). d = the diagram spec. P = loop length (carousel) or null.
+const stroke = (c = C.charcoal, w = 3, extra = '') => `fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}`;
+function arch(cx, base, w, h, attrs) { // a doorway: straight sides, round top
+  const r = w / 2, top = base - h;
+  return `<path d="M${cx - r} ${base} L${cx - r} ${top + r} A${r} ${r} 0 0 1 ${cx + r} ${top + r} L${cx + r} ${base}" ${attrs}/>`;
+}
+function archLen(w, h) { return 2 * (h - w / 2) + Math.PI * w / 2; }
+function drawn(len, k) { return `stroke-dasharray="${len}" stroke-dashoffset="${(len * (1 - clamp(k))).toFixed(1)}"`; }
+function monoText(x, y, s, size = 22, fill = 'rgba(37,35,33,.72)', anchor = 'middle', op = 1) {
+  return `<text x="${x}" y="${y}" font-family="DM Mono" font-size="${size}" letter-spacing="${size * .18}" fill="${fill}" text-anchor="${anchor}" opacity="${op}">${esc(s)}</text>`;
+}
+function dot(x, y, r, fill, op = 1) { return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${fill}" opacity="${op}"/>`; }
+
+const DIAGRAMS = {
+  // pills that pop in one by one, as the voiceover names them
+  chips(t, d, W, H) {
+    let out = '', y = H * .42, gap = 26, sizes = d.items.map(it => it.text.length * 17.6 + 58), total = sizes.reduce((a, b) => a + b, 0) + gap * (sizes.length - 1);
+    let x = (W - total) / 2;
+    d.items.forEach((it, i) => {
+      const k = easeOut(prog(t, it.at, it.at + .4)), w = sizes[i], last = i === d.items.length - 1;
+      const sc = lerp(.7, 1, k);
+      out += `<g opacity="${k}" transform="translate(${x + w / 2} ${y}) scale(${sc}) translate(${-w / 2} 0)">
+        <rect x="0" y="-38" width="${w}" height="76" rx="38" fill="${last ? C.peach : 'rgba(243,238,230,.6)'}" stroke="${last ? C.peach : C.charcoal}" stroke-width="2.5"/>
+        ${monoText(w / 2 + 2, 8, it.text, 22, last ? C.cream : C.charcoal)}</g>`;
+      x += w + gap;
+    });
+    // a rising line under the pills: how much is at stake
+    if (d.rise) {
+      const k = easeInOut(prog(t, d.items[0].at, d.items[d.items.length - 1].at + .5));
+      out += `<line x1="${(W - total) / 2}" y1="${y + 78}" x2="${lerp((W - total) / 2, (W + total) / 2, k)}" y2="${y + 78}" ${stroke(C.peach, 4)}/>`;
+      out += monoText((W - total) / 2, y + 126, d.rise, 21, 'rgba(37,35,33,.6)', 'start', k);
+    }
+    return out;
+  },
+  // two doorways; a dot leaves the second one and goes home to the first
+  doors(t, d, W, H) {
+    const base = H * .74, aw = 210, ah = 320, ax = W * .27, bx = W * .73, len = archLen(aw, ah);
+    const kd = easeInOut(prog(t, d.draw, d.draw + 1.2));
+    const kf = easeOut(prog(t, d.arrive, d.arrive + .8));
+    let out = '';
+    out += `<path d="M${ax - aw / 2} ${base} L${ax - aw / 2} ${base - ah + aw / 2} A${aw / 2} ${aw / 2} 0 0 1 ${ax + aw / 2} ${base - ah + aw / 2} L${ax + aw / 2} ${base} Z" fill="${C.peach}" opacity="${(kf * .85).toFixed(3)}"/>`;
+    out += arch(ax, base, aw, ah, stroke(C.charcoal, 3.5, drawn(len, kd)));
+    out += arch(bx, base, aw, ah, stroke(C.charcoal, 3.5, drawn(len, kd)));
+    out += `<line x1="${ax - aw}" y1="${base}" x2="${bx + aw}" y2="${base}" ${stroke(C.charcoal, 2, `opacity="${kd * .35}"`)}/>`;
+    out += monoText(ax, base + 50, d.a, 22, 'rgba(37,35,33,.75)', 'middle', kd);
+    out += monoText(bx, base + 50, d.b, 22, 'rgba(37,35,33,.75)', 'middle', kd);
+    // the dot travels on an arc
+    const km = easeInOut(prog(t, d.leave, d.arrive));
+    const px = lerp(bx, ax, km), py = base - 70 - Math.sin(km * Math.PI) * 120;
+    const bob = (1 - km) * Math.sin(t * 2.4) * 5;
+    out += dot(px, py + bob, 17, km >= 1 ? C.cream : C.charcoal, kd);
+    if (kf > 0) out += `<circle cx="${ax}" cy="${base - 70}" r="${17 + kf * 46}" ${stroke(C.peach, 2, `opacity="${(1 - kf) * .9}"`)}/>`;
+    return out;
+  },
+  // two people, each with their own first language; a shared room appears between them
+  rooms(t, d, W, H) {
+    const base = H * .68, lx = W * .1, rx = W * .9, cx = W / 2, aw = 260, ah = 330, len = archLen(aw, ah);
+    const k0 = easeOut(prog(t, d.start, d.start + .8));
+    const kr = easeInOut(prog(t, d.room, d.room + 1.4));
+    const kin = easeInOut(prog(t, d.room + .6, d.end ?? d.room + 3));
+    let out = '';
+    // the gap between them: a quiet dotted line, drifting
+    const off = (t * 18) % 28;
+    out += `<line x1="${lx + 40}" y1="${base - 40}" x2="${rx - 40}" y2="${base - 40}" ${stroke('rgba(37,35,33,.45)', 3, `stroke-dasharray="2 26" stroke-dashoffset="${-off}" opacity="${k0 * (1 - kr * .8)}"`)}/>`;
+    out += `<path d="M${cx - aw / 2} ${base} L${cx - aw / 2} ${base - ah + aw / 2} A${aw / 2} ${aw / 2} 0 0 1 ${cx + aw / 2} ${base - ah + aw / 2} L${cx + aw / 2} ${base} Z" fill="${C.peach}" opacity="${(kin * .28).toFixed(3)}"/>`;
+    out += arch(cx, base, aw, ah, stroke(C.charcoal, 3.5, drawn(len, kr)));
+    const ax = lerp(lx, cx - 46, kin * .85), bx = lerp(rx, cx + 46, kin * .85);
+    out += dot(ax, base - 40, 17, C.charcoal, k0) + dot(bx, base - 40, 17, C.peach, k0);
+    const kl = k0 * (1 - easeOut(prog(t, d.room - .4, d.room + .2)));
+    out += monoText(lx, base + 46, d.a, 21, 'rgba(37,35,33,.7)', 'middle', kl);
+    out += monoText(rx, base + 46, d.b, 21, 'rgba(37,35,33,.7)', 'middle', kl);
+    return out;
+  },
+  // a round table from above; someone new arrives; later everyone connects
+  table(t, d, W, H, P) {
+    const cx = W / 2, cy = H * .5, R = Math.min(W, H) * (d.r ?? .3), seats = d.seats ?? 5;
+    const k0 = P ? 1 : easeOut(prog(t, d.start ?? 0, (d.start ?? 0) + .8));
+    let out = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="rgba(227,218,203,.55)" stroke="${C.charcoal}" stroke-width="3" opacity="${k0}"/>`;
+    const pos = i => { const a = -Math.PI / 2 + (i + .5) * TAU / (seats + 1); return [cx + Math.cos(a) * (R + 46), cy + Math.sin(a) * (R + 46)]; };
+    const newPos = (() => { const a = -Math.PI / 2 - .5 * TAU / (seats + 1) + TAU; return [cx + Math.cos(a) * (R + 46), cy + Math.sin(a) * (R + 46)]; })();
+    const others = Array.from({ length: seats }, (_, i) => pos(i));
+    // talk: small arcs passing between the others, round and round (loops)
+    if (d.talk) {
+      const per = P ? P / Math.round(P / 1.1) : 1.1;
+      for (let j = 0; j < seats; j++) {
+        const ph = ((t / per) + j * .37) % 1, a = others[j], b = others[(j + 2) % seats];
+        const mx = (a[0] + b[0]) / 2 + (cy - (a[1] + b[1]) / 2) * .25, my = (a[1] + b[1]) / 2 - (cx - (a[0] + b[0]) / 2) * .25 * -1;
+        const k = easeInOut(ph), op = Math.sin(ph * Math.PI) * .55;
+        const qx = (1 - k) * (1 - k) * a[0] + 2 * (1 - k) * k * mx + k * k * b[0], qy = (1 - k) * (1 - k) * a[1] + 2 * (1 - k) * k * my + k * k * b[1];
+        out += dot(qx, qy, 8, C.charcoal, op * 1.4 * k0);
+      }
+    }
+    others.forEach(([x, y]) => out += dot(x, y, 17, C.charcoal, k0));
+    // the newcomer
+    const ka = P ? 1 : easeInOut(prog(t, d.arrive ?? 0, (d.arrive ?? 0) + 1.2));
+    const far = [newPos[0] - 220, newPos[1] - 160];
+    let nx = lerp(far[0], newPos[0], ka), ny = lerp(far[1], newPos[1], ka);
+    if (d.apart) { nx = newPos[0] - 50 + Math.sin(t * TAU / (P || 6)) * 6; ny = newPos[1] - 34; }
+    out += dot(nx, ny, 17, C.peach, P ? 1 : clamp(prog(t, d.arrive ?? 0, (d.arrive ?? 0) + .3)));
+    if (d.connect != null) {
+      const kc = easeInOut(prog(t, d.connect, d.connect + 1.4));
+      others.forEach(([x, y], i) => {
+        const len = Math.hypot(x - nx, y - ny), ki = clamp(kc * 1.6 - i * .15);
+        out += `<line x1="${nx}" y1="${ny}" x2="${x}" y2="${y}" ${stroke(C.peach, 3, drawn(len, ki))}/>`;
+      });
+    }
+    if (d.caption) out += monoText(cx, H - 6, d.caption, 21, 'rgba(37,35,33,.65)', 'middle', k0);
+    return out;
+  },
+  // one doorway with a door that opens and closes; keys: [{at, open}] ; light spills out when it's open
+  door(t, d, W, H) {
+    const cx = W / 2, base = H * .8, aw = 230, ah = 380, len = archLen(aw, ah), r = aw / 2;
+    const kd = easeInOut(prog(t, d.draw, d.draw + 1));
+    let open = 0; const keys = d.keys || [];
+    for (let i = 0; i < keys.length; i++) {
+      const prev = i ? keys[i - 1].open : 0, k = keys[i];
+      if (t >= k.at) open = lerp(prev, k.open, easeInOut(prog(t, k.at, k.at + (k.dur ?? .7))));
+    }
+    let out = '';
+    // light on the floor in front of the door
+    out += `<path d="M${cx - r} ${base} L${cx + r} ${base} L${cx + r + 170 * open} ${base + 60} L${cx - r - 170 * open} ${base + 60} Z" fill="${C.peach}" opacity="${(open * .35).toFixed(3)}"/>`;
+    out += `<path d="M${cx - r} ${base} L${cx - r} ${base - ah + r} A${r} ${r} 0 0 1 ${cx + r} ${base - ah + r} L${cx + r} ${base} Z" fill="${C.peach}" opacity="${(open * .8).toFixed(3)}"/>`;
+    // the door leaf, hinged on the left: its width shrinks as it opens
+    const leafW = aw * (1 - open * .82);
+    if (kd > .6) out += `<path d="M${cx - r} ${base} L${cx - r} ${base - ah + r} A${r} ${r} 0 0 1 ${cx + r} ${base - ah + r} L${cx + r} ${base} Z" fill="${C.stone}" opacity="0" />`;
+    out += `<clipPath id="dc"><path d="M${cx - r} ${base} L${cx - r} ${base - ah + r} A${r} ${r} 0 0 1 ${cx + r} ${base - ah + r} L${cx + r} ${base} Z"/></clipPath>`;
+    out += `<g clip-path="url(#dc)" opacity="${clamp((kd - .5) * 2)}"><rect x="${cx - r}" y="${base - ah}" width="${leafW}" height="${ah}" fill="${C.stone}" stroke="${C.charcoal}" stroke-width="2.5"/>${dot(cx - r + leafW - 22, base - ah * .42, 6, C.charcoal, open < .9 ? 1 : 0)}</g>`;
+    out += arch(cx, base, aw, ah, stroke(C.charcoal, 3.5, drawn(len, kd)));
+    out += `<line x1="${cx - 260}" y1="${base}" x2="${cx + 260}" y2="${base}" ${stroke(C.charcoal, 2, `opacity="${kd * .35}"`)}/>`;
+    return out;
+  },
+  // carousel: two rows of speech; yours runs half a beat behind theirs
+  lag(t, d, W, H, P) {
+    const rows = [[H * .36, d.a, 0], [H * .66, d.b, .5]], bars = 22, bw = 24, gap = (W - 160 - bars * bw) / (bars - 1);
+    let out = '';
+    rows.forEach(([y, lab, delay], ri) => {
+      out += monoText(0, y + 8, lab, 22, 'rgba(37,35,33,.72)', 'start');
+      for (let i = 0; i < bars; i++) {
+        const ph = (t / P) * TAU * 2 - i * .55 - delay * 2.2;
+        const hgt = 16 + Math.pow((Math.sin(ph) + 1) / 2, 2) * 110 * (0.55 + .45 * Math.sin(i * 1.7) ** 2);
+        const x = 160 + i * (bw + gap);
+        out += `<rect x="${x}" y="${y - hgt / 2}" width="${bw}" height="${hgt}" rx="${bw / 2}" fill="${ri ? C.peach : C.charcoal}" opacity="${ri ? .9 : .8}"/>`;
+      }
+    });
+    return out;
+  },
+  // carousel: a word, reached for, that comes apart into air and comes back
+  reach(t, d, W, H, P) {
+    const ph = (t % P) / P, cx = W * .58, cy = H * .5;
+    const apart = easeInOut(prog(ph, .25, .55)) * (1 - easeInOut(prog(ph, .8, 1)));
+    let out = '';
+    // the hand: a dot reaching along a line
+    const reachK = Math.sin(ph * TAU - Math.PI / 2) * .5 + .5;
+    const hx = lerp(W * .08, W * .3, reachK);
+    out += `<line x1="0" y1="${cy}" x2="${hx}" y2="${cy}" ${stroke(C.charcoal, 3, 'opacity=".5"')}/>` + dot(hx, cy, 16, C.peach);
+    // the word: a row of small blocks that drift up as it comes apart
+    for (let i = 0; i < 14; i++) for (let j = 0; j < 3; j++) {
+      const seed = Math.sin(i * 12.9898 + j * 78.233) * 43758.5453, rnd = seed - Math.floor(seed);
+      const x0 = cx - 210 + i * 30, y0 = cy - 30 + j * 30;
+      const x = x0 + (rnd - .5) * 160 * apart, y = y0 - (60 + rnd * 200) * apart;
+      out += `<rect x="${x}" y="${y}" width="22" height="22" rx="5" fill="${C.charcoal}" opacity="${(.85 * (1 - apart * .85)).toFixed(3)}"/>`;
+    }
+    return out;
+  },
+  // carousel: one small moment glowing into a bigger one
+  spark(t, d, W, H, P) {
+    const ph = (t % P) / P, cx = W / 2, cy = H * .5;
+    let out = '';
+    for (let i = 0; i < 3; i++) {
+      const k = ((ph + i / 3) % 1);
+      out += `<circle cx="${cx}" cy="${cy}" r="${20 + k * 190}" ${stroke(C.peach, 3, `opacity="${((1 - k) * .8).toFixed(3)}"`)}/>`;
+    }
+    out += dot(cx, cy, 20 + Math.sin(ph * TAU * 2) * 3, C.peach);
+    return out;
+  },
+  // carousel: a metronome slowing down
+  metronome(t, d, W, H, P) {
+    const cx = W / 2, base = H * .86, len = H * .62;
+    const ph = (t % P) / P, ang = Math.sin(ph * TAU * 2) * .42;
+    let out = `<path d="M${cx - 120} ${base} L${cx - 60} ${base - len - 30} L${cx + 60} ${base - len - 30} L${cx + 120} ${base} Z" fill="rgba(227,218,203,.6)" ${stroke(C.charcoal, 3).replace('fill="none"', '')}/>`;
+    const x2 = cx + Math.sin(ang) * len, y2 = base - 40 - Math.cos(ang) * len;
+    out += `<line x1="${cx}" y1="${base - 40}" x2="${x2}" y2="${y2}" ${stroke(C.charcoal, 4)}/>`;
+    out += dot(lerp(cx, x2, .62), lerp(base - 40, y2, .62), 16, C.peach);
+    return out;
+  },
+  // carousel: someone turns to you directly
+  nod(t, d, W, H, P) {
+    const ph = (t % P) / P, y = H * .5, ax = W * .18, bx = W * .82;
+    const k = easeInOut(prog(ph, .05, .4)) * (1 - easeInOut(prog(ph, .85, 1)));
+    let out = dot(ax, y, 20, C.charcoal) + dot(bx, y, 20, C.peach);
+    const len = bx - ax - 80;
+    out += `<line x1="${ax + 40}" y1="${y}" x2="${bx - 40}" y2="${y}" ${stroke(C.charcoal, 3, drawn(len, k))}/>`;
+    const kb = easeOut(prog(ph, .45, .6)) * (1 - easeInOut(prog(ph, .85, 1)));
+    out += `<g opacity="${kb}" transform="translate(${bx} ${y - 90})"><rect x="-58" y="-36" width="116" height="62" rx="31" fill="${C.peach}"/><path d="M-12 24 L0 44 L12 24 Z" fill="${C.peach}"/>${dot(-24, -5, 6, C.cream)}${dot(0, -5, 6, C.cream)}${dot(24, -5, 6, C.cream)}</g>`;
+    out += monoText(ax, y + 70, d.a, 21) + monoText(bx, y + 70, d.b, 21);
+    return out;
+  },
+  // carousel: a gap opens in the talk, and someone steps into it
+  pause(t, d, W, H, P) {
+    const ph = (t % P) / P, y = H * .5, bars = 24, bw = 22, gap = (W - bars * bw) / (bars - 1);
+    const open = easeInOut(prog(ph, .1, .35)) * (1 - easeInOut(prog(ph, .85, 1)));
+    let out = '';
+    for (let i = 0; i < bars; i++) {
+      const mid = Math.abs(i - (bars - 1) / 2), shrink = clamp(1 - open * clamp((4.5 - mid) / 3));
+      const hgt = (18 + Math.abs(Math.sin(i * 1.3 + t * 3)) * 80) * shrink + 6;
+      out += `<rect x="${i * (bw + gap)}" y="${y - hgt / 2}" width="${bw}" height="${hgt}" rx="${bw / 2}" fill="${C.charcoal}" opacity="${.75}"/>`;
+    }
+    const ks = easeOut(prog(ph, .38, .55)) * (1 - easeInOut(prog(ph, .85, 1)));
+    out += dot(W / 2, y - lerp(160, 0, ks), 22, C.peach, ks);
+    return out;
+  },
+  // the doorway icon with a slow light behind it
+  doorway(t, d, W, H, P) {
+    const ph = (t % P) / P, k = .5 + .5 * Math.sin(ph * TAU);
+    return `<circle cx="${W / 2}" cy="${H * .5}" r="${150 + k * 30}" fill="${C.peach}" opacity="${.14 + k * .1}"/>
+            <image href="assets/logos/ProFluency_icon_Charcoal.svg" x="${W / 2 - 70}" y="${H * .5 - 91}" width="140" height="182"/>`;
+  },
+};
+
+// ---------- building the page ----------
+function build(spec) {
+  SPEC = spec; L = LAYOUT[spec.format]; BRAND = spec.brand;
+  const st = document.getElementById('stage');
+  st.style.width = L.w + 'px'; st.style.height = L.h + 'px';
+  const mark = document.getElementById('mark');
+  if (BRAND === 'dimemas') { mark.src = 'assets/logos/DimeMas_logo_charcoal.svg'; mark.style.width = '118px'; }
+  else { mark.src = 'assets/logos/ProFluency_icon_Charcoal.svg'; mark.style.height = '64px'; }
+  mark.style.right = L.mark.right + 'px'; mark.style.top = L.mark.top + 'px';
+  const host = document.getElementById('beats'); host.innerHTML = '';
+  spec.beats.forEach((b, bi) => {
+    const el = document.createElement('div'); el.className = 'beat'; el.id = 'beat' + bi;
+    let html = '';
+    if (b.label) html += `<div class="label" style="left:${L.left}px;top:${L.labelY}px">${b.num ? `<b>${esc(b.num)}</b>` : ''}${esc(b.label)}</div>`;
+    if (b.main) html += `<div class="main" style="left:${L.left}px;top:${L.mainY}px;width:${L.textW}px;font-size:${b.mainSize || L.mainSize}px;line-height:1.14">${wordsHTML(b.main.text, 'mw')}</div>`;
+    if (b.en) html += `<div class="en" style="left:${L.left}px;width:${L.textW}px;font-size:${L.enSize}px;line-height:1.3">${BRAND === 'dimemas' ? '<span class="lab w ew-lab">Inglés:</span>' : ''}${wordsHTML(b.en.text, 'ew')}</div>`;
+    if (b.list) b.list.items.forEach((it, i) => {
+      html += `<div class="item" data-i="${i}" style="left:${L.left}px;width:${L.textW}px;font-size:${b.list.size || 60}px;line-height:1.16"><span class="num">${String(i + 1).padStart(2, '0')}</span><span class="itxt">${wordsHTML(it.text)}</span>${it.en ? `<span class="ien" style="font-size:${L.enSize - 2}px;line-height:1.3"><span class="lab">Inglés:</span>${esc(it.en)}</span>` : ''}</div>`;
+    });
+    if (b.note) html += `<div class="note" style="left:${L.left}px;width:${L.textW}px;font-size:${b.note.size || 40}px;line-height:1.3">${wordsHTML(b.note.text, 'nw')}</div>`;
+    if (b.foot) html += `<div class="foot" style="left:${L.left}px;top:${L.footY}px">${esc(b.foot.text)}</div>`;
+    if (b.diagram) { const D = Object.assign({}, L.dia, b.diagram.box || {}); html += `<svg class="dia" style="left:${D.x}px;top:${D.y}px" width="${D.w}" height="${D.h}" viewBox="0 0 ${D.w} ${D.h}"></svg>`; }
+    el.innerHTML = html; host.appendChild(el);
+  });
+  return document.fonts.ready.then(() => { layout(); return true; });
+}
+// place the English under the main line, and the list items one under another
+function layout() {
+  SPEC.beats.forEach((b, bi) => {
+    const el = document.getElementById('beat' + bi);
+    const main = el.querySelector('.main'), en = el.querySelector('.en');
+    let y = main ? main.offsetTop + main.offsetHeight : L.mainY;
+    if (en) { en.style.top = (y + 26) + 'px'; y = en.offsetTop + en.offsetHeight; }
+    const items = el.querySelectorAll('.item');
+    let iy = b.list ? (b.list.top ?? L.listY) : 0;
+    items.forEach(it => { it.style.top = iy + 'px'; iy += it.offsetHeight + (b.list.gap ?? 54); });
+    const note = el.querySelector('.note');
+    if (note) note.style.top = (b.note.top ?? (items.length ? iy + 6 : y + 40)) + 'px';
+    const svg = el.querySelector('svg.dia');
+    if (svg && b.diagram.below) { svg.style.top = Math.max(y + b.diagram.below, L.dia.y) + 'px'; }
+    b._bottom = Math.max(y, iy);
+  });
+}
+
+// ---------- one frame ----------
+function frameAt(t) {
+  const P = SPEC.loop ? SPEC.duration : null;
+  // slow light: the leaf shadows drift and breathe; loops exactly on carousel slides
+  const ph = P ? t / P : t / 24;
+  const light = document.getElementById('light');
+  light.style.transform = `translate(${(Math.sin(ph * TAU) * 1.8).toFixed(3)}%, ${(Math.cos(ph * TAU) * 1.2).toFixed(3)}%) scale(${(1.04 + .02 * Math.sin(ph * TAU)).toFixed(4)})`;
+  const glow = document.getElementById('glow');
+  glow.style.top = (L.h * (.08 + .1 * Math.sin(ph * TAU + 1))).toFixed(1) + 'px';
+  glow.style.opacity = (.75 + .25 * Math.sin(ph * TAU * 2)).toFixed(3);
+
+  SPEC.beats.forEach((b, bi) => {
+    const el = document.getElementById('beat' + bi);
+    const start = b.start ?? 0, end = b.end ?? SPEC.duration;
+    // beats cross: the old one lifts and fades over .4 s, the new one is there underneath
+    let op = 1, dy = 0;
+    if (t < start || t > end) op = 0;
+    else {
+      if (b.fadeIn !== false && start > 0) op = Math.min(op, easeOut(prog(t, start, start + .35)));
+      if (end < SPEC.duration) { const k = prog(t, end - .4, end); op = Math.min(op, 1 - easeInOut(k)); dy = -16 * easeInOut(k); }
+      if (P && SPEC.fadeAtLoop) { const k = prog(t, P - .5, P); op = Math.min(op, 1 - easeInOut(k)); }
+    }
+    el.style.opacity = op.toFixed(3); el.style.transform = `translateY(${dy.toFixed(1)}px)`;
+    if (op === 0) return;
+    const lab = el.querySelector('.label');
+    if (lab) { const k = b.labelAt != null ? easeOut(prog(t, b.labelAt, b.labelAt + .4)) : 1; lab.style.opacity = k; }
+    if (b.main) { const ws = el.querySelectorAll('.mw'); const at = wordTimes(b.main, ws.length); ws.forEach((w, i) => w.style.cssText = wordStyle(t, at[i])); }
+    if (b.en) {
+      const ws = el.querySelectorAll('.ew'); const at = wordTimes(b.en, ws.length); ws.forEach((w, i) => w.style.cssText = wordStyle(t, at[i]));
+      const l = el.querySelector('.ew-lab'); if (l) l.style.cssText = wordStyle(t, at[0] - .12);
+    }
+    if (b.note) { const ws = el.querySelectorAll('.nw'); const at = wordTimes(b.note, ws.length); ws.forEach((w, i) => w.style.cssText = wordStyle(t, at[i])); }
+    if (b.list) el.querySelectorAll('.item').forEach((it, i) => {
+      const a = b.list.items[i].at, k = easeOut(prog(t, a, a + .45));
+      // the newest item has the focus: earlier ones step back while it arrives, and all come back at allAt
+      const nx = b.list.items[i + 1], back = nx ? easeInOut(prog(t, nx.at, nx.at + .5)) * (1 - easeInOut(prog(t, b.list.allAt ?? 1e9, (b.list.allAt ?? 1e9) + .6))) : 0;
+      it.style.opacity = (k * (1 - .55 * back)).toFixed(3); it.style.transform = `translateX(${((1 - k) * 30).toFixed(1)}px)`;
+      const ien = it.querySelector('.ien'); if (ien) ien.style.opacity = easeOut(prog(t, a + .5, a + .9)).toFixed(3);
+    });
+    const ft = el.querySelector('.foot'); if (ft) ft.style.opacity = b.foot.at != null ? easeOut(prog(t, b.foot.at, b.foot.at + .5)) : 1;
+    const svg = el.querySelector('svg.dia');
+    if (svg) { const D = Object.assign({}, L.dia, b.diagram.box || {}); svg.innerHTML = DIAGRAMS[b.diagram.type](t, b.diagram, D.w, D.h, P); }
+  });
+}
+window.build = build; window.frameAt = frameAt;
+</script>
+</body>
+</html>

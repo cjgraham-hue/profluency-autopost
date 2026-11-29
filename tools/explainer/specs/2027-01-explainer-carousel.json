@@ -1,0 +1,178 @@
+{
+ "kind": "carousel",
+ "id": "2027-01-explainer-carousel",
+ "brand": "profluency",
+ "slideDuration": 7,
+ "caption": "Everyone at the table shares a language you're still learning.\n\nEveryone is kind. It's just fast, and you're half a beat behind every sentence. The moments that shift it are rarely big. Someone slows down a little, or turns and asks you something by name.\n\nIf you're the one hosting this January, swipe for three small things to try.\n\nWhat's the smallest thing someone has done that made you feel included at a table?\n\n#languagelearning #bilinguallife #connection #profluency",
+ "slides": [
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "A second language",
+     "main": {
+      "text": "Everyone at the table shares a language you're still *learning*.",
+      "from": -1,
+      "to": -1
+     },
+     "diagram": {
+      "type": "table",
+      "talk": true,
+      "apart": true,
+      "seats": 5,
+      "r": 0.36,
+      "below": 50
+     },
+     "foot": {
+      "text": "Swipe"
+     },
+     "mainSize": 88
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "The feeling",
+     "labelAt": 0.05,
+     "main": {
+      "text": "You're half a *beat* behind every sentence.",
+      "from": 0.3,
+      "to": 1.9
+     },
+     "diagram": {
+      "type": "lag",
+      "a": "THEM",
+      "b": "YOU"
+     },
+     "foot": {
+      "text": "2 / 8"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "What it's like",
+     "labelAt": 0.05,
+     "main": {
+      "text": "You reach for a word and find *air*.",
+      "from": 0.3,
+      "to": 1.9
+     },
+     "diagram": {
+      "type": "reach"
+     },
+     "foot": {
+      "text": "3 / 8"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "What shifts it",
+     "labelAt": 0.05,
+     "main": {
+      "text": "The moments that change it are rarely *big*.",
+      "from": 0.3,
+      "to": 1.9
+     },
+     "diagram": {
+      "type": "spark"
+     },
+     "foot": {
+      "text": "4 / 8"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "For the host · 1 of 3",
+     "labelAt": 0.05,
+     "main": {
+      "text": "*Slow* down by half a beat.",
+      "from": 0.3,
+      "to": 1.9
+     },
+     "diagram": {
+      "type": "metronome"
+     },
+     "foot": {
+      "text": "5 / 8"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "For the host · 2 of 3",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Ask them something *directly*, by name.",
+      "from": 0.3,
+      "to": 1.9
+     },
+     "diagram": {
+      "type": "nod",
+      "a": "YOU",
+      "b": "YOUR GUEST"
+     },
+     "foot": {
+      "text": "6 / 8"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "For the host · 3 of 3",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Leave a *pause* they can step into.",
+      "from": 0.3,
+      "to": 1.9
+     },
+     "diagram": {
+      "type": "pause"
+     },
+     "foot": {
+      "text": "7 / 8"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Over to you",
+     "labelAt": 0.05,
+     "main": {
+      "text": "What's the smallest thing someone did that made you feel *included*?",
+      "from": 0.3,
+      "to": 1.9
+     },
+     "diagram": {
+      "type": "doorway"
+     },
+     "foot": {
+      "text": "8 / 8"
+     }
+    }
+   ]
+  }
+ ]
+}
