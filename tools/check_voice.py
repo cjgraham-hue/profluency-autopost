@@ -5,13 +5,15 @@ It can't hear accent, stress or warmth, so a person still listens to every voice
 
   always (ffmpeg and numpy)
     edges      the first and last 40 ms are quiet (below -45 dBFS): nothing cut off at the start or the end
-  with --deep (also needs faster-whisper and librosa; free, runs locally)
+  with --deep (also needs faster-whisper; free, runs locally)
     timing     the first word starts at least 0.25 s in, and the last word ends at least 0.6 s before the end
     bed        between words, the sound bed sits at least 15 dB under the voice
     pace       120 to 175 words a minute overall, and no unbroken phrase faster than 6.8 syllables a
                second: a voice sped up to fit the timing reads fast. Cut words instead.
-    pitch      the voice's pitch moves over at least 10 semitones (5th to 95th percentile): below that it reads flat.
-               January 2027's natural takes measured 12.8 to 16.7; the flat ones 6.7 to 9.3.
+    pitch      not checked. A pitch-range check was tried and dropped on 29 Nov 2026: on a clean take most of its
+               "range" came from frames stuck at the bottom of the pitch tracker, and any bed louder than about
+               -25 dB hid them, so it flagged quiet-bed takes as lively and loud-bed takes as flat. Listen for a
+               flat or robotic read.
     words      prints what it heard, so stray words or a cut-off syllable at the end stand out (Spanish words in
                an English voiceover often come out garbled here even when said well: listen to those).
 
@@ -56,7 +58,6 @@ def quick(a):
 
 
 def deep(a, model):
-    import librosa
     out = []
     from faster_whisper.vad import get_speech_timestamps, VadOptions
     speech = get_speech_timestamps(a, VadOptions(min_silence_duration_ms=300, speech_pad_ms=0))
@@ -99,13 +100,6 @@ def deep(a, model):
         if n >= 8 and rate > 6.8:
             out.append(f'rushed at {run[0][1]:.1f} s: {rate:.1f} syllables a second ("{" ".join(x[0] for x in run)}")')
         run = [w]
-    f0, _, _ = librosa.pyin(a, fmin=65, fmax=300, sr=SR, frame_length=1024, hop_length=320)
-    f0 = f0[~np.isnan(f0)]
-    if len(f0) > 50:
-        st = 12 * np.log2(f0 / np.median(f0))
-        rng = np.percentile(st, 95) - np.percentile(st, 5)
-        if rng < 10:
-            out.append(f'pitch moves over only {rng:.1f} semitones (natural takes measure about 13 to 17): it may read flat')
     return out, ' '.join(w[0] for w in words)
 
 

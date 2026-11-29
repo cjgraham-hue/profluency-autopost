@@ -19,7 +19,7 @@ python3 tools/explainer/make.py tools/explainer/specs/2027-01-11-explainer.json 
 python3 tools/check_media.py work/explainer/2027-01-11-1930-reel-explainer.mp4
 ```
 
-A 45 second Reel takes about two minutes. `render.mjs` first counts the frames with fewer than three readable words and stops (exit 3) if any gap lasts more than 0.4 s, so there's always a line on screen. Then check the voice with `python3 tools/check_voice.py --deep <file>` (needs faster-whisper and librosa) and listen to it. Add `--only-stills` to `render.mjs` to see the listed stills in a second while you lay out a spec.
+A 45 second Reel takes about two minutes. `render.mjs` first counts the frames with fewer than three readable words and stops (exit 3) if any gap lasts more than 0.4 s, so there's always a line on screen. Then check the voice with `python3 tools/check_voice.py --deep <file>` (needs faster-whisper) and listen to it. Add `--only-stills` to `render.mjs` to see the listed stills in a second while you lay out a spec.
 
 ## A Reel spec
 
