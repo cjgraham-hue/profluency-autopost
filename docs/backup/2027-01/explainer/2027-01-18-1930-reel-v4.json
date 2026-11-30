@@ -1,0 +1,180 @@
+{
+ "id": "2027-01-18-1930-reel-v4",
+ "brand": "dimemas",
+ "duration": 38.1,
+ "voiceover": {
+  "from": "docs/backup/2027-01/explainer/2027-01-18-voiceover.m4a",
+  "until": 25.0,
+  "fade": 0.9
+ },
+ "chimes": [
+  24.6,
+  28.7,
+  32.8
+ ],
+ "stills": [
+  {
+   "t": 4.6,
+   "name": "2027-01-18-1930-reel-v4-f1.jpg"
+  },
+  {
+   "t": 13.0,
+   "name": "2027-01-18-1930-reel-v4-f2.jpg"
+  },
+  {
+   "t": 24.0,
+   "name": "2027-01-18-1930-reel-v4-f3.jpg"
+  },
+  {
+   "t": 37.6,
+   "name": "2027-01-18-1930-reel-v4-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 5.06,
+   "num": "01",
+   "label": "Una palabra · A word",
+   "labelAt": 0.0,
+   "mainSize": 70,
+   "main": {
+    "text": "Hay palabras que solo se entienden cuando las *oyes*.",
+    "from": 0.6,
+    "to": 3.22
+   },
+   "en": {
+    "text": "Some words only make sense when you hear them in the room.",
+    "from": 0.95,
+    "to": 3.6
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.3,
+    "arrive": -5,
+    "talk": true,
+    "seats": 5,
+    "below": 40
+   }
+  },
+  {
+   "start": 5.06,
+   "end": 13.48,
+   "num": "02",
+   "label": "Tranquilo · Calm",
+   "mainSize": 66,
+   "main": {
+    "text": "*Tranquilo*. Se oye en la mesa de al lado, dicho en voz baja, como una mano en el hombro.",
+    "from": 5.18,
+    "to": 12.22
+   },
+   "en": {
+    "text": "You hear it at the next table, said softly, and it works like a hand on the shoulder.",
+    "from": 5.6,
+    "to": 12.6
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "TRANQUILO",
+      "at": 5.2
+     }
+    ]
+   }
+  },
+  {
+   "start": 13.48,
+   "end": 18.9,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "mainSize": 70,
+   "main": {
+    "text": "Está a medio camino entre «cálmate», «no pasa nada» y «sin *prisa*».",
+    "from": 13.56,
+    "to": 18.2
+   },
+   "en": {
+    "text": "It sits somewhere between calm down, it’s fine, and no rush.",
+    "from": 13.9,
+    "to": 18.4
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "CÁLMATE",
+      "at": 14.96
+     },
+     {
+      "text": "NO PASA NADA",
+      "at": 16.38
+     },
+     {
+      "text": "SIN PRISA",
+      "at": 18.2
+     }
+    ]
+   }
+  },
+  {
+   "start": 18.9,
+   "end": 24.5,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "fadeIn": true,
+   "mainSize": 70,
+   "main": {
+    "text": "Dicho con suavidad, esa sola palabra calma la mesa *entera*.",
+    "from": 19.0,
+    "to": 23.4
+   },
+   "en": {
+    "text": "Said quietly, that one word can settle a whole table.",
+    "from": 19.4,
+    "to": 23.78
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "seats": 5,
+    "connect": 22.28,
+    "below": 40
+   }
+  },
+  {
+   "start": 24.5,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "*Tranquilo*, no pasa nada.",
+      "en": "Don’t worry, it’s fine.",
+      "at": 24.6
+     },
+     {
+      "text": "Tranquila, que hay *tiempo*.",
+      "en": "Relax, there’s time.",
+      "at": 28.7
+     },
+     {
+      "text": "Vamos *tranquilos*.",
+      "en": "Let’s take it easy.",
+      "at": 32.8
+     }
+    ],
+    "allAt": 35.1
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 35.1
+   }
+  }
+ ],
+ "pad_alone_db": -17
+}
