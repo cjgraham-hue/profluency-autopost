@@ -29,7 +29,12 @@ jobs:
     runs-on: [self-hosted, autopost]
     timeout-minutes: 30
     steps:
+      # "ref: main" checks out main as it is when this run starts. Without it, a run that waited in the queue checks out
+      # the commit main was at when it was queued, so it misses posts saved since then (on 30 Nov 2026 the 18:00 story
+      # went out twice this way). publish.py also reads posted.json from GitHub again right before each post.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Post what is due
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -37,6 +42,7 @@ jobs:
           MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
           WINDOW_HOURS: '12'   # GitHub's timer can skip hours at a time: a late post still goes out rather than being skipped
           REPORT_FILE: report.md
+          SYNC_WITH_ORIGIN: '1'   # check GitHub's posted.json before each post and save each record straight after it
           # Passed as a variable, never pasted into the script, so no input can run commands on the Mac.
           MODE: ${{ github.event.inputs.mode }}
         run: |
@@ -44,11 +50,11 @@ jobs:
           elif [ "$MODE" = "dry-run" ]; then python3 publish.py --dry-run
           else python3 publish.py; fi
       - name: Save what was posted
+        # publish.py already saves each post's record as it goes; this catches anything left over.
         if: always()
-        run: |
-          git config user.name "autopost"; git config user.email "autopost@users.noreply.github.com"
-          git add -u; git add posted.json $(ls pause.json 2>/dev/null)     # pause.json appears when Meta blocks access, and goes after a good "check"
-          git diff --cached --quiet || (git commit -m "Posted $(date -u +%Y-%m-%dT%H:%MZ)" && (git push || (git pull --rebase && git push)))
+        env:
+          SYNC_WITH_ORIGIN: '1'
+        run: python3 publish.py --save
       - name: Tell Cameron if something needs doing by hand
         if: always() && hashFiles('report.md') != ''
         env:

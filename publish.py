@@ -16,6 +16,7 @@ Usage
   python3 publish.py                  post everything that is due
   python3 publish.py --only ID        post one item now (e.g. a test), whatever its time
   python3 publish.py --list           the whole schedule, with what's been posted
+  python3 publish.py --save           save posted.json and pause.json to GitHub as they are here (the workflow's last step)
 
 Schedule items can carry "follow_up": a note emailed to Cameron (as a GitHub issue) once the item has been posted,
 e.g. a sticker to add by downloading the story and posting it again. Items with "manual" are not posted at all;
@@ -32,7 +33,7 @@ Staying clear of Instagram's automation checks (added 21 Oct 2026, after the acc
     token), the run stops at once, writes pause.json and emails once. Nothing is tried again until you've sorted it
     in the Instagram app and run the workflow with "check", which resumes posting when the account answers.
 """
-import json, os, sys, time, hashlib, urllib.request, urllib.parse, urllib.error, datetime as dt
+import json, os, sys, time, hashlib, subprocess, tempfile, urllib.request, urllib.parse, urllib.error, datetime as dt
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -43,6 +44,9 @@ LONDON = ZoneInfo('Europe/London')
 VERSION = os.environ.get('GRAPH_VERSION', 'v23.0')
 API = f'https://graph.instagram.com/{VERSION}'
 WINDOW = dt.timedelta(hours=float(os.environ.get('WINDOW_HOURS', '3')))
+SYNC = os.environ.get('SYNC_WITH_ORIGIN') == '1'
+BRANCH = os.environ.get('STATE_BRANCH', 'main')
+PAUSE_TOUCHED = False      # this run wrote or removed pause.json, so GitHub's copy should follow it
 
 def env(name):
     v = os.environ.get(name, '').strip()
@@ -83,13 +87,81 @@ def load_state():
     except (OSError, ValueError): return {}
 def save_state(s): json.dump(s, open(STATE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
+def git(*args, stdin=None, env=None):
+    r = subprocess.run(['git', '-C', HERE, *args], input=stdin, capture_output=True, text=True, timeout=120,
+                       env=dict(os.environ, **(env or {})))
+    if r.returncode: raise RuntimeError(f'git {args[0]} failed: {(r.stderr or r.stdout).strip()[:300]}')
+    return r.stdout
+
+def origin_state():
+    """posted.json as it is on GitHub this moment (FETCH_HEAD is left on that commit). Raises if it can't be read."""
+    git('fetch', '--quiet', '--no-tags', '--depth=1', 'origin', BRANCH)
+    try: return json.loads(git('show', 'FETCH_HEAD:posted.json'))
+    except ValueError: raise RuntimeError('posted.json on GitHub is not valid JSON') from None
+
+def merge_states(remote, local):
+    """everything in either; where both have an item, GitHub's record stands unless only ours says it was posted.
+    If both say posted with different media ids (it went out twice), the second id is kept under also_posted."""
+    merged = {k: dict(v) for k, v in remote.items()}
+    for k, v in local.items():
+        r = merged.get(k)
+        if r is None or (v.get('status') == 'posted' and r.get('status') != 'posted'): merged[k] = dict(v)
+        elif v.get('status') == r.get('status') == 'posted' and v.get('media_id') and v['media_id'] != r.get('media_id'):
+            extra = r.setdefault('also_posted', [])
+            if v['media_id'] not in extra: extra.append(v['media_id'])
+    return merged
+
+def push_state(state, message):
+    """Save posted.json (and pause.json, if this run changed it) to GitHub now, on top of whatever is there, and
+    bring this checkout up to that commit. Tries again if something else pushed in between. Raises if it can't."""
+    for attempt in range(6):
+        remote = origin_state(); tip = git('rev-parse', 'FETCH_HEAD').strip()
+        merged = merge_states(remote, state)
+        with tempfile.TemporaryDirectory() as tmp:
+            idx = {'GIT_INDEX_FILE': os.path.join(tmp, 'index')}
+            git('read-tree', tip, env=idx)
+            blob = git('hash-object', '-w', '--stdin', stdin=json.dumps(merged, ensure_ascii=False, indent=1)).strip()
+            git('update-index', '--add', '--cacheinfo', f'100644,{blob},posted.json', env=idx)
+            if PAUSE_TOUCHED:
+                if os.path.exists(PAUSE_FILE):
+                    pb = git('hash-object', '-w', PAUSE_FILE).strip()
+                    git('update-index', '--add', '--cacheinfo', f'100644,{pb},pause.json', env=idx)
+                else: git('update-index', '--force-remove', 'pause.json', env=idx)
+            tree = git('write-tree', env=idx).strip()
+        if tree == git('rev-parse', f'{tip}^{{tree}}').strip(): commit = tip      # nothing new to save
+        else:
+            who = {'GIT_AUTHOR_NAME': 'autopost', 'GIT_AUTHOR_EMAIL': 'autopost@users.noreply.github.com',
+                   'GIT_COMMITTER_NAME': 'autopost', 'GIT_COMMITTER_EMAIL': 'autopost@users.noreply.github.com'}
+            commit = git('commit-tree', tree, '-p', tip, '-m', message, env=who).strip()
+            try: git('push', '--quiet', 'origin', f'{commit}:refs/heads/{BRANCH}')
+            except RuntimeError as e:
+                print(f'Saving to GitHub, attempt {attempt + 1}: {e}'); time.sleep(5 * (attempt + 1)); continue
+        git('reset', '--quiet', '--hard', commit)        # this checkout now matches GitHub, records included
+        state.clear(); state.update(merged); save_state(state)
+        return
+    raise RuntimeError('could not save posted.json to GitHub after 6 tries')
+
 def load_pause():
     try: return json.load(open(PAUSE_FILE, encoding='utf-8'))
     except (OSError, ValueError): return None
-def save_pause(p): json.dump(p, open(PAUSE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+def save_pause(p):
+    global PAUSE_TOUCHED; PAUSE_TOUCHED = True
+    json.dump(p, open(PAUSE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 def clear_pause():
-    if os.path.exists(PAUSE_FILE): os.remove(PAUSE_FILE); return True
+    global PAUSE_TOUCHED
+    if os.path.exists(PAUSE_FILE): os.remove(PAUSE_FILE); PAUSE_TOUCHED = True; return True
     return False
+
+def stamp(): return dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
+
+def already_posted(item_id, state):
+    """Right before posting: is it already recorded on GitHub? Merges GitHub's records into state.
+    Returns None when GitHub can't be checked, so the caller posts nothing rather than risk a second copy."""
+    if not SYNC: return item_id in state
+    try: remote = origin_state()
+    except Exception as e: print('Could not read posted.json from GitHub, so nothing is posted this run:', e); return None
+    merged = merge_states(remote, state); state.clear(); state.update(merged)
+    return item_id in state
 
 def offset(it):
     """0 to 12 minutes after the planned time, fixed for each post, so posts never land exactly on the clock."""
@@ -151,6 +223,10 @@ def main(argv):
             print(f"{i['post_at'][:16].replace('T', ' ')}  {i['type']:<12} {s:<10} {i['id']}")
         return 0
 
+    if '--save' in args:          # safety net after a run: anything not yet on GitHub goes there now
+        global PAUSE_TOUCHED; PAUSE_TOUCHED = True
+        push_state(state, f'Posted {stamp()}'); return 0
+
     if '--check' in args:
         try: me = call('GET', 'me', fields='user_id,username,account_type')
         except ApiError as e:
@@ -174,14 +250,22 @@ def main(argv):
                         if not (ct.startswith('image/') or ct.startswith('video/')): bad += 1; print('Not an image/video:', name, ct)
                 except Exception as e: bad += 1; print('Media link not reachable:', media_url(name), e)
         print(f'{len(items)} items in the schedule; media links checked, {bad} problem(s).')
-        if clear_pause(): print('The account answered, so posting has resumed (pause.json removed).')
+        if clear_pause():
+            print('The account answered, so posting has resumed (pause.json removed).')
+            if SYNC: push_state(state, f'Posting resumed {stamp()}')
         return 1 if bad else 0
 
     if '--only' in args:
         it = by_id[args[args.index('--only') + 1]]
+        done = already_posted(it['id'], state)
+        if done is None: return 1
+        if done and '--again' not in args:
+            print(it['id'], 'is already recorded as', state[it['id']].get('status'), '- add --again to post it once more.'); return 1
         mid = publish(it)
         state[it['id']] = dict(status='posted', media_id=mid, at=now_london().isoformat()); save_state(state)
-        print('Posted', it['id'], mid); return 0
+        print('Posted', it['id'], mid)
+        if SYNC: push_state(state, f'Posted {stamp()}')
+        return 0
 
     dry = '--dry-run' in args or os.environ.get('DRY_RUN') == '1'
     now = now_london(args[args.index('--now') + 1] if '--now' in args else None)
@@ -202,10 +286,19 @@ def main(argv):
             continue
         if paused: continue            # waits; once resumed it posts if still within the window, otherwise it's reported as missed
         if dry: print('Would post', it['id'], it['type'], media_url(it['media']) if os.environ.get('MEDIA_BASE_URL') else it['media']); continue
+        done = already_posted(it['id'], state)
+        if done is None: break                     # GitHub can't be checked: post nothing, the next run tries again
+        if done: print('Already posted by another run:', it['id']); continue
         try:
             mid = publish(it)
             state[it['id']] = dict(status='posted', media_id=mid, at=now.isoformat()); save_state(state)
-            print('Posted', it['id'], mid);
+            print('Posted', it['id'], mid)
+            if SYNC:
+                try: push_state(state, f'Posted {stamp()}')
+                except Exception as e:
+                    report.append(f"- **Posted but not recorded** {it['source']} (Instagram media {mid}): saving posted.json to GitHub failed ({e}). "
+                                  f"Add it to posted.json by hand before the next run, or it may be posted again.")
+                    print('FAILED to record', it['id'], e); break
             if it.get('follow_up'): report.append(f"- **Posted** {at.strftime('%a %d %b %H:%M')} · {it['source']}. Follow-up, if you want it: {it['follow_up']}")
         except Exception as e:
             print('FAILED', it['id'], e)
@@ -218,7 +311,11 @@ def main(argv):
                               f"if the account answers, posting resumes on the next run. Anything more than {WINDOW.total_seconds() / 3600:g} hours late by then is reported as missed.")
                 break
             report.append(f"- **Failed** {it['source']} ({e}). It will be tried again on the next run until {(at + WINDOW).strftime('%H:%M')}.")
-    if not dry: save_state(state)
+    if not dry:
+        save_state(state)
+        if SYNC:
+            try: push_state(state, f'Posted {stamp()}')
+            except Exception as e: report.append(f'- **Not saved**: posted.json could not be saved to GitHub ({e}).')
     if report:
         text = 'Instagram autopost update for @cjgraham-hue:\n\n' + '\n'.join(report) + '\n'
         print(text)
