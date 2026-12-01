@@ -1,0 +1,49 @@
+name: Pages media window
+
+# GitHub Pages (main › /docs) can only publish about 1 GB, and docs/media holds over 4 GB of videos. On 1 Dec 2026
+# the site reached 4.2 GB and stopped deploying. tools/pages_window.py writes docs/_config.yml, which leaves out of
+# the website every video that isn't due within the next 8 days (or the last 3). Nothing is removed from the repo.
+# This keeps that list up to date: after every autopost run (every 15 minutes in the day), when the schedule changes,
+# and on GitHub's timer as a backup. It only pushes when the list changes, about once a day. Its push only touches
+# docs/_config.yml and goes on top of whatever is on main, so it can't undo a posted.json record. Four times a day it
+# also checks the website serves every file due in the next 48 hours, and opens an issue if not.
+
+on:
+  workflow_run:
+    workflows: ['Instagram autopost', 'Hub feed']    # the hub's merges don't start "push" runs
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ['schedule.json', 'platforms/**', 'docs/media/**', 'tools/pages_window.py', '.github/workflows/pages-window.yml']
+  schedule:
+    - cron: '41 0,6,12,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write    # to push docs/_config.yml
+  issues: write      # to open an issue if media due in the next 48 hours is offline
+
+concurrency:
+  group: pages-window
+  cancel-in-progress: false
+
+jobs:
+  window:
+    runs-on: ubuntu-latest    # GitHub's machine, not the Mac: it never calls Instagram
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none        # no media download: the script reads names and dates with git
+          sparse-checkout: tools
+      - name: Update the list of videos left out of the website
+        env:
+          GH_TOKEN: ${{ github.token }}    # reads file sizes from GitHub's API, to keep the site under 850 MB
+        run: python3 tools/pages_window.py --push
+      - name: Check the website serves everything due in the next 48 hours
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+        run: python3 tools/pages_window.py --check-online
