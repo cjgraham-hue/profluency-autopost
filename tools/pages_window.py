@@ -16,8 +16,8 @@ video goes back online by itself once its date is AHEAD_DAYS away. The list chan
   python3 tools/pages_window.py --write         write docs/_config.yml from this checkout's HEAD
   python3 tools/pages_window.py --push          (the workflow) work it out from GitHub's main and push
                                                 docs/_config.yml if it changed, trying again if main moved on
-  python3 tools/pages_window.py --check-online  check the website serves every file due in the next 48 hours;
-                                                if not, open an issue (the workflow does this four times a day)
+  python3 tools/pages_window.py --check-online  check the website serves every published file still to post, and
+                                                open an issue if one due in 48 hours is missing (4 times a day)
   --today 2026-12-24                            pretend it's another day (testing)
 
 Runs from .github/workflows/pages-window.yml after every autopost run, on changes to the schedule, and on a timer.
@@ -151,26 +151,33 @@ def main(args):
     print('Could not push docs/_config.yml after 6 tries.'); return 1
 
 def check_online():
-    """Every file of every Instagram item not yet posted and due in the next 48 hours must answer on the website.
-    If not, open an issue (one at a time), so Cameron hears before the post fails."""
+    """Every file of every Instagram item not yet posted must answer on the website if docs/_config.yml publishes it,
+    and every file due in the next 48 hours must be published. If anything due in 48 hours fails, open an issue
+    (one at a time), so Cameron hears before the post fails. Prints the result for every file it checked."""
     import urllib.request, urllib.parse
     base = os.environ.get('MEDIA_BASE_URL') or 'https://cjgraham-hue.github.io/profluency-autopost/media'
     items = show_json('HEAD', 'schedule.json')['items']
     try: state = show_json('HEAD', 'posted.json')
     except Exception: state = {}
-    now = dt.datetime.now(dt.timezone.utc); bad = []
+    try: listed = set(re.findall(r'"media/([^"]+)"', git('show', f'HEAD:{CONFIG}')))
+    except RuntimeError: listed = set()
+    now = dt.datetime.now(dt.timezone.utc); urgent, later, ok = [], [], 0
     for it in items:
         try: at = dt.datetime.fromisoformat(it['post_at'])
         except Exception: continue
-        if it['id'] in state or it.get('hold') or not now - dt.timedelta(hours=1) <= at <= now + dt.timedelta(hours=48): continue
+        if it['id'] in state or it.get('hold') or at < now - dt.timedelta(hours=1): continue
+        soon = at <= now + dt.timedelta(hours=48)
         for name in dict.fromkeys([it.get('media')] + list(it.get('slides') or []) + [it.get('cover')]):
             if not name: continue
             url = base.rstrip('/') + '/' + urllib.parse.quote(name)
-            try: urllib.request.urlopen(urllib.request.Request(url, method='HEAD'), timeout=30).close()
-            except Exception as e: bad.append(f'- {it["id"]} ({it["post_at"]}): {url} ({e})')
-    print(f'Checked the website for files due in the next 48 hours: {len(bad)} offline.')
-    if not bad: return 0
-    print('\n'.join(bad))
+            if name in listed:
+                if soon: urgent.append(f'- {it["id"]} ({it["post_at"]}): {name} is left out of the website by {CONFIG}')
+                continue
+            try: urllib.request.urlopen(urllib.request.Request(url, method='HEAD'), timeout=30).close(); ok += 1
+            except Exception as e: (urgent if soon else later).append(f'- {it["id"]} ({it["post_at"]}): {url} ({e})')
+    print(f'Website check: {ok} published files answer; {len(urgent)} due in 48 hours missing; {len(later)} due later missing.')
+    for line in urgent + later: print(line)
+    if not urgent: return 0
     repo, title = os.environ.get('GITHUB_REPOSITORY'), 'Website: media due in the next 48 hours is offline'
     if repo:
         q = subprocess.run(['gh', 'api', f'repos/{repo}/issues?state=open&per_page=100', '--jq', f'.[] | select(.title == "{title}") | .number'],
@@ -178,7 +185,7 @@ def check_online():
         if not q:
             body = ('These files are due to post within 48 hours but the GitHub Pages site does not serve them, so the posts '
                     'will fail. Check the latest "pages build and deployment" run in Actions, then run "Pages media window".\n\n'
-                    + '\n'.join(bad))
+                    + '\n'.join(urgent))
             subprocess.run(['gh', 'api', f'repos/{repo}/issues', '-f', f'title={title}', '-f', f'body={body}'], check=False)
     return 1
 
