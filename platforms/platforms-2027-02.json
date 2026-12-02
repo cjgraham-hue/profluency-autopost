@@ -1,6 +1,6 @@
 {
  "month": "2027-02",
- "covers": "Mixed Signals season three, episodes 5 and 6 (Thu 4 and 11 Feb 2027); the rest of February is not planned yet",
+ "covers": "Mixed Signals season three, episodes 5 to 7 (Thu 4, 11 and 18 Feb 2027); the rest of February is not planned yet",
  "image_base": "https://cjgraham-hue.github.io/profluency-autopost/",
  "video_base": "https://cjgraham-hue.github.io/profluency-autopost/media/",
  "pins": [],
@@ -26,8 +26,19 @@
    "altered_content": false,
    "status": "to do",
    "note": "Mixed Signals S3/E6, added 1 Dec 2026 at the Instagram Reel's time."
+  },
+  {
+   "id": "2027-02-18-1700-reel",
+   "date": "2027-02-18",
+   "time": "17:00",
+   "video": "2027-02-18-1700-reel.mp4",
+   "title": "La scarpetta (Sunday lunch in Italy) Mixed Signals, episode 7",
+   "description": "Sunday lunch. Italy: la scarpetta, the clean plate\n\nBetter with the sound on.\n\nRobin turns up on Nonna Rosa's wooden spoon in a Bologna kitchen, just in time for Sunday lunch. The whole family wipe their plates clean with bread, and Robin thinks they're still hungry.\n\nIn Italy, mopping up the last of the sauce with a piece of bread is \"fare la scarpetta\": doing the little shoe. At home and among friends, a plate wiped clean is the best compliment the cook can get.\n\nIt's harmattan season in West Africa: from late November to mid March, a dry, dusty wind blows south from the Sahara.\n\nEpisode 7 of 8. Where will the harmattan carry Robin next?\n\nHungry or thankful?\n\nProFluency. Every culture starts with a conversation. profluency.co.uk\n\n#MixedSignals #Italy #ItalianFood #Etiquette #Shorts",
+   "altered_content": false,
+   "status": "to do",
+   "note": "Mixed Signals S3/E7, added 2 Dec 2026 at the Instagram Reel's time."
   }
  ],
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "boards_created": []
 }
