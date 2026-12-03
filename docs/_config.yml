@@ -1,6 +1,6 @@
 # Written by tools/pages_window.py: do not edit by hand.
 # GitHub Pages leaves these videos out of the website to stay under its 1 GB limit. They are all still in
-# docs/media in this repo. Published: pictures, and videos due Sun 29 Nov to Thu 10 Dec 2026 (UK).
+# docs/media in this repo. Published: pictures, and videos due Mon 30 Nov to Fri 11 Dec 2026 (UK).
 # A video goes back online by itself as its date comes near.
 exclude:
   - "media/2026-11-02-0830-story.mp4"
@@ -21,6 +21,7 @@ exclude:
   - "media/2026-11-26-1830-story.mp4"
   - "media/2026-11-28-0930-story.mp4"
   - "media/2026-11-28-1030-reel.mp4"
+  - "media/2026-11-29-1300-story-v2.mp4"
   - "media/2026-11-30-0830-story.mp4"
   - "media/2026-11-30-1930-reel-v2.mp4"
   - "media/2026-11-30-1930-reel.mp4"
@@ -75,14 +76,11 @@ exclude:
   - "media/2026-12-10-1800-story-v2.mp4"
   - "media/2026-12-10-1800-story.mp4"
   - "media/2026-12-11-1100-story-v2.mp4"
-  - "media/2026-12-11-1100-story-v3.mp4"
   - "media/2026-12-11-1100-story.mp4"
   - "media/2026-12-11-1800-story-v2.mp4"
-  - "media/2026-12-11-1800-story-v3.mp4"
   - "media/2026-12-11-1800-story.mp4"
   - "media/2026-12-11-1930-reel-v2.mp4"
   - "media/2026-12-11-1930-reel-v3.mp4"
-  - "media/2026-12-11-1930-reel-v4.mp4"
   - "media/2026-12-11-1930-reel.mp4"
   - "media/2026-12-12-1100-story-v2.mp4"
   - "media/2026-12-12-1100-story-v3.mp4"
