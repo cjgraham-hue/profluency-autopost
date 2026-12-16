@@ -23,7 +23,7 @@ Once that's done, it starts by itself. The first automatic post is **Mon 19 Oct 
 
 ## Posting rhythm (from 29 Oct 2026)
 
-- **Stories:** 1 a day, at 18:00 UK time (cut from 2 a day on 16 Dec 2026; the 11:00 stories from 17 Dec to 31 Jan are on hold, not deleted).
+- **Stories:** at most 1 a day, at 18:00 UK time (cut from 2 a day on 16 Dec 2026; the 11:00 stories from 17 Dec to 31 Jan are on hold, not deleted). No sticker stories (poll, question, link or replies): Cameron forgets to add stickers by hand, so from 16 Dec 2026 those are on hold and new months plan plain stories only.
 - **Carousels:** 1 or 2 a week, on Tuesday and Saturday. No more single-image feed posts.
 - **Reels:** 2 or 3 a week, on Monday, Wednesday and Friday at 19:30, shared to the feed. Each Reel should be 15 to 30 seconds long with real sound (music you have the rights to, or a voiceover) in the MP4 itself. The API can't add music from Instagram's library, and `publish.py` doesn't check a Reel's length or sound, so check them before they're scheduled.
 - **Carousels in `schedule.json`:** `"type": "carousel"`, with `"slides"` listing 2 to 10 files in order (all 4:5, 1080 × 1350) and `"media"` set to the first slide. The caption ends with 3 to 5 hashtags.
