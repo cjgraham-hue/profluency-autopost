@@ -1,0 +1,163 @@
+{
+ "kind": "carousel",
+ "id": "2027-01-09-1030-carousel",
+ "brand": "profluency",
+ "slideDuration": 7,
+ "caption": "How five cultures welcome you to the table.\n\nIn Spain the talk after the meal has a name, sobremesa. In Japan people say itadakimasu before eating. In Iran a first offer is often politely refused, so you offer again. In Georgia a tamada leads the toasts, and in Ethiopia a gursha, a mouthful fed to someone by hand, is a sign of care.\n\nHow does your family make someone feel welcome?\n\n#culture #hospitality #connection #profluency",
+ "slides": [
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Around the world",
+     "main": {
+      "text": "How five cultures *welcome* you to the table.",
+      "from": -1,
+      "to": -1
+     },
+     "diagram": {
+      "type": "table",
+      "talk": true,
+      "seats": 6,
+      "r": 0.34
+     },
+     "foot": {
+      "text": "Swipe"
+     },
+     "mainSize": 84
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Spain",
+     "main": {
+      "text": "Nobody rushes off. The talk after the meal even has a name: *sobremesa*.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "pause"
+     },
+     "labelAt": 0.05,
+     "foot": {
+      "text": "2 / 7"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Japan",
+     "main": {
+      "text": "Before eating, people say *itadakimasu*, a thank you for the meal.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "nod",
+      "a": "THE COOK",
+      "b": "THE GUEST"
+     },
+     "labelAt": 0.05,
+     "foot": {
+      "text": "3 / 7"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Iran",
+     "main": {
+      "text": "A first offer is often politely *refused*, so offer again.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "reach"
+     },
+     "labelAt": 0.05,
+     "foot": {
+      "text": "4 / 7"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Georgia",
+     "main": {
+      "text": "A *tamada* leads the toasts, and each toast tells a story.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "spark"
+     },
+     "labelAt": 0.05,
+     "foot": {
+      "text": "5 / 7"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Ethiopia",
+     "main": {
+      "text": "A *gursha* is a mouthful fed to someone by hand, as a sign of care.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "table",
+      "talk": true,
+      "seats": 4,
+      "r": 0.3
+     },
+     "labelAt": 0.05,
+     "foot": {
+      "text": "6 / 7"
+     }
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Over to you",
+     "main": {
+      "text": "How does your family make someone feel *welcome*?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "doorway"
+     },
+     "labelAt": 0.05,
+     "foot": {
+      "text": "7 / 7"
+     }
+    }
+   ]
+  }
+ ]
+}

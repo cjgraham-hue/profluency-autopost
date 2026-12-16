@@ -1,0 +1,61 @@
+{
+ "note": "Remix of 8 January Reels (16 Dec 2026, Cameron's go): ProFluency, British English, culture and connection. Voiceover in 'Cameron pro' covers sections 01 to 03; section 04 is the list with chimes, no voice. Voice pending ElevenLabs credits (reset Thu 24 Dec 2026). Covers: docs/media/<id>-cover-v4.jpg.",
+ "reels": [
+  {"id": "2027-01-01-1930-reel", "lane": "Culture date", "picture": null,
+   "beats": [
+    {"label": "New year", "main": "The year begins with a *question*.", "vo": "The year begins with a question. Not a resolution, not a plan. A question.", "diagram": {"type": "chips", "items": ["NOT A RESOLUTION", "NOT A PLAN", "A QUESTION"]}},
+    {"label": "The idea", "main": "The first conversations of a year tend to set its *tone*.", "vo": "The first conversations of a year tend to set its tone. Who you sit with, and what you ask them.", "diagram": {"type": "table", "talk": true}},
+    {"label": "Why it matters", "main": "A good question tells someone you want to *know* them.", "vo": "A good question tells someone you actually want to know them. That's where every connection starts.", "diagram": {"type": "door"}},
+    {"label": "Three things to try", "list": ["Ask someone what they're looking *forward* to.", "Ask an older relative about their first *job*.", "Ask a neighbour how they spent *New Year*."]}],
+   "caption": "The year begins with a question.\n\nNot a resolution or a plan. Just one good question, asked of someone you'd like to know better. The first conversations of a year have a way of setting its tone.\n\nWho will you ask first this year, and what will you ask them?\n\n#newyear #conversation #connection #profluency"},
+  {"id": "2027-01-08-1930-reel", "lane": "Moment", "picture": "r04.jpg",
+   "beats": [
+    {"label": "A moment", "main": "The day your partner's family stops speaking *slowly* for you.", "vo": "There's a moment, at your partner's family table, when they stop speaking slowly for you.", "diagram": {"type": "table", "arrive": true}},
+    {"label": "The idea", "main": "It isn't a test. It's a sign you *belong*.", "vo": "It can feel like being dropped in the deep end. But it isn't a test. It usually means they've stopped treating you as a guest.", "diagram": {"type": "doors", "a": "GUEST", "b": "FAMILY"}},
+    {"label": "Why it matters", "main": "Being included *imperfectly* beats being handled carefully.", "vo": "Being included imperfectly is better than being handled carefully. You'll miss words. You'll still be part of it.", "diagram": {"type": "table", "connect": true}},
+    {"label": "Three things to try", "list": ["Say when you're *lost*, with a smile.", "Ask for that story *again* later.", "Laugh first, ask what was *funny* after."]}],
+   "caption": "The day your partner's family stops speaking slowly for you.\n\nIt can feel like being dropped in the deep end. It isn't a test. It usually means they've stopped treating you as a guest.\n\nDo you remember the moment it happened to you?\n\n#interculturalcouples #bilingualfamily #connection #profluency"},
+  {"id": "2027-01-13-1930-reel", "lane": "Moment", "picture": "r02.jpg",
+   "beats": [
+    {"label": "A moment", "main": "The first time someone saves you a *seat*.", "vo": "Somewhere new, there's a small moment that changes everything. The first time someone saves you a seat.", "diagram": {"type": "table", "arrive": true}},
+    {"label": "The idea", "main": "Belonging often starts before you speak the *language* well.", "vo": "It often happens long before you speak the language well. Someone has noticed you, and kept a space for you.", "diagram": {"type": "door"}},
+    {"label": "Why it matters", "main": "Small gestures say what words *can't* yet.", "vo": "Small gestures say what words can't yet. And they're easy to pass on.", "diagram": {"type": "chips", "items": ["A SEAT", "A NOD", "YOUR NAME"]}},
+    {"label": "Three things to try", "list": ["Save a seat for the *newest* person.", "Learn to say their *name* properly.", "Ask them one question about *home*."]}],
+   "caption": "The first time someone saves you a seat.\n\nSomewhere new, it's often a small gesture that changes things, long before you speak the language well. Someone noticed you and kept a space for you.\n\nWho saved you a seat when you were new?\n\n#movingabroad #belonging #connection #profluency"},
+  {"id": "2027-01-15-1930-reel", "lane": "One question", "picture": null,
+   "beats": [
+    {"label": "One question", "main": "Who taught you how to be a *guest*?", "vo": "Here's a question worth asking this week. Who taught you how to be a guest?", "diagram": {"type": "door"}},
+    {"label": "The idea", "main": "Every family has its own *rules* for visiting.", "vo": "Every family has its own rules. Shoes off, or shoes on. Bring flowers, or never bring flowers. Offer to help, or stay out of the kitchen.", "diagram": {"type": "chips", "items": ["SHOES OFF", "BRING FLOWERS", "STAY OUT OF THE KITCHEN"]}},
+    {"label": "Why it matters", "main": "Our answers say a lot about where we're *from*.", "vo": "The answers say a lot about where we come from. And they're a lovely way into someone else's story.", "diagram": {"type": "rooms", "a": "YOURS", "b": "THEIRS"}},
+    {"label": "Three things to try", "list": ["Ask it at your next *dinner*.", "Share a rule you once *broke*.", "Ask what surprised them *abroad*."]}],
+   "caption": "Who taught you how to be a guest?\n\nEvery family has its own rules. Shoes off or on. Bring flowers, or never bring flowers. Offer to help, or stay out of the kitchen. The answers say a lot about where we come from.\n\nWhat was the rule in your house?\n\n#culture #conversationstarters #connection #profluency"},
+  {"id": "2027-01-18-1930-reel", "lane": "Word", "picture": "r06.jpg", "say": "gezellig: Dutch, roughly khuh-ZELL-ikh",
+   "beats": [
+    {"label": "A word from Dutch", "main": "*Gezellig*. The warmth of being together.", "vo": "In Dutch there's a word, gezellig. It's hard to translate. Cosy comes close, but it's more about people than places.", "diagram": {"type": "chips", "items": ["COSY", "TOGETHER", "AT EASE"]}},
+    {"label": "The idea", "main": "A room is gezellig because of who's *in* it.", "vo": "A café can be gezellig. So can a kitchen, or a long evening with friends. It's the feeling of being comfortable together.", "diagram": {"type": "table", "talk": true}},
+    {"label": "Why it matters", "main": "Warmth is something we *make* for each other.", "vo": "It's a reminder that warmth isn't only about the setting. It's something we make for each other.", "diagram": {"type": "door"}},
+    {"label": "Three things to try", "list": ["Invite someone round for no *reason*.", "Leave the TV *off* for an evening.", "Let the conversation run *long*."]}],
+   "caption": "Gezellig.\n\nIn Dutch, gezellig is that warm feeling of being comfortable together. Cosy comes close, but it's more about people than places. A café can be gezellig, so can a kitchen or a long evening with friends.\n\nWhat's the word for that feeling where you're from?\n\n#gezellig #wordsfromotherlanguages #connection #profluency"},
+  {"id": "2027-01-20-1930-reel", "lane": "Moment", "picture": "r10.jpg",
+   "beats": [
+    {"label": "A moment", "main": "When “Where are you from?” becomes “Tell me about *home*.”", "vo": "Where are you from? It's often the first thing people ask. The better moment comes when it turns into: tell me about home.", "diagram": {"type": "chips", "items": ["WHERE ARE YOU FROM?", "TELL ME ABOUT HOME"]}},
+    {"label": "The idea", "main": "One question files you. The other *invites* you.", "vo": "The first question puts you in a box. The second one invites you to tell your own story.", "diagram": {"type": "doors", "a": "A BOX", "b": "A STORY"}},
+    {"label": "Why it matters", "main": "Most of us want to be *known*, not placed.", "vo": "Most of us want to be known, not placed. That small change makes all the difference.", "diagram": {"type": "rooms", "a": "PLACED", "b": "KNOWN"}},
+    {"label": "Three things to try", "list": ["Ask what they'd show you *first* there.", "Ask what home *sounds* like.", "Ask what they'd *cook* for you."]}],
+   "caption": "When “Where are you from?” becomes “Tell me about home.”\n\nThe first question puts people in a box. The second invites them to tell their own story. Most of us want to be known, not placed.\n\nWhat's a question that made you feel truly listened to?\n\n#movingabroad #belonging #conversation #profluency"},
+  {"id": "2027-01-25-1930-reel", "lane": "One question", "picture": null,
+   "beats": [
+    {"label": "One question", "main": "What did your family always talk about at *dinner*?", "vo": "One question for this week. What did your family always talk about at dinner?", "diagram": {"type": "table", "talk": true}},
+    {"label": "The idea", "main": "Every table has its favourite *topics*.", "vo": "Every table has its favourite topics. Football. Politics. Who's getting married. Or nothing at all, just the radio.", "diagram": {"type": "chips", "items": ["FOOTBALL", "POLITICS", "WHO'S GETTING MARRIED"]}},
+    {"label": "Why it matters", "main": "It's a window into someone's *childhood*.", "vo": "Ask someone this, and you get a window into their childhood. It's a far better question than, so, what do you do?", "diagram": {"type": "door"}},
+    {"label": "Three things to try", "list": ["Ask someone you've known for *years*.", "Tell them your answer *first*.", "Ask which topic always started an *argument*."]}],
+   "caption": "What did your family always talk about at dinner?\n\nEvery table has its favourite topics. Football, politics, who's getting married, or nothing at all with the radio on. Ask someone this and you get a window into their childhood.\n\nWhat was it at your table?\n\n#conversationstarters #family #connection #profluency"},
+  {"id": "2027-01-29-1930-reel", "lane": "Word", "picture": "r11.jpg", "say": "hiraeth: Welsh, roughly HEER-eyeth",
+   "beats": [
+    {"label": "A word from Welsh", "main": "*Hiraeth*. A longing for home.", "vo": "In Welsh there's a word, hiraeth. It's a longing for home. Sometimes for a home you can't go back to.", "diagram": {"type": "door"}},
+    {"label": "The idea", "main": "You can be happy where you are and still miss a *home* elsewhere.", "vo": "Anyone who has moved knows a version of it. You can be happy where you are, and still carry a home that's somewhere else.", "diagram": {"type": "doors", "a": "HERE", "b": "HOME"}},
+    {"label": "Why it matters", "main": "Naming a feeling makes it easier to *share*.", "vo": "Giving a feeling a name makes it easier to talk about. And easier to notice in someone else.", "diagram": {"type": "table", "connect": true}},
+    {"label": "Three things to try", "list": ["Ask someone what they *miss* about home.", "Cook something from *their* home together.", "Learn one word in their *language*."]}],
+   "caption": "Hiraeth.\n\nIn Welsh, hiraeth is a longing for home, sometimes for a home you can't go back to. Anyone who has moved knows a version of it: happy where you are, still carrying a home that's somewhere else.\n\nIs there a word for this in your language?\n\n#hiraeth #wordsfromotherlanguages #movingabroad #profluency"}
+ ]
+}

@@ -460,15 +460,6 @@
    "follow_up": "This story was made for a link sticker to https://profluency.co.uk/journal/talking-with-your-partners-family/. To add it, save the story from Instagram, then post it again with the sticker."
   },
   {
-   "id": "2026-10-31-1300-story",
-   "post_at": "2026-10-31T18:00:00+00:00",
-   "type": "story_video",
-   "media": "2026-10-31-1300-story-v2.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "2026-10-21 restyle/2026-10-31-1300-story-v2.mp4"
-  },
-  {
    "id": "2026-10-31-1830-story",
    "post_at": "2026-10-31T11:00:00+00:00",
    "type": "story_image",
@@ -479,13 +470,13 @@
    "hold": "Gap fill, 29 Oct 2026: this slot now holds a Journal link story for that day's \"Someone in Spanish\" carousel"
   },
   {
-   "id": "2026-11-01-0930-story",
-   "post_at": "2026-11-01T11:00:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-01-0930-story-v2.jpg",
+   "id": "2026-10-31-1300-story",
+   "post_at": "2026-10-31T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2026-10-31-1300-story-v2.mp4",
    "caption": "",
    "first_comment": "",
-   "source": "2026-10-21 restyle/2026-11-01-0930-story-v2.jpg"
+   "source": "2026-10-21 restyle/2026-10-31-1300-story-v2.mp4"
   },
   {
    "id": "2026-11-01-1030-post",
@@ -496,6 +487,15 @@
    "first_comment": "",
    "source": "2026-10-21 restyle/2026-11-01-1030-post-v2.jpg",
    "hold": "New rhythm from 29 Oct 2026: single-image feed post (the feed is now carousels on Tue and Sat, plus Reels)"
+  },
+  {
+   "id": "2026-11-01-0930-story",
+   "post_at": "2026-11-01T11:00:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-01-0930-story-v2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "2026-10-21 restyle/2026-11-01-0930-story-v2.jpg"
   },
   {
    "id": "2026-11-01-1300-story",
@@ -693,16 +693,6 @@
    "source": "Reels/19 Fri 6 Nov - Friday card (Reel).mp4"
   },
   {
-   "id": "2026-11-07-0830-story",
-   "post_at": "2026-11-07T18:00:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-07-0830-story-v2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "2026-10-21 restyle/2026-11-07-0830-story-v2.jpg",
-   "follow_up": "This story was made for a question sticker (\"Answer in the box below\"). To add it, save the story from Instagram, then post it again with the sticker."
-  },
-  {
    "id": "2026-11-07-0930-story",
    "post_at": "2026-11-07T09:30:00+00:00",
    "type": "story_image",
@@ -746,6 +736,16 @@
    "first_comment": "",
    "source": "2026-11 gap fill/artwork/2026-11-07-1100-story.jpg",
    "follow_up": "This story was made for a link sticker to https://profluency.co.uk/journal/they-liked-you-more-than-you-think/. To add it, save the story from Instagram, then post it again with the sticker."
+  },
+  {
+   "id": "2026-11-07-0830-story",
+   "post_at": "2026-11-07T18:00:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-07-0830-story-v2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "2026-10-21 restyle/2026-11-07-0830-story-v2.jpg",
+   "follow_up": "This story was made for a question sticker (\"Answer in the box below\"). To add it, save the story from Instagram, then post it again with the sticker."
   },
   {
    "id": "2026-11-07-1300-story",
@@ -942,13 +942,13 @@
    "source": "2026-10-21 restyle/2026-11-13-0830-story-v2.mp4"
   },
   {
-   "id": "2026-11-13-1230-story",
-   "post_at": "2026-11-20T11:00:00+00:00",
+   "id": "2026-11-20-1230-story",
+   "post_at": "2026-11-13T18:00:00+00:00",
    "type": "story_video",
-   "media": "2026-11-13-1230-story.mp4",
+   "media": "2026-11-20-1230-story.mp4",
    "caption": "",
    "first_comment": "",
-   "source": "Stories/26 Fri 13 Nov 2 - Friday card.jpg"
+   "source": "Animated stories/05 Fri 20 Nov 1 - Friday card (animated).mp4"
   },
   {
    "id": "2026-11-13-1930-post",
@@ -961,14 +961,14 @@
    "hold": "New rhythm from 29 Oct 2026: single-image feed post (the feed is now carousels on Tue and Sat, plus Reels)"
   },
   {
-   "id": "2026-11-14-0930-story",
-   "post_at": "2026-11-14T11:00:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-14-0930-story.jpg",
-   "caption": "",
+   "id": "2026-11-20-1930-reel",
+   "post_at": "2026-11-13T19:30:00+00:00",
+   "type": "reel",
+   "media": "2026-11-20-1930-reel.mp4",
+   "cover": "2026-11-20-1930-reel-cover.jpg",
+   "caption": "Esta noche, una pregunta para un amigo. Inglés: Tonight, a question for a friend.\n\nSome questions are easier to ask with a card in your hand. Draw one and read it out. Your friend does the rest.\n\nTonight’s card: “¿Qué es algo que aún no has compartido con un amigo y te gustaría hacerlo?” What is something you haven’t yet shared with a friend but would like to?\n\nDime Más Intermediate (B1–B2): 60 cards of real questions in Spanish, with English on every card. On Amazon UK, link in bio.\n\n#learnspanish #conversationcards #gamenight #spanishgames #dimemas",
    "first_comment": "",
-   "source": "Stories/27 Sat 14 Nov 1 - Journal.jpg",
-   "hold": "Gap fill, 29 Oct 2026: this slot now holds a Journal link story for that day's \"Someone in Spanish\" carousel"
+   "source": "Reels/05 Fri 20 Nov - Friday card (Reel).mp4"
   },
   {
    "id": "2026-11-14-1030-carousel",
@@ -984,6 +984,16 @@
    "caption": "Tercer intercambio y se os han acabado los temas. Inglés: Your third exchange, and you’ve run out of things to talk about.\n\nYa habéis hablado del tiempo. Dos veces. Prueba con esta:\n¿Qué sabe todo el mundo en tu país que aquí nadie entiende?\nInglés: What does everyone know back home that nobody gets here?\n\nIt works in both languages, which is the point of an exchange. One of you asks, the other tells. Then swap.\n\nFrom our Journal: “How to run a language exchange that doesn’t fizzle out”. The link is in today’s story.\n\n#languageexchange #intercambio #learnspanish #dimemas",
    "first_comment": "",
    "source": "2026-11 gap fill/artwork/2026-11-14-1030-carousel"
+  },
+  {
+   "id": "2026-11-14-0930-story",
+   "post_at": "2026-11-14T11:00:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-14-0930-story.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Stories/27 Sat 14 Nov 1 - Journal.jpg",
+   "hold": "Gap fill, 29 Oct 2026: this slot now holds a Journal link story for that day's \"Someone in Spanish\" carousel"
   },
   {
    "id": "2026-11-14-1100-story",
@@ -1005,6 +1015,16 @@
    "source": "Stories/27 Sat 14 Nov 2 - Six weeks to Christmas.jpg"
   },
   {
+   "id": "2026-11-15-1030-post",
+   "post_at": "2026-11-15T10:30:00+00:00",
+   "type": "post",
+   "media": "2026-11-15-1030-post-v2.jpg",
+   "caption": "Some conversations stay with you for years.\n\nToday is the last day of “Pull up a chair”. Thank you for every answer and story you shared with us.\n\nWhich conversation do you still think about?\n\n#meaningfulconversations #connection #sundaythoughts #belonging #profluency",
+   "first_comment": "",
+   "source": "2026-10-21 restyle/2026-11-15-1030-post-v2.jpg",
+   "hold": "New rhythm from 29 Oct 2026: single-image feed post (the feed is now carousels on Tue and Sat, plus Reels)"
+  },
+  {
    "id": "2026-11-15-1000-story",
    "post_at": "2026-11-15T11:00:00+00:00",
    "type": "story_video",
@@ -1014,14 +1034,23 @@
    "source": "2026-10-21 restyle/2026-11-15-1000-story-v2.mp4"
   },
   {
-   "id": "2026-11-15-1030-post",
-   "post_at": "2026-11-15T10:30:00+00:00",
-   "type": "post",
-   "media": "2026-11-15-1030-post-v2.jpg",
-   "caption": "Some conversations stay with you for years.\n\nToday is the last day of “Pull up a chair”. Thank you for every answer and story you shared with us.\n\nWhich conversation do you still think about?\n\n#meaningfulconversations #connection #sundaythoughts #belonging #profluency",
+   "id": "2026-11-15-1230-story-pocket-it-1",
+   "post_at": "2026-11-15T12:30:00+00:00",
+   "type": "story_video",
+   "media": "2026-11-15-1230-story-pocket-it-1.mp4",
+   "caption": "",
    "first_comment": "",
-   "source": "2026-10-21 restyle/2026-11-15-1030-post-v2.jpg",
-   "hold": "New rhythm from 29 Oct 2026: single-image feed post (the feed is now carousels on Tue and Sat, plus Reels)"
+   "source": "Pocket It testers 12 Nov, story set S1 Teaser, frame 1 of 2"
+  },
+  {
+   "id": "2026-11-15-1231-story-pocket-it-2",
+   "post_at": "2026-11-15T12:31:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-15-1231-story-pocket-it-2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S1 Teaser, frame 2 of 2",
+   "follow_up": "Made for a question sticker. Save it from Instagram, then post it again with a question sticker: \"Which language would you want it for?\""
   },
   {
    "id": "2026-11-15-1300-story",
@@ -1061,6 +1090,44 @@
    "first_comment": "",
    "source": "2026-10-21 restyle/2026-11-16-1230-story-v2.mp4",
    "hold": "New rhythm from 29 Oct 2026: a third story that day (2 a day now)"
+  },
+  {
+   "id": "2026-11-16-1230-reel-pocket-it",
+   "post_at": "2026-11-16T12:30:00+00:00",
+   "type": "reel",
+   "media": "2026-11-16-1230-reel-pocket-it.mp4",
+   "cover": "2026-11-16-1230-reel-pocket-it-cover.jpg",
+   "caption": "We're looking for about 40 people in the UK to test Pocket It, our new iPhone app.\n\nPocket It helps you find the right words for real conversations in another language and keeps them close for when you need them. It covers Spanish, French, Portuguese, Japanese, Korean, German and Italian. In the clip, a Spanish line from the Meet with laughter deck plays in a native voice and goes into Pocket. Then Sense shows how to say \"many thanks\".\n\nIt's an early test build, and we'd like to hear wherever something feels wrong. Trying it takes about ten minutes. It's free on iPhone through Apple's TestFlight app. Testing runs until Friday 4 December.\n\nSign up at profluency.co.uk/ranges/pocket-it/ and we'll email you the invitation straight away. The link is in our bio too.\n\n#languagelearning #learnlanguages #iphoneapp #betatesters",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, Reel 1 of 3"
+  },
+  {
+   "id": "2026-11-16-1235-story-pocket-it-1",
+   "post_at": "2026-11-16T12:35:00+00:00",
+   "type": "story_video",
+   "media": "2026-11-16-1235-story-pocket-it-1.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S2 Launch, frame 1 of 3"
+  },
+  {
+   "id": "2026-11-16-1237-story-pocket-it-3",
+   "post_at": "2026-11-16T12:40:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-16-1237-story-pocket-it-3.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S2 Launch, frame 3 of 3",
+   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\". Then save it to a Pocket It highlight on the profile."
+  },
+  {
+   "id": "2026-11-16-1236-story-pocket-it-2",
+   "post_at": "2026-11-16T12:44:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-16-1236-story-pocket-it-2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S2 Launch, frame 2 of 3"
   },
   {
    "id": "2026-11-16-1830-story",
@@ -1194,13 +1261,23 @@
    "source": "Animated stories/04 Thu 19 Nov 1 - Insight 05 (animated).mp4"
   },
   {
-   "id": "2026-11-19-1230-story",
-   "post_at": "2026-11-19T18:00:00+00:00",
+   "id": "2026-11-19-1230-story-pocket-it-1",
+   "post_at": "2026-11-19T12:30:00+00:00",
    "type": "story_video",
-   "media": "2026-11-19-1230-story-v2.mp4",
+   "media": "2026-11-19-1230-story-pocket-it-1.mp4",
    "caption": "",
    "first_comment": "",
-   "source": "2026-10-21 restyle/2026-11-19-1230-story-v2.mp4"
+   "source": "Pocket It testers 12 Nov, story set S3 How testing works, frame 1 of 2"
+  },
+  {
+   "id": "2026-11-19-1231-story-pocket-it-2",
+   "post_at": "2026-11-19T12:32:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-19-1231-story-pocket-it-2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S3 How testing works, frame 2 of 2",
+   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
   },
   {
    "id": "2026-11-19-1700-reel",
@@ -1213,6 +1290,15 @@
    "source": "Mixed Signals/Mixed_Signals_E6.mp4"
   },
   {
+   "id": "2026-11-19-1230-story",
+   "post_at": "2026-11-19T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2026-11-19-1230-story-v2.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "2026-10-21 restyle/2026-11-19-1230-story-v2.mp4"
+  },
+  {
    "id": "2026-11-19-1830-story",
    "post_at": "2026-11-19T18:30:00+00:00",
    "type": "story_video",
@@ -1223,13 +1309,13 @@
    "hold": "New rhythm from 29 Oct 2026: a third story that day (2 a day now)"
   },
   {
-   "id": "2026-11-20-1230-story",
-   "post_at": "2026-11-13T18:00:00+00:00",
+   "id": "2026-11-13-1230-story",
+   "post_at": "2026-11-20T11:00:00+00:00",
    "type": "story_video",
-   "media": "2026-11-20-1230-story.mp4",
+   "media": "2026-11-13-1230-story.mp4",
    "caption": "",
    "first_comment": "",
-   "source": "Animated stories/05 Fri 20 Nov 1 - Friday card (animated).mp4"
+   "source": "Stories/26 Fri 13 Nov 2 - Friday card.jpg"
   },
   {
    "id": "2026-11-20-1730-story",
@@ -1241,23 +1327,14 @@
    "source": "2026-10-21 restyle/2026-11-20-1730-story-v2.mp4"
   },
   {
-   "id": "2026-11-20-1930-reel",
-   "post_at": "2026-11-13T19:30:00+00:00",
+   "id": "2026-11-20-1930-reel-pocket-it",
+   "post_at": "2026-11-20T19:30:00+00:00",
    "type": "reel",
-   "media": "2026-11-20-1930-reel.mp4",
-   "cover": "2026-11-20-1930-reel-cover.jpg",
-   "caption": "Esta noche, una pregunta para un amigo. Inglés: Tonight, a question for a friend.\n\nSome questions are easier to ask with a card in your hand. Draw one and read it out. Your friend does the rest.\n\nTonight’s card: “¿Qué es algo que aún no has compartido con un amigo y te gustaría hacerlo?” What is something you haven’t yet shared with a friend but would like to?\n\nDime Más Intermediate (B1–B2): 60 cards of real questions in Spanish, with English on every card. On Amazon UK, link in bio.\n\n#learnspanish #conversationcards #gamenight #spanishgames #dimemas",
+   "media": "2026-11-20-1930-reel-pocket-it.mp4",
+   "cover": "2026-11-20-1930-reel-pocket-it-cover.jpg",
+   "caption": "How would you tell a friend that you've done something daft, in their language?\n\nAntes he hecho una tontería. ¿Quieres la versión corta?\nInglés: I did something ridiculous earlier. Want the short version?\n\nSpanish is one of seven languages in Pocket It, our new iPhone app, and this line comes from its Meet with laughter deck. Play it as often as you like, then tap to keep it in Pocket for the next time something daft happens.\n\nWe're still looking for testers in the UK until Friday 4 December. The test build costs nothing and runs on iPhone through Apple's TestFlight app. Sign up at profluency.co.uk/ranges/pocket-it/ (it's in our bio) and the invitation comes straight to your inbox.\n\n#languagelearning #languageexchange #iphoneapp #testflight",
    "first_comment": "",
-   "source": "Reels/05 Fri 20 Nov - Friday card (Reel).mp4"
-  },
-  {
-   "id": "2026-11-21-0930-story",
-   "post_at": "2026-11-21T11:00:00+00:00",
-   "type": "story_video",
-   "media": "2026-11-21-0930-story.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Animated stories/06 Sat 21 Nov 1 - Journal (animated).mp4"
+   "source": "Pocket It testers 12 Nov, Reel 2 of 3"
   },
   {
    "id": "2026-11-21-1030-reel",
@@ -1268,6 +1345,15 @@
    "caption": "Hello is where every conversation starts.\n\nWorld Hello Day was started in 1973 by two brothers, Brian and Michael McCormack. The idea: say hello to at least ten people today.\n\nThe neighbour, the bus driver, the person you always nod to but never speak to. Who’s first?\n\n#worldhelloday #hello #connection #conversationstarters #profluency",
    "first_comment": "",
    "source": "2026-10-21 restyle/2026-11-21-1030-reel-v2.mp4"
+  },
+  {
+   "id": "2026-11-21-0930-story",
+   "post_at": "2026-11-21T11:00:00+00:00",
+   "type": "story_video",
+   "media": "2026-11-21-0930-story.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Animated stories/06 Sat 21 Nov 1 - Journal (animated).mp4"
   },
   {
    "id": "2026-11-21-1300-story",
@@ -1325,6 +1411,25 @@
    "first_comment": "",
    "source": "2026-10-21 restyle/2026-11-23-1230-story-v2.mp4",
    "hold": "New rhythm from 29 Oct 2026: a third story that day (2 a day now)"
+  },
+  {
+   "id": "2026-11-23-1230-story-pocket-it-1",
+   "post_at": "2026-11-23T12:30:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-23-1230-story-pocket-it-1.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S4 Sense, frame 1 of 2"
+  },
+  {
+   "id": "2026-11-23-1231-story-pocket-it-2",
+   "post_at": "2026-11-23T12:33:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-23-1231-story-pocket-it-2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S4 Sense, frame 2 of 2",
+   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
   },
   {
    "id": "2026-11-23-1830-story",
@@ -1447,14 +1552,14 @@
    "source": "2026-10-21 restyle/2026-11-26-0830-story-v2.mp4"
   },
   {
-   "id": "2026-11-26-1230-story",
-   "post_at": "2026-11-26T18:00:00+00:00",
-   "type": "story_video",
-   "media": "2026-11-26-1230-story-v2.mp4",
+   "id": "2026-11-26-1230-story-pocket-it-1",
+   "post_at": "2026-11-26T12:30:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-26-1230-story-pocket-it-1.jpg",
    "caption": "",
    "first_comment": "",
-   "source": "2026-10-21 restyle/2026-11-26-1230-story-v2.mp4",
-   "follow_up": "This story was made for a link sticker to https://profluency.co.uk/journal/when-a-question-does-the-work/. To add it, save the story from Instagram, then post it again with the sticker."
+   "source": "Pocket It testers 12 Nov, story set S5 Pocket, frame 1 of 1",
+   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
   },
   {
    "id": "2026-11-26-1700-reel",
@@ -1465,6 +1570,16 @@
    "caption": "Better with the sound on.\nMixed Signals, episode 8, the season finale. Ever feel like you're talking two different languages?\nIn Japan, tipping isn't expected, and a waiter may run after you to give back your change. To thank them for a meal, say gochisōsama deshita.\nThat gold coin with the hole is five yen. In Japanese that's go en. It sounds like goen, a bond or connection, which is why many people see it as lucky.\nThat's season one. Where should Robin go next?\n@ProFluencyUK #MixedSignals #Japan #Tokyo #CultureShock #Etiquette",
    "first_comment": "",
    "source": "Mixed Signals/Mixed_Signals_E8.mp4"
+  },
+  {
+   "id": "2026-11-26-1230-story",
+   "post_at": "2026-11-26T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2026-11-26-1230-story-v2.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "2026-10-21 restyle/2026-11-26-1230-story-v2.mp4",
+   "follow_up": "This story was made for a link sticker to https://profluency.co.uk/journal/when-a-question-does-the-work/. To add it, save the story from Instagram, then post it again with the sticker."
   },
   {
    "id": "2026-11-26-1830-story",
@@ -1505,16 +1620,6 @@
    "source": "Reels/12 Fri 27 Nov - Friday card (Reel).mp4"
   },
   {
-   "id": "2026-11-28-0930-story",
-   "post_at": "2026-11-28T11:00:00+00:00",
-   "type": "story_video",
-   "media": "2026-11-28-0930-story.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Animated stories/13 Sat 28 Nov 1 - Journal (animated).mp4",
-   "hold": "Gap fill, 29 Oct 2026: this slot now holds a Journal link story for that day's \"Someone in Spanish\" carousel"
-  },
-  {
    "id": "2026-11-28-1030-carousel",
    "post_at": "2026-11-28T10:30:00+00:00",
    "type": "carousel",
@@ -1539,6 +1644,16 @@
    "first_comment": "",
    "source": "Animated feed posts/13 Sat 28 Nov - Gift (animated).mp4",
    "hold": "New rhythm from 29 Oct 2026: a fourth Reel that week (3 a week now). Its December gift message would suit an early December slot"
+  },
+  {
+   "id": "2026-11-28-0930-story",
+   "post_at": "2026-11-28T11:00:00+00:00",
+   "type": "story_video",
+   "media": "2026-11-28-0930-story.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Animated stories/13 Sat 28 Nov 1 - Journal (animated).mp4",
+   "hold": "Gap fill, 29 Oct 2026: this slot now holds a Journal link story for that day's \"Someone in Spanish\" carousel"
   },
   {
    "id": "2026-11-28-1100-story",
@@ -1589,6 +1704,16 @@
    "follow_up": "This story was made to have three to five of this week's replies on top. Save it from Instagram, then post it again with the replies, or share the replies as stories of their own."
   },
   {
+   "id": "2026-11-29-1930-reel-pocket-it",
+   "post_at": "2026-11-29T19:30:00+00:00",
+   "type": "reel",
+   "media": "2026-11-29-1930-reel-pocket-it.mp4",
+   "cover": "2026-11-29-1930-reel-pocket-it-cover.jpg",
+   "caption": "This is the last week to test Pocket It. Testing closes on Friday 4 December.\n\nIf you've been meaning to sign up, it only needs your email address at profluency.co.uk/ranges/pocket-it/ and the TestFlight invitation arrives straight away. Then give it ten minutes on your iPhone. Choose a deck for the language and the place you need and play a few lines out loud. If anything sounds off, or you get stuck, tell us.\n\n#languagelearning #polyglot #testflight #iphoneapps",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, Reel 3 of 3"
+  },
+  {
    "id": "2026-11-30-0830-story",
    "post_at": "2026-11-30T11:00:00+00:00",
    "type": "story_video",
@@ -1596,6 +1721,25 @@
    "caption": "",
    "first_comment": "",
    "source": "2026-10-21 restyle/2026-11-30-0830-story-v2.mp4"
+  },
+  {
+   "id": "2026-11-30-1230-story-pocket-it-1",
+   "post_at": "2026-11-30T12:30:00+00:00",
+   "type": "story_video",
+   "media": "2026-11-30-1230-story-pocket-it-1.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S6 Last week, frame 1 of 2"
+  },
+  {
+   "id": "2026-11-30-1231-story-pocket-it-2",
+   "post_at": "2026-11-30T12:31:00+00:00",
+   "type": "story_image",
+   "media": "2026-11-30-1231-story-pocket-it-2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S6 Last week, frame 2 of 2",
+   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
   },
   {
    "id": "2026-11-30-1230-story",
@@ -1662,6 +1806,25 @@
    "source": "Social plan 2026-12 v1, remade in the brand look 18 Nov 2026, English words 25 Nov 2026"
   },
   {
+   "id": "2026-12-02-1230-story-pocket-it-1",
+   "post_at": "2026-12-02T12:30:00+00:00",
+   "type": "story_image",
+   "media": "2026-12-02-1230-story-pocket-it-1.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S7 Last call, frame 1 of 2"
+  },
+  {
+   "id": "2026-12-02-1231-story-pocket-it-2",
+   "post_at": "2026-12-02T12:35:00+00:00",
+   "type": "story_image",
+   "media": "2026-12-02-1231-story-pocket-it-2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S7 Last call, frame 2 of 2",
+   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
+  },
+  {
    "id": "2026-12-02-1800-story",
    "post_at": "2026-12-02T18:00:00+00:00",
    "type": "story_video",
@@ -1708,6 +1871,24 @@
    "caption": "",
    "first_comment": "",
    "source": "Social plan 2026-12 v1, remade in the brand look 18 Nov 2026, English words 25 Nov 2026"
+  },
+  {
+   "id": "2026-12-04-1230-story-pocket-it-1",
+   "post_at": "2026-12-04T12:30:00+00:00",
+   "type": "story_image",
+   "media": "2026-12-04-1230-story-pocket-it-1.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S8 Last day, frame 1 of 2"
+  },
+  {
+   "id": "2026-12-04-1231-story-pocket-it-2",
+   "post_at": "2026-12-04T12:34:00+00:00",
+   "type": "story_image",
+   "media": "2026-12-04-1231-story-pocket-it-2.jpg",
+   "caption": "",
+   "first_comment": "",
+   "source": "Pocket It testers 12 Nov, story set S8 Last day, frame 2 of 2"
   },
   {
    "id": "2026-12-04-1800-story",
@@ -2632,187 +2813,6 @@
    "source": "Social plan 2026-12 v1, remade in the brand look 18 Nov 2026, English words 25 Nov 2026"
   },
   {
-   "id": "2026-11-16-1230-reel-pocket-it",
-   "post_at": "2026-11-16T12:30:00+00:00",
-   "type": "reel",
-   "media": "2026-11-16-1230-reel-pocket-it.mp4",
-   "cover": "2026-11-16-1230-reel-pocket-it-cover.jpg",
-   "caption": "We're looking for about 40 people in the UK to test Pocket It, our new iPhone app.\n\nPocket It helps you find the right words for real conversations in another language and keeps them close for when you need them. It covers Spanish, French, Portuguese, Japanese, Korean, German and Italian. In the clip, a Spanish line from the Meet with laughter deck plays in a native voice and goes into Pocket. Then Sense shows how to say \"many thanks\".\n\nIt's an early test build, and we'd like to hear wherever something feels wrong. Trying it takes about ten minutes. It's free on iPhone through Apple's TestFlight app. Testing runs until Friday 4 December.\n\nSign up at profluency.co.uk/ranges/pocket-it/ and we'll email you the invitation straight away. The link is in our bio too.\n\n#languagelearning #learnlanguages #iphoneapp #betatesters",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, Reel 1 of 3"
-  },
-  {
-   "id": "2026-11-20-1930-reel-pocket-it",
-   "post_at": "2026-11-20T19:30:00+00:00",
-   "type": "reel",
-   "media": "2026-11-20-1930-reel-pocket-it.mp4",
-   "cover": "2026-11-20-1930-reel-pocket-it-cover.jpg",
-   "caption": "How would you tell a friend that you've done something daft, in their language?\n\nAntes he hecho una tontería. ¿Quieres la versión corta?\nInglés: I did something ridiculous earlier. Want the short version?\n\nSpanish is one of seven languages in Pocket It, our new iPhone app, and this line comes from its Meet with laughter deck. Play it as often as you like, then tap to keep it in Pocket for the next time something daft happens.\n\nWe're still looking for testers in the UK until Friday 4 December. The test build costs nothing and runs on iPhone through Apple's TestFlight app. Sign up at profluency.co.uk/ranges/pocket-it/ (it's in our bio) and the invitation comes straight to your inbox.\n\n#languagelearning #languageexchange #iphoneapp #testflight",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, Reel 2 of 3"
-  },
-  {
-   "id": "2026-11-29-1930-reel-pocket-it",
-   "post_at": "2026-11-29T19:30:00+00:00",
-   "type": "reel",
-   "media": "2026-11-29-1930-reel-pocket-it.mp4",
-   "cover": "2026-11-29-1930-reel-pocket-it-cover.jpg",
-   "caption": "This is the last week to test Pocket It. Testing closes on Friday 4 December.\n\nIf you've been meaning to sign up, it only needs your email address at profluency.co.uk/ranges/pocket-it/ and the TestFlight invitation arrives straight away. Then give it ten minutes on your iPhone. Choose a deck for the language and the place you need and play a few lines out loud. If anything sounds off, or you get stuck, tell us.\n\n#languagelearning #polyglot #testflight #iphoneapps",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, Reel 3 of 3"
-  },
-  {
-   "id": "2026-11-15-1230-story-pocket-it-1",
-   "post_at": "2026-11-15T12:30:00+00:00",
-   "type": "story_video",
-   "media": "2026-11-15-1230-story-pocket-it-1.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S1 Teaser, frame 1 of 2"
-  },
-  {
-   "id": "2026-11-15-1231-story-pocket-it-2",
-   "post_at": "2026-11-15T12:31:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-15-1231-story-pocket-it-2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S1 Teaser, frame 2 of 2",
-   "follow_up": "Made for a question sticker. Save it from Instagram, then post it again with a question sticker: \"Which language would you want it for?\""
-  },
-  {
-   "id": "2026-11-16-1235-story-pocket-it-1",
-   "post_at": "2026-11-16T12:35:00+00:00",
-   "type": "story_video",
-   "media": "2026-11-16-1235-story-pocket-it-1.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S2 Launch, frame 1 of 3"
-  },
-  {
-   "id": "2026-11-16-1236-story-pocket-it-2",
-   "post_at": "2026-11-16T12:44:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-16-1236-story-pocket-it-2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S2 Launch, frame 2 of 3"
-  },
-  {
-   "id": "2026-11-16-1237-story-pocket-it-3",
-   "post_at": "2026-11-16T12:40:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-16-1237-story-pocket-it-3.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S2 Launch, frame 3 of 3",
-   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\". Then save it to a Pocket It highlight on the profile."
-  },
-  {
-   "id": "2026-11-19-1230-story-pocket-it-1",
-   "post_at": "2026-11-19T12:30:00+00:00",
-   "type": "story_video",
-   "media": "2026-11-19-1230-story-pocket-it-1.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S3 How testing works, frame 1 of 2"
-  },
-  {
-   "id": "2026-11-19-1231-story-pocket-it-2",
-   "post_at": "2026-11-19T12:32:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-19-1231-story-pocket-it-2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S3 How testing works, frame 2 of 2",
-   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
-  },
-  {
-   "id": "2026-11-23-1230-story-pocket-it-1",
-   "post_at": "2026-11-23T12:30:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-23-1230-story-pocket-it-1.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S4 Sense, frame 1 of 2"
-  },
-  {
-   "id": "2026-11-23-1231-story-pocket-it-2",
-   "post_at": "2026-11-23T12:33:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-23-1231-story-pocket-it-2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S4 Sense, frame 2 of 2",
-   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
-  },
-  {
-   "id": "2026-11-26-1230-story-pocket-it-1",
-   "post_at": "2026-11-26T12:30:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-26-1230-story-pocket-it-1.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S5 Pocket, frame 1 of 1",
-   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
-  },
-  {
-   "id": "2026-11-30-1230-story-pocket-it-1",
-   "post_at": "2026-11-30T12:30:00+00:00",
-   "type": "story_video",
-   "media": "2026-11-30-1230-story-pocket-it-1.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S6 Last week, frame 1 of 2"
-  },
-  {
-   "id": "2026-11-30-1231-story-pocket-it-2",
-   "post_at": "2026-11-30T12:31:00+00:00",
-   "type": "story_image",
-   "media": "2026-11-30-1231-story-pocket-it-2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S6 Last week, frame 2 of 2",
-   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
-  },
-  {
-   "id": "2026-12-02-1230-story-pocket-it-1",
-   "post_at": "2026-12-02T12:30:00+00:00",
-   "type": "story_image",
-   "media": "2026-12-02-1230-story-pocket-it-1.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S7 Last call, frame 1 of 2"
-  },
-  {
-   "id": "2026-12-02-1231-story-pocket-it-2",
-   "post_at": "2026-12-02T12:35:00+00:00",
-   "type": "story_image",
-   "media": "2026-12-02-1231-story-pocket-it-2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S7 Last call, frame 2 of 2",
-   "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/ranges/pocket-it/ with the sticker text \"Test Pocket It\"."
-  },
-  {
-   "id": "2026-12-04-1230-story-pocket-it-1",
-   "post_at": "2026-12-04T12:30:00+00:00",
-   "type": "story_image",
-   "media": "2026-12-04-1230-story-pocket-it-1.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S8 Last day, frame 1 of 2"
-  },
-  {
-   "id": "2026-12-04-1231-story-pocket-it-2",
-   "post_at": "2026-12-04T12:34:00+00:00",
-   "type": "story_image",
-   "media": "2026-12-04-1231-story-pocket-it-2.jpg",
-   "caption": "",
-   "first_comment": "",
-   "source": "Pocket It testers 12 Nov, story set S8 Last day, frame 2 of 2"
-  },
-  {
    "id": "2027-01-01-1100-story",
    "post_at": "2027-01-01T11:00:00+00:00",
    "type": "story_video",
@@ -3007,15 +3007,6 @@
    "hold": "Cameron cut stories to one a day (18:00) on 16 Dec 2026"
   },
   {
-   "id": "2027-01-08-1800-story",
-   "post_at": "2027-01-08T18:00:00+00:00",
-   "type": "story_video",
-   "media": "2027-01-08-1800-story.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Social plan 2027-01 v1"
-  },
-  {
    "id": "2027-01-08-1930-reel",
    "post_at": "2027-01-08T17:00:00+00:00",
    "type": "reel",
@@ -3025,6 +3016,33 @@
    "first_comment": "",
    "source": "Social plan 2027-01 v1",
    "test": "17:00 timing test, January 2027"
+  },
+  {
+   "id": "2027-01-08-1800-story",
+   "post_at": "2027-01-08T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-08-1800-story.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 v1"
+  },
+  {
+   "id": "2027-01-09-1030-carousel",
+   "post_at": "2027-01-09T10:30:00+00:00",
+   "type": "carousel",
+   "media": "2027-01-09-1030-carousel-1.jpg",
+   "slides": [
+    "2027-01-09-1030-carousel-1.jpg",
+    "2027-01-09-1030-carousel-2.mp4",
+    "2027-01-09-1030-carousel-3.mp4",
+    "2027-01-09-1030-carousel-4.mp4",
+    "2027-01-09-1030-carousel-5.mp4",
+    "2027-01-09-1030-carousel-6.mp4",
+    "2027-01-09-1030-carousel-7.mp4"
+   ],
+   "caption": "How five cultures welcome you to the table.\n\nIn Spain the talk after the meal has a name, sobremesa. In Japan people say itadakimasu before eating. In Iran a first offer is often politely refused, so you offer again. In Georgia a tamada leads the toasts, and in Ethiopia a gursha, a mouthful fed to someone by hand, is a sign of care.\n\nHow does your family make someone feel welcome?\n\n#culture #hospitality #connection #profluency",
+   "first_comment": "",
+   "source": "January remix, 16 Dec 2026 (moving slides)"
   },
   {
    "id": "2027-01-09-1100-story",
@@ -3131,15 +3149,6 @@
    "hold": "Cameron cut stories to one a day (18:00) on 16 Dec 2026"
   },
   {
-   "id": "2027-01-13-1800-story",
-   "post_at": "2027-01-13T18:00:00+00:00",
-   "type": "story_video",
-   "media": "2027-01-13-1800-story-v2.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Social plan 2027-01 v1"
-  },
-  {
    "id": "2027-01-13-1930-reel",
    "post_at": "2027-01-13T17:00:00+00:00",
    "type": "reel",
@@ -3149,6 +3158,15 @@
    "first_comment": "",
    "source": "Social plan 2027-01 v1",
    "test": "17:00 timing test, January 2027"
+  },
+  {
+   "id": "2027-01-13-1800-story",
+   "post_at": "2027-01-13T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-13-1800-story-v2.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 v1"
   },
   {
    "id": "2027-01-14-1100-story",
@@ -3210,6 +3228,24 @@
    "caption": "Hay una conversación que convierte un sitio en hogar. Inglés: There is one conversation that turns a place into home.\n\nMost people who have moved somewhere new can point to it, even years later. It is rarely the flat they found or the job. It is a conversation, often with someone they had not expected.\n\nIn Spanish there is a word that hints at this: arraigo, the feeling of being rooted somewhere. It comes from raíz, root. For many people who move, language is the last root to grow, and the one that makes the others hold.\n\nThe Journal piece on this is at the link in bio. It is about the conversations that make a new place feel like home, and what they tend to have in common.\n\nSign up to the Monday letter at the link in bio.\n\n¿Qué te hace sentir en casa en un sitio nuevo? Inglés: What makes you feel at home somewhere new?\n\n#languagelearning #learnspanish #spanishculture #lifeabroad #profluency",
    "first_comment": "",
    "source": "Social plan 2027-01 v1"
+  },
+  {
+   "id": "2027-01-16-1030-carousel",
+   "post_at": "2027-01-16T10:30:00+00:00",
+   "type": "carousel",
+   "media": "2027-01-16-1030-carousel-1.jpg",
+   "slides": [
+    "2027-01-16-1030-carousel-1.jpg",
+    "2027-01-16-1030-carousel-2.mp4",
+    "2027-01-16-1030-carousel-3.mp4",
+    "2027-01-16-1030-carousel-4.mp4",
+    "2027-01-16-1030-carousel-5.mp4",
+    "2027-01-16-1030-carousel-6.mp4",
+    "2027-01-16-1030-carousel-7.mp4"
+   ],
+   "caption": "Small talk, one step deeper.\n\nThe usual questions are fine. They just tend to get the usual answers. Change one word and people start telling you something real: not how was your weekend, but what was the best bit of it.\n\nWhich question do you wish people asked you more?\n\n#conversationstarters #smalltalk #connection #profluency",
+   "first_comment": "",
+   "source": "January remix, 16 Dec 2026 (moving slides)"
   },
   {
    "id": "2027-01-16-1100-story",
@@ -3316,15 +3352,6 @@
    "hold": "Cameron cut stories to one a day (18:00) on 16 Dec 2026"
   },
   {
-   "id": "2027-01-20-1800-story",
-   "post_at": "2027-01-20T18:00:00+00:00",
-   "type": "story_video",
-   "media": "2027-01-20-1800-story.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Social plan 2027-01 v1"
-  },
-  {
    "id": "2027-01-20-1930-reel",
    "post_at": "2027-01-20T17:00:00+00:00",
    "type": "reel",
@@ -3334,6 +3361,15 @@
    "first_comment": "",
    "source": "Social plan 2027-01 v1",
    "test": "17:00 timing test, January 2027"
+  },
+  {
+   "id": "2027-01-20-1800-story",
+   "post_at": "2027-01-20T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-20-1800-story.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 v1"
   },
   {
    "id": "2027-01-21-1100-story",
@@ -3396,6 +3432,25 @@
    "first_comment": "",
    "source": "Social plan 2027-01 v1",
    "hold": "Cameron held this near-repeat Reel on 16 Dec 2026 (feedback that Reels felt repetitive)"
+  },
+  {
+   "id": "2027-01-23-1030-carousel",
+   "post_at": "2027-01-23T10:30:00+00:00",
+   "type": "carousel",
+   "media": "2027-01-23-1030-carousel-1.jpg",
+   "slides": [
+    "2027-01-23-1030-carousel-1.jpg",
+    "2027-01-23-1030-carousel-2.mp4",
+    "2027-01-23-1030-carousel-3.mp4",
+    "2027-01-23-1030-carousel-4.mp4",
+    "2027-01-23-1030-carousel-5.mp4",
+    "2027-01-23-1030-carousel-6.mp4",
+    "2027-01-23-1030-carousel-7.mp4",
+    "2027-01-23-1030-carousel-8.mp4"
+   ],
+   "caption": "Everyone at the table shares a language you're still learning.\n\nEveryone is kind. It's just fast, and you're half a beat behind every sentence. The moments that shift it are rarely big. Someone slows down a little, or turns and asks you something by name.\n\nIf you're the one hosting this January, swipe for three small things to try.\n\nWhat's the smallest thing someone has done that made you feel included at a table?\n\n#languagelearning #bilinguallife #connection #profluency",
+   "first_comment": "",
+   "source": "January remix, 16 Dec 2026 (moving slides)"
   },
   {
    "id": "2027-01-23-1100-story",
@@ -3502,15 +3557,6 @@
    "hold": "Cameron cut stories to one a day (18:00) on 16 Dec 2026"
   },
   {
-   "id": "2027-01-27-1800-story",
-   "post_at": "2027-01-27T18:00:00+00:00",
-   "type": "story_video",
-   "media": "2027-01-27-1800-story.mp4",
-   "caption": "",
-   "first_comment": "",
-   "source": "Social plan 2027-01 v1"
-  },
-  {
    "id": "2027-01-27-1930-reel",
    "post_at": "2027-01-27T17:00:00+00:00",
    "type": "reel",
@@ -3520,6 +3566,15 @@
    "first_comment": "",
    "source": "Social plan 2027-01 v1",
    "test": "17:00 timing test, January 2027"
+  },
+  {
+   "id": "2027-01-27-1800-story",
+   "post_at": "2027-01-27T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-27-1800-story.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 v1"
   },
   {
    "id": "2027-01-28-1100-story",
@@ -3581,6 +3636,24 @@
    "caption": "Madrugada. Inglés: The hours between midnight and dawn.\n\nIn Spain the word madrugada does not just mean early morning. It names the hours that belong to nobody in particular: after the last people have gone home and before the first ones arrive somewhere new. The city is there but it is not quite itself.\n\nEnglish reaches for \"the small hours\" or \"the early hours\" and both are accurate and both fall slightly short. Madrugada holds the texture of that time, not just its position on a clock.\n\nIf you have ever been awake at that hour in a city where you do not speak the language, you will know that it has its own particular feeling. Quieter than you expected. More yours than you expected.\n\nSign up to the Monday letter at the link in bio.\n\n¿Qué haces tú a las tres de la madrugada? Inglés: What do you do at three in the morning?\n\n#madrugada #learnspanish #spanishwords #languagelearning #profluency",
    "first_comment": "",
    "source": "Social plan 2027-01 v1"
+  },
+  {
+   "id": "2027-01-30-1030-carousel",
+   "post_at": "2027-01-30T10:30:00+00:00",
+   "type": "carousel",
+   "media": "2027-01-30-1030-carousel-1.jpg",
+   "slides": [
+    "2027-01-30-1030-carousel-1.jpg",
+    "2027-01-30-1030-carousel-2.mp4",
+    "2027-01-30-1030-carousel-3.mp4",
+    "2027-01-30-1030-carousel-4.mp4",
+    "2027-01-30-1030-carousel-5.mp4",
+    "2027-01-30-1030-carousel-6.mp4",
+    "2027-01-30-1030-carousel-7.mp4"
+   ],
+   "caption": "Five conversations that make a new place feel like home.\n\nIt's rarely one big moment. It's the neighbour you finally talk to, the shopkeeper who remembers your usual, the colleague who asks you to lunch, the person who asks a second question, and the first time you're invited in.\n\nWhich one happened first for you?\n\n#movingabroad #belonging #connection #profluency",
+   "first_comment": "",
+   "source": "January remix, 16 Dec 2026 (moving slides)"
   },
   {
    "id": "2027-01-30-1100-story",
