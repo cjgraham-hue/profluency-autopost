@@ -1,0 +1,34 @@
+[
+ {"id":"2027-01-09-1030-carousel","label":"Around the table","picture":"r05.jpg","slides":[
+  {"type":"photo","bg":"cream","line":"How five cultures *welcome* you to the table."},
+  {"type":"word","bg":"peach","line":"sobremesa","sub":"Spain. The talk after the meal, when nobody rushes off."},
+  {"type":"text","bg":"cream","line":"In Japan, people say *itadakimasu* before eating.","sub":"A thank you to everyone who made the meal."},
+  {"type":"arch","bg":"charcoal","line":"In Iran, a first offer is often politely *refused*.","sub":"So you offer again.","pos":"30% center"},
+  {"type":"text","bg":"cream","line":"In Georgia, a *tamada* leads the toasts.","sub":"And each toast tells a story."},
+  {"type":"word","bg":"charcoal","line":"gursha","sub":"Ethiopia. A mouthful fed to someone by hand, as a sign of care."},
+  {"type":"text","bg":"peach","line":"How does your family make someone feel *welcome*?","sub":"Tell us below."}]},
+ {"id":"2027-01-16-1030-carousel","label":"Small talk","picture":"r07.jpg","slides":[
+  {"type":"photo","bg":"charcoal","line":"Small talk, one step *deeper*."},
+  {"type":"text","bg":"cream","line":"Not “How was your weekend?” but “What was the *best* bit?”"},
+  {"type":"arch","bg":"charcoal","line":"Not “What do you do?” but “What do you *enjoy* about it?”","pos":"70% center"},
+  {"type":"text","bg":"peach","line":"Not “Where are you from?” but “What's home *like*?”"},
+  {"type":"text","bg":"cream","line":"Not “Any plans?” but “What are you looking *forward* to?”"},
+  {"type":"text","bg":"charcoal","line":"Which question do you wish people asked you *more*?","sub":"Tell us below."}]},
+ {"id":"2027-01-23-1030-carousel","label":"A second language","picture":"s1.jpg","slides":[
+  {"type":"photo","bg":"peach","line":"Everyone at the table shares a language you're still *learning*."},
+  {"type":"text","bg":"cream","line":"You're half a *beat* behind every sentence.","sub":"Everyone is kind. It's just fast."},
+  {"type":"text","bg":"peach","line":"You reach for a word and find *air*."},
+  {"type":"arch","bg":"charcoal","line":"The moments that change it are rarely *big*.","sub":"If you're the host, three small things help.","pos":"20% 80%"},
+  {"type":"text","bg":"cream","line":"*Slow* down by half a beat.","sub":"For the host, 1 of 3"},
+  {"type":"text","bg":"peach","line":"Ask them something *directly*, by name.","sub":"For the host, 2 of 3"},
+  {"type":"text","bg":"cream","line":"Leave a *pause* they can step into.","sub":"For the host, 3 of 3"},
+  {"type":"text","bg":"charcoal","line":"What's the smallest thing someone did that made you feel *included*?","sub":"Tell us below."}]},
+ {"id":"2027-01-30-1030-carousel","label":"Somewhere new","picture":"r14.jpg","pos":"center 70%","slides":[
+  {"type":"photo","bg":"cream","line":"Five conversations that make a new place feel like *home*."},
+  {"type":"text","bg":"charcoal","line":"The neighbour you wave to, then finally *talk* to."},
+  {"type":"text","bg":"cream","line":"The shopkeeper who remembers your *usual*."},
+  {"type":"arch","bg":"peach","line":"The colleague who asks you to *lunch*.","pos":"center 40%"},
+  {"type":"text","bg":"cream","line":"The person who asks a *second* question."},
+  {"type":"text","bg":"peach","line":"The first time you're *invited* in."},
+  {"type":"text","bg":"charcoal","line":"Which one made somewhere new feel like *home* for you?","sub":"Tell us below."}]}
+]
