@@ -1,0 +1,10 @@
+[
+ {"id":"2027-01-01-1930","layout":"arch","bg":"cream","picture":"r01.jpg","label":"New year","line":"The year begins with a *question*.","sub":"Who will you ask first this year?"},
+ {"id":"2027-01-08-1930","layout":"full","picture":"r04.jpg","label":"A moment","line":"The day your partner's family stops speaking *slowly* for you.","sub":"It usually means they've stopped treating you as a guest."},
+ {"id":"2027-01-13-1930","layout":"arch","bg":"teal","picture":"r02.jpg","label":"A moment","line":"The first time someone saves you a *seat*.","sub":"It often happens long before you speak the language well."},
+ {"id":"2027-01-15-1930","layout":"full","picture":"r09.jpg","label":"One question","line":"Who taught you how to be a *guest*?","sub":"Shoes off or on. Flowers, or never flowers. Help in the kitchen, or stay out of it."},
+ {"id":"2027-01-18-1930","layout":"arch","bg":"charcoal","picture":"r06.jpg","label":"A word from Dutch","line":"*Gezellig*. The warmth of being together.","sub":"Cosy comes close, but it's more about people than places."},
+ {"id":"2027-01-20-1930","layout":"full","picture":"r10.jpg","label":"A moment","line":"When “Where are you from?” becomes “Tell me about *home*.”","sub":"One question files you. The other invites you in."},
+ {"id":"2027-01-25-1930","layout":"arch","bg":"peach","picture":"r08.jpg","label":"One question","line":"What did your family always talk about at *dinner*?","sub":"Football, politics, who's getting married, or just the radio."},
+ {"id":"2027-01-29-1930","layout":"full","picture":"r11.jpg","label":"A word from Welsh","line":"*Hiraeth*. A longing for home.","sub":"Sometimes for a home you can't go back to."}
+]
