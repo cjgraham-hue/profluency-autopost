@@ -3365,6 +3365,16 @@
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
   },
   {
+   "id": "2027-01-19-1800-story-b",
+   "post_at": "2027-01-19T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-19-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-19-1800-story"
+  },
+  {
    "id": "2027-01-20-1100-story",
    "post_at": "2027-01-20T11:00:00+00:00",
    "type": "story_video",
@@ -3428,6 +3438,16 @@
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
   },
   {
+   "id": "2027-01-21-1800-story-b",
+   "post_at": "2027-01-21T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-21-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-21-1800-story"
+  },
+  {
    "id": "2027-01-22-1100-story",
    "post_at": "2027-01-22T11:00:00+00:00",
    "type": "story_video",
@@ -3442,10 +3462,11 @@
    "id": "2027-01-22-1800-story",
    "post_at": "2027-01-22T18:00:00+00:00",
    "type": "story_video",
-   "media": "2027-01-22-1800-story-v2.mp4",
+   "media": "2027-01-22-1800-story-v3.mp4",
    "caption": "",
    "first_comment": "",
-   "source": "Social plan 2027-01 v1"
+   "source": "Social plan 2027-01 v1",
+   "note": "Words changed 19 Dec 2026 (Cameron approved): the remix changed or held this day's Reel, so the story now points at the Reel that posts"
   },
   {
    "id": "2027-01-22-1930-reel",
@@ -3457,6 +3478,16 @@
    "first_comment": "",
    "source": "Social plan 2027-01 v1",
    "hold": "Cameron held this near-repeat Reel on 16 Dec 2026 (feedback that Reels felt repetitive)"
+  },
+  {
+   "id": "2027-01-22-1930-reel-b",
+   "post_at": "2027-01-22T19:30:00+00:00",
+   "type": "reel",
+   "media": "2027-01-22-1930-reel-b.mp4",
+   "cover": "2027-01-22-1930-reel-b-cover.jpg",
+   "caption": "The first time you got the joke, in real time.\n\nHumour is often one of the last things to arrive in a new language. It leans on timing, and on things everyone at the table grew up with. Then one evening a line lands as it's said, and you're laughing along with everyone else.\n\nWhat's the first joke you understood in another language?\n\n#humour #languagelearning #connection #profluency",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread); frame Reel like the 16 Dec remix, words with a soft bed, no voiceover. Replaces the held near-repeat 2027-01-22-1930-reel"
   },
   {
    "id": "2027-01-23-1030-carousel",
@@ -3500,6 +3531,16 @@
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
   },
   {
+   "id": "2027-01-23-1800-story-b",
+   "post_at": "2027-01-23T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-23-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-23-1800-story"
+  },
+  {
    "id": "2027-01-24-1100-story",
    "post_at": "2027-01-24T11:00:00+00:00",
    "type": "story_video",
@@ -3522,6 +3563,16 @@
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
   },
   {
+   "id": "2027-01-24-1800-story-b",
+   "post_at": "2027-01-24T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-24-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-24-1800-story"
+  },
+  {
    "id": "2027-01-25-1100-story",
    "post_at": "2027-01-25T11:00:00+00:00",
    "type": "story_video",
@@ -3536,10 +3587,11 @@
    "id": "2027-01-25-1800-story",
    "post_at": "2027-01-25T18:00:00+00:00",
    "type": "story_video",
-   "media": "2027-01-25-1800-story.mp4",
+   "media": "2027-01-25-1800-story-v2.mp4",
    "caption": "",
    "first_comment": "",
-   "source": "Social plan 2027-01 v1"
+   "source": "Social plan 2027-01 v1",
+   "note": "Words changed 19 Dec 2026 (Cameron approved): the remix changed or held this day's Reel, so the story now points at the Reel that posts"
   },
   {
    "id": "2027-01-25-1930-reel",
@@ -3572,6 +3624,16 @@
    "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/journal/conversation-when-you-move-somewhere-new/",
    "source": "Social plan 2027-01 v1",
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
+  },
+  {
+   "id": "2027-01-26-1800-story-b",
+   "post_at": "2027-01-26T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-26-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-26-1800-story"
   },
   {
    "id": "2027-01-27-1100-story",
@@ -3637,14 +3699,24 @@
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
   },
   {
+   "id": "2027-01-28-1800-story-b",
+   "post_at": "2027-01-28T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-28-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-28-1800-story"
+  },
+  {
    "id": "2027-01-29-1100-story",
    "post_at": "2027-01-29T18:00:00+00:00",
    "type": "story_video",
-   "media": "2027-01-29-1100-story.mp4",
+   "media": "2027-01-29-1100-story-v2.mp4",
    "caption": "",
    "first_comment": "",
    "source": "Social plan 2027-01 v1",
-   "note": "Moved from 11:00 to 18:00 on 16 Dec 2026 (one story a day, no stickers)"
+   "note": "Moved from 11:00 to 18:00 on 16 Dec 2026 (one story a day, no stickers). Words changed 19 Dec 2026 (Cameron approved): the remix changed or held this day's Reel, so the story now points at the Reel that posts"
   },
   {
    "id": "2027-01-29-1800-story",
@@ -3708,6 +3780,16 @@
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
   },
   {
+   "id": "2027-01-30-1800-story-b",
+   "post_at": "2027-01-30T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-30-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-30-1800-story"
+  },
+  {
    "id": "2027-01-31-1100-story",
    "post_at": "2027-01-31T11:00:00+00:00",
    "type": "story_video",
@@ -3728,6 +3810,16 @@
    "follow_up": "Made for a link sticker. Save it from Instagram, then post it again with a link sticker to https://profluency.co.uk/#newsletter",
    "source": "Social plan 2027-01 v1",
    "hold": "Cameron, 16 Dec 2026: no sticker stories (polls, links, questions) as he forgets to add them by hand"
+  },
+  {
+   "id": "2027-01-31-1800-story-b",
+   "post_at": "2027-01-31T18:00:00+00:00",
+   "type": "story_video",
+   "media": "2027-01-31-1800-story-b.mp4",
+   "caption": "",
+   "first_comment": "",
+   "source": "Social plan 2027-01 gap fill, 19 Dec 2026 (the hub left these slots empty; Cameron approved in the thread)",
+   "note": "Plain story in place of the held sticker story 2027-01-31-1800-story"
   },
   {
    "id": "2027-02-04-1700-reel",
