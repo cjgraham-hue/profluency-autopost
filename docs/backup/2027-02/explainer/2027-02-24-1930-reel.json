@@ -1,0 +1,136 @@
+{
+ "id": "2027-02-24-1930-reel",
+ "brand": "profluency",
+ "duration": 40.49,
+ "voiceover": {
+  "from": "work/vo/2027-02-24-1930-reel.wav",
+  "until": 40.49,
+  "fade": 0.4
+ },
+ "chimes": [
+  38.74
+ ],
+ "stills": [
+  {
+   "t": 8.36,
+   "name": "2027-02-24-1930-reel-f1.jpg"
+  },
+  {
+   "t": 16.82,
+   "name": "2027-02-24-1930-reel-f2.jpg"
+  },
+  {
+   "t": 30.51,
+   "name": "2027-02-24-1930-reel-f3.jpg"
+  },
+  {
+   "t": 39.99,
+   "name": "2027-02-24-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "A word",
+   "end": 8.86,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Some languages have a word for the *end*.",
+    "from": 0.3,
+    "to": 3.58
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "OTSUKARESAMA DESHITA",
+      "at": 3.38
+     }
+    ]
+   }
+  },
+  {
+   "start": 8.86,
+   "num": "02",
+   "label": "The idea",
+   "end": 17.32,
+   "main": {
+    "text": "Thanks for the *effort*.",
+    "from": 8.98,
+    "to": 10.9
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "GOOD WORK",
+      "at": 11.85
+     },
+     {
+      "text": "THE WARMTH",
+      "at": 15.5
+     }
+    ]
+   }
+  },
+  {
+   "start": 17.32,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 31.01,
+   "main": {
+    "text": "A goodbye says what the talk was *for*.",
+    "from": 17.44,
+    "to": 20.56
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "SUGO HAESSEO",
+      "at": 17.39
+     },
+     {
+      "text": "MA'A SALAMA",
+      "at": 20.81
+     },
+     {
+      "text": "TAKE CARE",
+      "at": 25.39
+     }
+    ]
+   }
+  },
+  {
+   "start": 31.01,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Ask how their family says *goodbye*.",
+      "at": 31.08
+     },
+     {
+      "text": "Use it at the *door*.",
+      "at": 33.78
+     },
+     {
+      "text": "Notice what it *thanks* you for.",
+      "at": 36.13
+     }
+    ],
+    "allAt": 38.64
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 38.64
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

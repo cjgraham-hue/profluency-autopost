@@ -1,0 +1,155 @@
+{
+ "id": "2027-02-14-1930-reel",
+ "brand": "dimemas",
+ "duration": 39.47,
+ "voiceover": {
+  "from": "work/vo/2027-02-14-1930-reel.wav",
+  "until": 39.47,
+  "fade": 0.4
+ },
+ "chimes": [
+  37.72
+ ],
+ "stills": [
+  {
+   "t": 9.96,
+   "name": "2027-02-14-1930-reel-f1.jpg"
+  },
+  {
+   "t": 23.38,
+   "name": "2027-02-14-1930-reel-f2.jpg"
+  },
+  {
+   "t": 29.99,
+   "name": "2027-02-14-1930-reel-f3.jpg"
+  },
+  {
+   "t": 38.97,
+   "name": "2027-02-14-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "La frase · The line",
+   "end": 10.46,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Te *quiero*.",
+    "from": 0.05,
+    "to": 1.25
+   },
+   "en": {
+    "text": "I love you.",
+    "from": 0.05,
+    "to": 1.25
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "LA PAREJA",
+      "at": 5.98
+     },
+     {
+      "text": "LOS HIJOS",
+      "at": 7.36
+     },
+     {
+      "text": "LOS AMIGOS",
+      "at": 9.07
+     }
+    ]
+   }
+  },
+  {
+   "start": 10.46,
+   "num": "02",
+   "label": "La otra · The other one",
+   "end": 23.88,
+   "main": {
+    "text": "Te amo: en canciones y *poemas*.",
+    "from": 10.58,
+    "to": 13.14
+   },
+   "en": {
+    "text": "Te amo: in songs and poems.",
+    "from": 10.93,
+    "to": 13.49
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "TE AMO",
+      "at": 10.56
+     },
+     {
+      "text": "CANCIONES",
+      "at": 15.45
+     }
+    ]
+   }
+  },
+  {
+   "start": 23.88,
+   "num": "03",
+   "label": "El de cada día · The everyday one",
+   "end": 30.49,
+   "main": {
+    "text": "Te quiero es para *todos* los días.",
+    "from": 24.0,
+    "to": 26.8
+   },
+   "en": {
+    "text": "Te quiero is for every day.",
+    "from": 24.35,
+    "to": 27.15
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 23.98,
+    "keys": [
+     {
+      "at": 26.72,
+      "open": 1
+     }
+    ]
+   }
+  },
+  {
+   "start": 30.49,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "Te quiero *mucho*.",
+      "en": "I love you very much.",
+      "at": 30.56
+     },
+     {
+      "text": "Yo *también* te quiero.",
+      "en": "I love you too.",
+      "at": 32.51
+     },
+     {
+      "text": "Os quiero *mucho*.",
+      "en": "I love you all very much.",
+      "at": 36.04
+     }
+    ],
+    "allAt": 37.62
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 37.62
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

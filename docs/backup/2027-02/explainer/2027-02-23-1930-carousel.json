@@ -1,0 +1,229 @@
+{
+ "kind": "carousel",
+ "id": "2027-02-23-1930-carousel",
+ "brand": "profluency",
+ "slideDuration": 7,
+ "caption": "The second question is where you get to know their family.\n\nAt a first dinner with your partner's family, the first answers are usually the safe ones. Their uncle says he works in logistics. Their cousin says she's just back from Lisbon. Then the talk moves on.\n\nResearchers at Harvard, led by Karen Huang, studied online chats and speed dates. People who asked more questions, especially follow-up questions, were liked more by the people they spoke to.\n\nA follow-up shows you heard the first answer. It can be as small as \"What took you to Lisbon?\" or \"Tell me more about that.\"\n\nThere's more in the Journal, at the link in bio.\n\nDo you usually ask the second question? Yes or not yet?\n\n#conversation #meetingtheparents #followupquestions #profluency",
+ "slides": [
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "The second question",
+     "main": {
+      "text": "The *second* question is where you get to know them.",
+      "from": -1,
+      "to": -1
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "ONE",
+        "at": -5
+       },
+       {
+        "text": "TWO",
+        "at": -5
+       }
+      ]
+     },
+     "foot": {
+      "text": "Swipe"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "First answers",
+     "labelAt": 0.05,
+     "main": {
+      "text": "First answers are the *safe* ones: a job, a trip, the weather.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 6
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "A JOB",
+        "at": -5
+       },
+       {
+        "text": "A TRIP",
+        "at": 0.4
+       },
+       {
+        "text": "THE WEATHER",
+        "at": 0.8
+       }
+      ]
+     },
+     "foot": {
+      "text": "2 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "The research",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Harvard researchers found follow-up questions make people *like* you more.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 5
+     },
+     "diagram": {
+      "type": "rooms",
+      "start": -5,
+      "room": 0.5,
+      "end": 3.0,
+      "a": "YOU",
+      "b": "THEM"
+     },
+     "foot": {
+      "text": "3 / 8"
+     },
+     "mainSize": 64
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Try · 1 of 3",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Try: 'What took you *there*?'",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "doors",
+      "draw": -5,
+      "a": "HERE",
+      "b": "THERE",
+      "leave": 0.4,
+      "arrive": 1.8
+     },
+     "foot": {
+      "text": "4 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Try · 2 of 3",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Try: 'How did that *start*?'",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "spark"
+     },
+     "foot": {
+      "text": "5 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Try · 3 of 3",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Or simply: '*Tell* me more.' Then wait.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "pause"
+     },
+     "foot": {
+      "text": "6 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Why it works",
+     "labelAt": 0.05,
+     "main": {
+      "text": "A follow-up shows you *heard* the first answer.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "nod",
+      "a": "YOU",
+      "b": "THEM"
+     },
+     "foot": {
+      "text": "7 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Over to you",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Do you ask the second question? Yes or not *yet*?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 5
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "YES",
+        "at": -5
+       },
+       {
+        "text": "NOT YET",
+        "at": 0.6
+       }
+      ]
+     },
+     "foot": {
+      "text": "8 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  }
+ ]
+}

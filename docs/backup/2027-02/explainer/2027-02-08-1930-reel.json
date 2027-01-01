@@ -1,0 +1,139 @@
+{
+ "id": "2027-02-08-1930-reel",
+ "brand": "profluency",
+ "duration": 42.12,
+ "voiceover": {
+  "from": "work/vo/2027-02-08-1930-reel.wav",
+  "until": 42.12,
+  "fade": 0.4
+ },
+ "chimes": [
+  40.37
+ ],
+ "stills": [
+  {
+   "t": 10.04,
+   "name": "2027-02-08-1930-reel-f1.jpg"
+  },
+  {
+   "t": 19.08,
+   "name": "2027-02-08-1930-reel-f2.jpg"
+  },
+  {
+   "t": 29.97,
+   "name": "2027-02-08-1930-reel-f3.jpg"
+  },
+  {
+   "t": 41.62,
+   "name": "2027-02-08-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "A question",
+   "end": 10.54,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Which language did you two *meet* in?",
+    "from": 0.3,
+    "to": 3.26
+   },
+   "diagram": {
+    "type": "rooms",
+    "a": "YOU",
+    "b": "THEM",
+    "room": 2.62,
+    "start": 0.1,
+    "end": 5.02
+   }
+  },
+  {
+   "start": 10.54,
+   "num": "02",
+   "label": "The idea",
+   "end": 19.58,
+   "main": {
+    "text": "Couples build a blend of their *own*.",
+    "from": 10.66,
+    "to": 13.62
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "YOUR WAYS",
+      "at": 14.0
+     },
+     {
+      "text": "THEIR WAYS",
+      "at": 15.18
+     },
+     {
+      "text": "A BLEND",
+      "at": 17.03
+     }
+    ]
+   }
+  },
+  {
+   "start": 19.58,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 30.47,
+   "main": {
+    "text": "Your private words are a *language*.",
+    "from": 19.7,
+    "to": 22.58
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "A NICKNAME",
+      "at": 22.16
+     },
+     {
+      "text": "HALF A SENTENCE",
+      "at": 24.43
+     },
+     {
+      "text": "JUST YOU TWO",
+      "at": 27.4
+     }
+    ]
+   }
+  },
+  {
+   "start": 30.47,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Notice the words only you two *use*.",
+      "at": 30.57
+     },
+     {
+      "text": "Ask where each one *came* from.",
+      "at": 35.42
+     },
+     {
+      "text": "Add one new word from their *side*.",
+      "at": 37.66
+     }
+    ],
+    "allAt": 40.27
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 40.27
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

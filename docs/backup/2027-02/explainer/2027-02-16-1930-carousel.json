@@ -1,0 +1,228 @@
+{
+ "kind": "carousel",
+ "id": "2027-02-16-1930-carousel",
+ "brand": "profluency",
+ "slideDuration": 7,
+ "caption": "What to bring when you meet their parents, in five cultures.\n\nIf your partner's family, or a close friend's, comes from another culture, the gift you bring says more than you might expect. A few things worth knowing before you knock.\n\nIn Spain, bring something to share, like pastries or wine, and expect it to be opened straight away. In Germany, flowers come in an odd number and are unwrapped before you hand them over. In Russia, flowers also come in odd numbers, because even numbers are for funerals. In China, a gift may be politely refused two or three times before it's accepted, and a clock is one to avoid. In Japan, give with both hands and skip anything in fours.\n\nWhen in doubt, ask them. It's a lovely question anyway.\n\nWhich rule surprised you most? Name the country.\n\n#meetingtheparents #giftetiquette #interculturalcouples #profluency",
+ "slides": [
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Meeting their parents",
+     "main": {
+      "text": "What to bring when you meet their *parents*, in five cultures.",
+      "from": -1,
+      "to": -1
+     },
+     "diagram": {
+      "type": "door",
+      "draw": -5,
+      "keys": [
+       {
+        "at": 0.8,
+        "open": 1
+       }
+      ]
+     },
+     "foot": {
+      "text": "Swipe"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Spain",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Spain: something to *share*, opened straight away.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "table",
+      "talk": true,
+      "seats": 5
+     },
+     "foot": {
+      "text": "2 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Germany",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Germany: flowers in an odd number, *unwrapped* before you hand them over.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 6
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "ODD NUMBER",
+        "at": -5
+       },
+       {
+        "text": "UNWRAPPED",
+        "at": 0.7
+       }
+      ]
+     },
+     "foot": {
+      "text": "3 / 8"
+     },
+     "mainSize": 64
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Russia",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Russia: an odd number of flowers. Even numbers are for *funerals*.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 6
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "3",
+        "at": -5
+       },
+       {
+        "text": "5",
+        "at": 0.4
+       },
+       {
+        "text": "7",
+        "at": 0.8
+       }
+      ]
+     },
+     "foot": {
+      "text": "4 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "China",
+     "labelAt": 0.05,
+     "main": {
+      "text": "China: expect a polite *refusal* or two. Avoid clocks.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 5
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "NO, THANK YOU",
+        "at": -5
+       },
+       {
+        "text": "THANK YOU",
+        "at": 0.9
+       }
+      ]
+     },
+     "foot": {
+      "text": "5 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Japan",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Japan: give with *both* hands. Avoid anything in fours.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 5
+     },
+     "diagram": {
+      "type": "nod",
+      "a": "YOU",
+      "b": "THEM"
+     },
+     "foot": {
+      "text": "6 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Not sure?",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Not sure? Ask *them*. It's a good question anyway.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 5
+     },
+     "diagram": {
+      "type": "spark"
+     },
+     "foot": {
+      "text": "7 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Over to you",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Which rule *surprised* you most?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 3
+     },
+     "diagram": {
+      "type": "doorway"
+     },
+     "foot": {
+      "text": "8 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  }
+ ]
+}

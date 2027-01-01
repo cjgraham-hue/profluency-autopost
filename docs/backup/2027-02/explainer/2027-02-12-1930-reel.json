@@ -1,0 +1,143 @@
+{
+ "id": "2027-02-12-1930-reel",
+ "brand": "dimemas",
+ "duration": 31.99,
+ "voiceover": {
+  "from": "work/vo/2027-02-12-1930-reel.wav",
+  "until": 31.99,
+  "fade": 0.4
+ },
+ "chimes": [
+  30.24
+ ],
+ "stills": [
+  {
+   "t": 8.04,
+   "name": "2027-02-12-1930-reel-f1.jpg"
+  },
+  {
+   "t": 16.73,
+   "name": "2027-02-12-1930-reel-f2.jpg"
+  },
+  {
+   "t": 24.13,
+   "name": "2027-02-12-1930-reel-f3.jpg"
+  },
+  {
+   "t": 31.49,
+   "name": "2027-02-12-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "La frase · The line",
+   "end": 8.54,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Te echo de *menos*.",
+    "from": 0.3,
+    "to": 1.82
+   },
+   "en": {
+    "text": "I miss you.",
+    "from": 0.65,
+    "to": 2.17
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "TE ECHO DE MENOS",
+      "at": 4.84
+     }
+    ]
+   }
+  },
+  {
+   "start": 8.54,
+   "num": "02",
+   "label": "Dónde · Where",
+   "end": 17.23,
+   "main": {
+    "text": "En Latinoamérica, muchos dicen te *extraño*.",
+    "from": 8.66,
+    "to": 12.18
+   },
+   "en": {
+    "text": "In Latin America, many say te extraño.",
+    "from": 9.01,
+    "to": 12.53
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "ESPAÑA",
+      "at": 9.09
+     },
+     {
+      "text": "LATINOAMÉRICA",
+      "at": 12.3
+     }
+    ]
+   }
+  },
+  {
+   "start": 17.23,
+   "num": "03",
+   "label": "Lo que dice · What it says",
+   "end": 24.63,
+   "main": {
+    "text": "Notar que *falta* alguien.",
+    "from": 17.35,
+    "to": 19.43
+   },
+   "en": {
+    "text": "Noticing someone is missing.",
+    "from": 17.7,
+    "to": 19.78
+   },
+   "diagram": {
+    "type": "table",
+    "start": 17.33,
+    "arrive": 999,
+    "seats": 5
+   }
+  },
+  {
+   "start": 24.63,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "Tengo *ganas* de verte.",
+      "en": "I can't wait to see you.",
+      "at": 24.73
+     },
+     {
+      "text": "¿Cuándo nos *vemos*?",
+      "en": "When will we see each other?",
+      "at": 27.33
+     },
+     {
+      "text": "Cuento los *días*.",
+      "en": "I'm counting the days.",
+      "at": 28.59
+     }
+    ],
+    "allAt": 30.14
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 30.14
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}
