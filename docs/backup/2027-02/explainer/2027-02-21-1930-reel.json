@@ -1,0 +1,132 @@
+{
+ "id": "2027-02-21-1930-reel",
+ "brand": "profluency",
+ "duration": 37.8,
+ "voiceover": {
+  "from": "work/vo/2027-02-21-1930-reel.wav",
+  "until": 37.8,
+  "fade": 0.4
+ },
+ "chimes": [
+  36.05
+ ],
+ "stills": [
+  {
+   "t": 11.76,
+   "name": "2027-02-21-1930-reel-f1.jpg"
+  },
+  {
+   "t": 19.44,
+   "name": "2027-02-21-1930-reel-f2.jpg"
+  },
+  {
+   "t": 27.55,
+   "name": "2027-02-21-1930-reel-f3.jpg"
+  },
+  {
+   "t": 37.3,
+   "name": "2027-02-21-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "A date",
+   "end": 12.26,
+   "labelAt": 0.0,
+   "main": {
+    "text": "21 February: International Mother Language *Day*.",
+    "from": 0.3,
+    "to": 4.22
+   },
+   "mainSize": 72,
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "DHAKA",
+      "at": 5.12
+     },
+     {
+      "text": "1952",
+      "at": 7.14
+     }
+    ]
+   }
+  },
+  {
+   "start": 12.26,
+   "num": "02",
+   "label": "The idea",
+   "end": 19.94,
+   "main": {
+    "text": "Around 7,000 languages are still in *use*.",
+    "from": 12.38,
+    "to": 15.74
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "1999",
+      "at": 13.95
+     },
+     {
+      "text": "7,000 LANGUAGES",
+      "at": 16.25
+     }
+    ]
+   }
+  },
+  {
+   "start": 19.94,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 28.05,
+   "main": {
+    "text": "One of them is part of someone you *love*.",
+    "from": 20.06,
+    "to": 23.42
+   },
+   "diagram": {
+    "type": "rooms",
+    "a": "YOU",
+    "b": "THEM",
+    "room": 23.85,
+    "start": 20.04,
+    "end": 26.25
+   }
+  },
+  {
+   "start": 28.05,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Ask what they called their *grandparents*.",
+      "at": 28.12
+     },
+     {
+      "text": "Ask for the first song they *remember*.",
+      "at": 31.4
+     },
+     {
+      "text": "Ask which word from home they still *use*.",
+      "at": 32.72
+     }
+    ],
+    "allAt": 35.95
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 35.95
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

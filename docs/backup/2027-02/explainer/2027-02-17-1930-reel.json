@@ -1,0 +1,141 @@
+{
+ "id": "2027-02-17-1930-reel",
+ "brand": "dimemas",
+ "duration": 33.25,
+ "voiceover": {
+  "from": "work/vo/2027-02-17-1930-reel.wav",
+  "until": 33.25,
+  "fade": 0.4
+ },
+ "chimes": [
+  31.5
+ ],
+ "stills": [
+  {
+   "t": 7.11,
+   "name": "2027-02-17-1930-reel-f1.jpg"
+  },
+  {
+   "t": 14.23,
+   "name": "2027-02-17-1930-reel-f2.jpg"
+  },
+  {
+   "t": 21.13,
+   "name": "2027-02-17-1930-reel-f3.jpg"
+  },
+  {
+   "t": 32.75,
+   "name": "2027-02-17-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "La palabra · The word",
+   "end": 7.61,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Hay *confianza*.",
+    "from": 0.05,
+    "to": 1.33
+   },
+   "en": {
+    "text": "There's trust between us.",
+    "from": 0.05,
+    "to": 1.33
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "CONFIANZA",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "start": 7.61,
+   "num": "02",
+   "label": "La primera señal · The first sign",
+   "end": 14.73,
+   "main": {
+    "text": "Coge lo que *quieras*.",
+    "from": 7.73,
+    "to": 9.49
+   },
+   "en": {
+    "text": "Help yourself.",
+    "from": 8.08,
+    "to": 9.84
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 7.71,
+    "keys": [
+     {
+      "at": 13.5,
+      "open": 1
+     }
+    ]
+   }
+  },
+  {
+   "start": 14.73,
+   "num": "03",
+   "label": "La segunda · The second",
+   "end": 21.63,
+   "main": {
+    "text": "Te dan el *trapo* de cocina.",
+    "from": 14.85,
+    "to": 17.09
+   },
+   "en": {
+    "text": "They hand you the tea towel.",
+    "from": 15.2,
+    "to": 17.44
+   },
+   "diagram": {
+    "type": "table",
+    "start": 14.83,
+    "arrive": 15.06,
+    "connect": 19.46,
+    "seats": 5
+   }
+  },
+  {
+   "start": 21.63,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "¿Te *ayudo* con los platos?",
+      "en": "Can I help with the plates?",
+      "at": 21.73
+     },
+     {
+      "text": "Estoy como en *casa*.",
+      "en": "I feel at home.",
+      "at": 24.65
+     },
+     {
+      "text": "¡Que hay *confianza*!",
+      "en": "Go ahead, we're close now!",
+      "at": 27.19
+     }
+    ],
+    "allAt": 31.4
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 31.4
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

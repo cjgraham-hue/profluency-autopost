@@ -1,0 +1,147 @@
+{
+ "id": "2027-02-07-1930-reel",
+ "brand": "dimemas",
+ "duration": 34.87,
+ "voiceover": {
+  "from": "work/vo/2027-02-07-1930-reel.wav",
+  "until": 34.87,
+  "fade": 0.4
+ },
+ "chimes": [
+  33.12
+ ],
+ "stills": [
+  {
+   "t": 9.69,
+   "name": "2027-02-07-1930-reel-f1.jpg"
+  },
+  {
+   "t": 18.99,
+   "name": "2027-02-07-1930-reel-f2.jpg"
+  },
+  {
+   "t": 24.71,
+   "name": "2027-02-07-1930-reel-f3.jpg"
+  },
+  {
+   "t": 34.37,
+   "name": "2027-02-07-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "La frase · The line",
+   "end": 10.19,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Me alegro de *verte*.",
+    "from": 0.3,
+    "to": 1.98
+   },
+   "en": {
+    "text": "I'm glad to see you.",
+    "from": 0.65,
+    "to": 2.33
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "ME ALEGRO DE VERTE",
+      "at": 5.9
+     }
+    ]
+   }
+  },
+  {
+   "start": 10.19,
+   "num": "02",
+   "label": "De dónde viene · Where it's from",
+   "end": 19.49,
+   "main": {
+    "text": "Viene de *alegría*.",
+    "from": 10.31,
+    "to": 11.83
+   },
+   "en": {
+    "text": "It comes from joy.",
+    "from": 10.66,
+    "to": 12.18
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "HOLA",
+      "at": 13.78
+     },
+     {
+      "text": "ALEGRÍA",
+      "at": 15.74
+     }
+    ]
+   }
+  },
+  {
+   "start": 19.49,
+   "num": "03",
+   "label": "Cuándo · When",
+   "end": 25.21,
+   "main": {
+    "text": "Para la gente que ya *conoces*.",
+    "from": 19.61,
+    "to": 22.09
+   },
+   "en": {
+    "text": "For people you already know.",
+    "from": 19.96,
+    "to": 22.44
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 19.59,
+    "keys": [
+     {
+      "at": 19.56,
+      "open": 1
+     }
+    ]
+   }
+  },
+  {
+   "start": 25.21,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "Me alegro *mucho* de verte.",
+      "en": "I'm really glad to see you.",
+      "at": 25.29
+     },
+     {
+      "text": "¡Qué *alegría* verte!",
+      "en": "How lovely to see you!",
+      "at": 27.64
+     },
+     {
+      "text": "Y yo a *ti*.",
+      "en": "Same here.",
+      "at": 31.28
+     }
+    ],
+    "allAt": 33.02
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 33.02
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

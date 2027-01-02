@@ -1,0 +1,131 @@
+{
+ "id": "2027-02-05-1930-reel",
+ "brand": "profluency",
+ "duration": 39.1,
+ "voiceover": {
+  "from": "work/vo/2027-02-05-1930-reel.wav",
+  "until": 39.1,
+  "fade": 0.4
+ },
+ "chimes": [
+  37.35
+ ],
+ "stills": [
+  {
+   "t": 10.59,
+   "name": "2027-02-05-1930-reel-f1.jpg"
+  },
+  {
+   "t": 20.73,
+   "name": "2027-02-05-1930-reel-f2.jpg"
+  },
+  {
+   "t": 29.02,
+   "name": "2027-02-05-1930-reel-f3.jpg"
+  },
+  {
+   "t": 38.6,
+   "name": "2027-02-05-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "A question",
+   "end": 11.09,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Five questions about where they *grew* *up*.",
+    "from": 0.3,
+    "to": 3.82
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "THEIR CHILDHOOD",
+      "at": 3.41
+     },
+     {
+      "text": "FIVE QUESTIONS",
+      "at": 8.44
+     }
+    ]
+   }
+  },
+  {
+   "start": 11.09,
+   "num": "02",
+   "label": "The idea",
+   "end": 21.23,
+   "main": {
+    "text": "Start with the *senses*.",
+    "from": 11.21,
+    "to": 13.13
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "A SATURDAY STREET",
+      "at": 14.65
+     },
+     {
+      "text": "A CELEBRATION MEAL",
+      "at": 18.19
+     }
+    ]
+   }
+  },
+  {
+   "start": 21.23,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 29.52,
+   "main": {
+    "text": "Words from home *travel* with you.",
+    "from": 21.35,
+    "to": 24.07
+   },
+   "diagram": {
+    "type": "doors",
+    "a": "HOME",
+    "b": "HERE",
+    "leave": 21.88,
+    "arrive": 26.9,
+    "draw": 21.33
+   }
+  },
+  {
+   "start": 29.52,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Ask where they'd take you *first*.",
+      "at": 29.62
+     },
+     {
+      "text": "Pick a slow *evening*.",
+      "at": 33.95
+     },
+     {
+      "text": "Let the answer run *long*.",
+      "at": 35.48
+     }
+    ],
+    "allAt": 37.25
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 37.25
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

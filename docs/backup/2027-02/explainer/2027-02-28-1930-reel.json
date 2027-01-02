@@ -1,0 +1,134 @@
+{
+ "id": "2027-02-28-1930-reel",
+ "brand": "profluency",
+ "duration": 34.32,
+ "voiceover": {
+  "from": "work/vo/2027-02-28-1930-reel.wav",
+  "until": 34.32,
+  "fade": 0.4
+ },
+ "chimes": [
+  32.57
+ ],
+ "stills": [
+  {
+   "t": 5.74,
+   "name": "2027-02-28-1930-reel-f1.jpg"
+  },
+  {
+   "t": 15.97,
+   "name": "2027-02-28-1930-reel-f2.jpg"
+  },
+  {
+   "t": 26.58,
+   "name": "2027-02-28-1930-reel-f3.jpg"
+  },
+  {
+   "t": 33.82,
+   "name": "2027-02-28-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "This month",
+   "end": 6.24,
+   "labelAt": 0.0,
+   "main": {
+    "text": "One thing you learned about their *culture* this month.",
+    "from": 0.3,
+    "to": 3.9
+   },
+   "mainSize": 72,
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "FEBRUARY",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "start": 6.24,
+   "num": "02",
+   "label": "Two customs",
+   "end": 16.47,
+   "main": {
+    "text": "Flowers unwrapped. A gift refused *twice*.",
+    "from": 6.36,
+    "to": 9.72
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "GERMANY",
+      "at": 6.55
+     },
+     {
+      "text": "CHINA",
+      "at": 11.34
+     }
+    ]
+   }
+  },
+  {
+   "start": 16.47,
+   "num": "03",
+   "label": "Two more",
+   "end": 27.08,
+   "main": {
+    "text": "A kiss on each cheek. A thank you for the *effort*.",
+    "from": 16.59,
+    "to": 20.67
+   },
+   "mainSize": 72,
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "SPAIN",
+      "at": 16.78
+     },
+     {
+      "text": "JAPAN",
+      "at": 20.6
+     }
+    ]
+   }
+  },
+  {
+   "start": 27.08,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Pick one custom and *use* it.",
+      "at": 27.15
+     },
+     {
+      "text": "Ask your partner for one we *missed*.",
+      "at": 29.49
+     },
+     {
+      "text": "Bring it into *March*.",
+      "at": 32.32
+     }
+    ],
+    "allAt": 32.47
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 32.47
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

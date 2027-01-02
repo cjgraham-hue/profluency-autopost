@@ -1,0 +1,147 @@
+{
+ "id": "2027-02-26-1930-reel",
+ "brand": "dimemas",
+ "duration": 35.43,
+ "voiceover": {
+  "from": "work/vo/2027-02-26-1930-reel.wav",
+  "until": 35.43,
+  "fade": 0.4
+ },
+ "chimes": [
+  33.68
+ ],
+ "stills": [
+  {
+   "t": 8.16,
+   "name": "2027-02-26-1930-reel-f1.jpg"
+  },
+  {
+   "t": 16.79,
+   "name": "2027-02-26-1930-reel-f2.jpg"
+  },
+  {
+   "t": 25.39,
+   "name": "2027-02-26-1930-reel-f3.jpg"
+  },
+  {
+   "t": 34.93,
+   "name": "2027-02-26-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "La frase · The line",
+   "end": 8.66,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Dime *más*.",
+    "from": 0.05,
+    "to": 1.25
+   },
+   "en": {
+    "text": "Tell me more.",
+    "from": 0.05,
+    "to": 1.25
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "DIME MÁS",
+      "at": 5.25
+     }
+    ]
+   }
+  },
+  {
+   "start": 8.66,
+   "num": "02",
+   "label": "De dónde viene · Where it's from",
+   "end": 17.29,
+   "main": {
+    "text": "*Dime* viene de decir.",
+    "from": 8.78,
+    "to": 10.54
+   },
+   "en": {
+    "text": "Dime comes from decir, to tell.",
+    "from": 9.13,
+    "to": 10.89
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "DECIR",
+      "at": 9.78
+     },
+     {
+      "text": "MÁS",
+      "at": 12.18
+     }
+    ]
+   }
+  },
+  {
+   "start": 17.29,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "end": 25.89,
+   "main": {
+    "text": "La pregunta más *sencilla*.",
+    "from": 17.41,
+    "to": 19.57
+   },
+   "en": {
+    "text": "The simplest question.",
+    "from": 17.76,
+    "to": 19.92
+   },
+   "diagram": {
+    "type": "door",
+    "draw": 17.39,
+    "keys": [
+     {
+      "at": 21.13,
+      "open": 1
+     }
+    ]
+   }
+  },
+  {
+   "start": 25.89,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "¿Y *qué* pasó?",
+      "en": "And what happened?",
+      "at": 25.96
+     },
+     {
+      "text": "¿En *serio*?",
+      "en": "Really?",
+      "at": 28.22
+     },
+     {
+      "text": "Dime *más*.",
+      "en": "Tell me more.",
+      "at": 32.13
+     }
+    ],
+    "allAt": 33.58
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 33.58
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

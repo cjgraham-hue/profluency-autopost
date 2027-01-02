@@ -1,0 +1,132 @@
+{
+ "id": "2027-02-19-1930-reel",
+ "brand": "profluency",
+ "duration": 38.96,
+ "voiceover": {
+  "from": "work/vo/2027-02-19-1930-reel.wav",
+  "until": 38.96,
+  "fade": 0.4
+ },
+ "chimes": [
+  37.21
+ ],
+ "stills": [
+  {
+   "t": 9.92,
+   "name": "2027-02-19-1930-reel-f1.jpg"
+  },
+  {
+   "t": 20.68,
+   "name": "2027-02-19-1930-reel-f2.jpg"
+  },
+  {
+   "t": 28.95,
+   "name": "2027-02-19-1930-reel-f3.jpg"
+  },
+  {
+   "t": 38.46,
+   "name": "2027-02-19-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "One word",
+   "end": 10.42,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Ask for one word from the language they grew up *hearing*.",
+    "from": 0.3,
+    "to": 4.94
+   },
+   "mainSize": 72,
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "A GRANDMOTHER'S",
+      "at": 6.45
+     },
+     {
+      "text": "THE KITCHEN",
+      "at": 8.3
+     }
+    ]
+   }
+  },
+  {
+   "start": 10.42,
+   "num": "02",
+   "label": "The idea",
+   "end": 21.18,
+   "main": {
+    "text": "A language disappears every two *weeks*.",
+    "from": 10.54,
+    "to": 13.74
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "7,000 LANGUAGES",
+      "at": 15.61
+     },
+     {
+      "text": "ONE EVERY TWO WEEKS",
+      "at": 18.67
+     }
+    ]
+   }
+  },
+  {
+   "start": 21.18,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 29.45,
+   "main": {
+    "text": "A word carries a *person*.",
+    "from": 21.3,
+    "to": 23.38
+   },
+   "diagram": {
+    "type": "doors",
+    "a": "THEIR FAMILY",
+    "b": "YOU",
+    "leave": 24.98,
+    "arrive": 27.29,
+    "draw": 21.28
+   }
+  },
+  {
+   "start": 29.45,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Ask for one word from *home*.",
+      "at": 29.55
+     },
+     {
+      "text": "Ask who used to *say* it.",
+      "at": 32.14
+     },
+     {
+      "text": "Use it back this *week*.",
+      "at": 34.35
+     }
+    ],
+    "allAt": 37.11
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 37.11
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

@@ -1,0 +1,203 @@
+{
+ "kind": "carousel",
+ "id": "2027-02-09-1930-carousel",
+ "brand": "profluency",
+ "slideDuration": 7,
+ "caption": "If your partner or best friend is from abroad, they've probably answered \"Where are you from?\" more times than either of you could count.\n\nIt's a kind question, and it puts someone on a map. Then the talk often stops there, because the real answer takes longer than a drink at a party.\n\nIf you're introducing them to your friends, or you want to ask their friends something better, swipe for four questions that get people talking about home.\n\nThere's a longer piece on this in the ProFluency Journal, at the link in bio.\n\nWhich one would your partner rather be asked?\n\n#conversation #interculturalcouples #conversationstarters #profluency",
+ "slides": [
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Where are you from?",
+     "main": {
+      "text": "Four questions *better* than 'Where are you from?'",
+      "from": -1,
+      "to": -1
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "WHERE ARE YOU FROM?",
+        "at": -5
+       }
+      ]
+     },
+     "foot": {
+      "text": "Swipe"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "A thousand times",
+     "labelAt": 0.05,
+     "main": {
+      "text": "If you love someone from abroad, you've heard them answer it a *thousand* times.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 7
+     },
+     "diagram": {
+      "type": "metronome"
+     },
+     "foot": {
+      "text": "2 / 8"
+     },
+     "mainSize": 64
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Then it stops",
+     "labelAt": 0.05,
+     "main": {
+      "text": "It puts someone on a map. Then the talk *stops*.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 5
+     },
+     "diagram": {
+      "type": "pause"
+     },
+     "foot": {
+      "text": "3 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Try · 1 of 4",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Try: 'What's home *like*?'",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 2
+     },
+     "diagram": {
+      "type": "door",
+      "draw": -5,
+      "keys": [
+       {
+        "at": 0.6,
+        "open": 1
+       }
+      ]
+     },
+     "foot": {
+      "text": "4 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Try · 2 of 4",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Try: 'What do you miss *most* from there?'",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "doors",
+      "draw": -5,
+      "a": "HOME",
+      "b": "HERE",
+      "leave": 0.4,
+      "arrive": 1.8
+     },
+     "foot": {
+      "text": "5 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Try · 3 of 4",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Try: 'What do people get *wrong* about where you grew up?'",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 6
+     },
+     "diagram": {
+      "type": "spark"
+     },
+     "foot": {
+      "text": "6 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Try · 4 of 4",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Try: 'Where do you feel most *like yourself*?'",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "doorway"
+     },
+     "foot": {
+      "text": "7 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Over to you",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Which one would they rather be *asked*?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "nod",
+      "a": "YOU",
+      "b": "THEM"
+     },
+     "foot": {
+      "text": "8 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  }
+ ]
+}

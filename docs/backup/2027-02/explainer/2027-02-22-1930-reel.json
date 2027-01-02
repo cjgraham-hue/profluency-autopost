@@ -1,0 +1,151 @@
+{
+ "id": "2027-02-22-1930-reel",
+ "brand": "dimemas",
+ "duration": 38.31,
+ "voiceover": {
+  "from": "work/vo/2027-02-22-1930-reel.wav",
+  "until": 38.31,
+  "fade": 0.4
+ },
+ "chimes": [
+  36.56
+ ],
+ "stills": [
+  {
+   "t": 3.94,
+   "name": "2027-02-22-1930-reel-f1.jpg"
+  },
+  {
+   "t": 17.23,
+   "name": "2027-02-22-1930-reel-f2.jpg"
+  },
+  {
+   "t": 28.49,
+   "name": "2027-02-22-1930-reel-f3.jpg"
+  },
+  {
+   "t": 37.81,
+   "name": "2027-02-22-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "La idea · The idea",
+   "end": 4.44,
+   "labelAt": 0.0,
+   "main": {
+    "text": "La lengua de *casa*.",
+    "from": 0.3,
+    "to": 1.9
+   },
+   "en": {
+    "text": "The language from home.",
+    "from": 0.65,
+    "to": 2.25
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.1,
+    "arrive": -5,
+    "talk": true,
+    "seats": 5
+   }
+  },
+  {
+   "start": 4.44,
+   "num": "02",
+   "label": "Dónde · Where",
+   "end": 17.73,
+   "main": {
+    "text": "Gallego, catalán, valenciano, *euskera*.",
+    "from": 4.56,
+    "to": 7.76
+   },
+   "en": {
+    "text": "Galician, Catalan, Valencian, Basque.",
+    "from": 4.91,
+    "to": 8.11
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "GALLEGO",
+      "at": 4.73
+     },
+     {
+      "text": "CATALÁN",
+      "at": 5.57
+     },
+     {
+      "text": "VALENCIANO",
+      "at": 6.56
+     },
+     {
+      "text": "EUSKERA",
+      "at": 9.92
+     }
+    ]
+   }
+  },
+  {
+   "start": 17.73,
+   "num": "03",
+   "label": "Por qué importa · Why it matters",
+   "end": 28.99,
+   "main": {
+    "text": "Una lengua que se *hereda*.",
+    "from": 17.85,
+    "to": 20.01
+   },
+   "en": {
+    "text": "A language passed down.",
+    "from": 18.2,
+    "to": 20.36
+   },
+   "diagram": {
+    "type": "doors",
+    "a": "LA ABUELA",
+    "b": "TU PAREJA",
+    "leave": 18.86,
+    "arrive": 20.25,
+    "draw": 17.83
+   }
+  },
+  {
+   "start": 28.99,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "¿Qué lengua se habla en tu *casa*?",
+      "en": "Which language do you speak at home?",
+      "at": 29.06
+     },
+     {
+      "text": "¿Cómo se dice *gracias*?",
+      "en": "How do you say thank you?",
+      "at": 31.91
+     },
+     {
+      "text": "¿Me *enseñas* una palabra?",
+      "en": "Will you teach me a word?",
+      "at": 34.45
+     }
+    ],
+    "allAt": 36.46
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 36.46
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

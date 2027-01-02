@@ -1,0 +1,145 @@
+{
+ "id": "2027-02-03-1930-reel",
+ "brand": "dimemas",
+ "duration": 42.02,
+ "voiceover": {
+  "from": "work/vo/2027-02-03-1930-reel.wav",
+  "until": 42.02,
+  "fade": 0.4
+ },
+ "chimes": [
+  40.27
+ ],
+ "stills": [
+  {
+   "t": 7.22,
+   "name": "2027-02-03-1930-reel-f1.jpg"
+  },
+  {
+   "t": 19.2,
+   "name": "2027-02-03-1930-reel-f2.jpg"
+  },
+  {
+   "t": 27.44,
+   "name": "2027-02-03-1930-reel-f3.jpg"
+  },
+  {
+   "t": 41.52,
+   "name": "2027-02-03-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "Los besos · The kisses",
+   "end": 7.72,
+   "labelAt": 0.0,
+   "main": {
+    "text": "En España, la familia te saluda con *dos* *besos*.",
+    "from": 0.3,
+    "to": 4.3
+   },
+   "mainSize": 72,
+   "en": {
+    "text": "In Spain, the family greets you with two kisses.",
+    "from": 0.65,
+    "to": 4.65
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "DOS BESOS",
+      "at": 4.14
+     }
+    ]
+   }
+  },
+  {
+   "start": 7.72,
+   "num": "02",
+   "label": "Quién · Who",
+   "end": 19.7,
+   "main": {
+    "text": "Deja que empiecen ellos y *déjate* *llevar*.",
+    "from": 7.84,
+    "to": 11.36
+   },
+   "en": {
+    "text": "Let them start and follow their lead.",
+    "from": 8.19,
+    "to": 11.71
+   },
+   "diagram": {
+    "type": "table",
+    "start": 7.82,
+    "arrive": 7.79,
+    "connect": 17.96,
+    "seats": 5
+   }
+  },
+  {
+   "start": 19.7,
+   "num": "03",
+   "label": "Las palabras · The words",
+   "end": 27.94,
+   "main": {
+    "text": "*Encantado* o encantada.",
+    "from": 19.82,
+    "to": 21.74
+   },
+   "en": {
+    "text": "Delighted to meet you.",
+    "from": 20.17,
+    "to": 22.09
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "ENCANTADO",
+      "at": 20.72
+     },
+     {
+      "text": "ENCANTADA",
+      "at": 23.17
+     }
+    ]
+   }
+  },
+  {
+   "start": 27.94,
+   "num": "04",
+   "label": "Prueba estas · Try these",
+   "list": {
+    "top": 410,
+    "gap": 58,
+    "size": 56,
+    "items": [
+     {
+      "text": "Gracias por *invitarme*.",
+      "en": "Thanks for inviting me.",
+      "at": 28.04
+     },
+     {
+      "text": "¡Qué casa tan *bonita*!",
+      "en": "What a lovely home!",
+      "at": 32.96
+     },
+     {
+      "text": "*Encantado* de conoceros.",
+      "en": "Lovely to meet you all.",
+      "at": 35.33
+     }
+    ],
+    "allAt": 40.17
+   },
+   "foot": {
+    "text": "Dime Más · profluency.co.uk",
+    "at": 40.17
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

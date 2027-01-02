@@ -1,0 +1,123 @@
+{
+ "id": "2027-02-15-1930-reel",
+ "brand": "profluency",
+ "duration": 39.28,
+ "voiceover": {
+  "from": "work/vo/2027-02-15-1930-reel.wav",
+  "until": 39.28,
+  "fade": 0.4
+ },
+ "chimes": [
+  37.53
+ ],
+ "stills": [
+  {
+   "t": 10.53,
+   "name": "2027-02-15-1930-reel-f1.jpg"
+  },
+  {
+   "t": 16.44,
+   "name": "2027-02-15-1930-reel-f2.jpg"
+  },
+  {
+   "t": 23.81,
+   "name": "2027-02-15-1930-reel-f3.jpg"
+  },
+  {
+   "t": 38.78,
+   "name": "2027-02-15-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "At the table",
+   "end": 11.03,
+   "labelAt": 0.0,
+   "main": {
+    "text": "For the quiet one at a *loud* table.",
+    "from": 0.3,
+    "to": 3.18
+   },
+   "diagram": {
+    "type": "table",
+    "start": 0.1,
+    "arrive": 0.1,
+    "talk": true,
+    "apart": true,
+    "seats": 5
+   }
+  },
+  {
+   "start": 11.03,
+   "num": "02",
+   "label": "The idea",
+   "end": 16.94,
+   "main": {
+    "text": "You don't have to match the *volume*.",
+    "from": 11.15,
+    "to": 14.11
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "ONE GOOD CONVERSATION",
+      "at": 12.88
+     }
+    ]
+   }
+  },
+  {
+   "start": 16.94,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 24.31,
+   "main": {
+    "text": "Listening is taking *part*.",
+    "from": 17.06,
+    "to": 19.22
+   },
+   "diagram": {
+    "type": "table",
+    "start": -5,
+    "arrive": -5,
+    "talk": true,
+    "apart": true,
+    "seats": 5,
+    "connect": 20.55
+   }
+  },
+  {
+   "start": 24.31,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Sit by one person and ask one *real* question.",
+      "at": 24.38
+     },
+     {
+      "text": "Offer to help in the *kitchen*.",
+      "at": 28.65
+     },
+     {
+      "text": "Step outside for five minutes, then come *back*.",
+      "at": 32.82
+     }
+    ],
+    "allAt": 37.43
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 37.43
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

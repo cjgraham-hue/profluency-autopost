@@ -1,0 +1,234 @@
+{
+ "kind": "carousel",
+ "id": "2027-02-13-1030-carousel",
+ "brand": "profluency",
+ "slideDuration": 7,
+ "caption": "Five questions to ask each other before tomorrow.\n\nForget the reservation for a minute. The conversations couples remember often start with a good question on an ordinary evening. If you're together across two cultures, these ones also open the stories you haven't heard yet.\n\nSwipe for five to ask tonight, at the table or on the sofa.\n\nWhich one are you asking first? Pick a number.\n\n#valentinesday #questionsforcouples #interculturalcouples #profluency",
+ "slides": [
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Five questions",
+     "main": {
+      "text": "Five questions to ask each other *tonight*.",
+      "from": -1,
+      "to": -1
+     },
+     "diagram": {
+      "type": "nod",
+      "a": "YOU",
+      "b": "THEM"
+     },
+     "foot": {
+      "text": "Swipe"
+     },
+     "mainSize": 88
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Question 1",
+     "labelAt": 0.05,
+     "main": {
+      "text": "1. What did love look like in the house you grew *up* in?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 7
+     },
+     "diagram": {
+      "type": "door",
+      "draw": -5,
+      "keys": [
+       {
+        "at": 0.6,
+        "open": 1
+       }
+      ]
+     },
+     "foot": {
+      "text": "2 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Question 2",
+     "labelAt": 0.05,
+     "main": {
+      "text": "2. How did your family show they were *proud* of you?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 6
+     },
+     "diagram": {
+      "type": "spark"
+     },
+     "foot": {
+      "text": "3 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Question 3",
+     "labelAt": 0.05,
+     "main": {
+      "text": "3. Which of my habits seemed strangest to you at *first*?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 6
+     },
+     "diagram": {
+      "type": "rooms",
+      "start": -5,
+      "room": 0.5,
+      "end": 3.0,
+      "a": "YOU",
+      "b": "THEM"
+     },
+     "foot": {
+      "text": "4 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Question 4",
+     "labelAt": 0.05,
+     "main": {
+      "text": "4. What's a tradition from home you'd like us to *keep*?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 6
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "THEIR HOME",
+        "at": -5
+       },
+       {
+        "text": "OURS",
+        "at": 0.7
+       }
+      ]
+     },
+     "foot": {
+      "text": "5 / 8"
+     },
+     "mainSize": 70
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Question 5",
+     "labelAt": 0.05,
+     "main": {
+      "text": "5. When did you first feel at *home* with me?",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 5
+     },
+     "diagram": {
+      "type": "doors",
+      "draw": -5,
+      "a": "HOME",
+      "b": "YOU",
+      "leave": 0.4,
+      "arrive": 1.8
+     },
+     "foot": {
+      "text": "6 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Then listen",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Ask one. Then stay with the *answer*.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "pause"
+     },
+     "foot": {
+      "text": "7 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "start": 0,
+     "label": "Over to you",
+     "labelAt": 0.05,
+     "main": {
+      "text": "Which are you asking first? Pick a *number*.",
+      "from": 0.25,
+      "to": 1.3,
+      "lead": 4
+     },
+     "diagram": {
+      "type": "chips",
+      "items": [
+       {
+        "text": "1",
+        "at": 0.3
+       },
+       {
+        "text": "2",
+        "at": 0.5
+       },
+       {
+        "text": "3",
+        "at": 0.7
+       },
+       {
+        "text": "4",
+        "at": 0.9
+       },
+       {
+        "text": "5",
+        "at": 1.1
+       }
+      ]
+     },
+     "foot": {
+      "text": "8 / 8"
+     },
+     "mainSize": 80
+    }
+   ]
+  }
+ ]
+}

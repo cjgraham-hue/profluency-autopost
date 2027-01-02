@@ -1,0 +1,137 @@
+{
+ "id": "2027-02-10-1930-reel",
+ "brand": "profluency",
+ "duration": 41.47,
+ "voiceover": {
+  "from": "work/vo/2027-02-10-1930-reel.wav",
+  "until": 41.47,
+  "fade": 0.4
+ },
+ "chimes": [
+  39.72
+ ],
+ "stills": [
+  {
+   "t": 10.42,
+   "name": "2027-02-10-1930-reel-f1.jpg"
+  },
+  {
+   "t": 18.06,
+   "name": "2027-02-10-1930-reel-f2.jpg"
+  },
+  {
+   "t": 25.77,
+   "name": "2027-02-10-1930-reel-f3.jpg"
+  },
+  {
+   "t": 40.97,
+   "name": "2027-02-10-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "The family chat",
+   "end": 10.92,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Their family chat is in a language you can't *read* yet.",
+    "from": 0.3,
+    "to": 4.78
+   },
+   "mainSize": 72,
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "40 MESSAGES",
+      "at": 0.3
+     },
+     {
+      "text": "A VOICE NOTE",
+      "at": 3.37
+     }
+    ]
+   }
+  },
+  {
+   "start": 10.92,
+   "num": "02",
+   "label": "The idea",
+   "end": 18.56,
+   "main": {
+    "text": "Ask for the one message that *matters*.",
+    "from": 11.04,
+    "to": 14.16
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "A BIRTHDAY",
+      "at": 16.5
+     },
+     {
+      "text": "A PLAN",
+      "at": 17.2
+     }
+    ]
+   }
+  },
+  {
+   "start": 18.56,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 26.27,
+   "main": {
+    "text": "A heart needs no *grammar*.",
+    "from": 18.68,
+    "to": 20.84
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "REPLY TO PHOTOS",
+      "at": 18.63
+     },
+     {
+      "text": "A HEART",
+      "at": 21.18
+     }
+    ]
+   }
+  },
+  {
+   "start": 26.27,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Learn how they say *congratulations*.",
+      "at": 26.34
+     },
+     {
+      "text": "Learn their word for *goodnight*.",
+      "at": 30.1
+     },
+     {
+      "text": "Send one short line in their *language*.",
+      "at": 32.98
+     }
+    ],
+    "allAt": 39.62
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 39.62
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}

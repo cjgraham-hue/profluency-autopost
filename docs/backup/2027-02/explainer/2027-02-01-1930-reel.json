@@ -1,0 +1,130 @@
+{
+ "id": "2027-02-01-1930-reel",
+ "brand": "profluency",
+ "duration": 46.48,
+ "voiceover": {
+  "from": "work/vo/2027-02-01-1930-reel.wav",
+  "until": 46.48,
+  "fade": 0.4
+ },
+ "chimes": [
+  44.73
+ ],
+ "stills": [
+  {
+   "t": 12.71,
+   "name": "2027-02-01-1930-reel-f1.jpg"
+  },
+  {
+   "t": 25.06,
+   "name": "2027-02-01-1930-reel-f2.jpg"
+  },
+  {
+   "t": 34.92,
+   "name": "2027-02-01-1930-reel-f3.jpg"
+  },
+  {
+   "t": 45.98,
+   "name": "2027-02-01-1930-reel-f4.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "num": "01",
+   "label": "A question",
+   "end": 13.21,
+   "labelAt": 0.0,
+   "main": {
+    "text": "Which language do you two *argue* in?",
+    "from": 0.3,
+    "to": 3.26
+   },
+   "diagram": {
+    "type": "rooms",
+    "a": "YOURS",
+    "b": "THEIRS",
+    "room": 8.5,
+    "start": 0.1,
+    "end": 10.9
+   }
+  },
+  {
+   "start": 13.21,
+   "num": "02",
+   "label": "The idea",
+   "end": 25.56,
+   "main": {
+    "text": "Feelings have a *first* language.",
+    "from": 13.33,
+    "to": 15.97
+   },
+   "diagram": {
+    "type": "chips",
+    "items": [
+     {
+      "text": "ANGER",
+      "at": 21.05
+     },
+     {
+      "text": "SWEARING",
+      "at": 21.66
+     },
+     {
+      "text": "FIRST LANGUAGE",
+      "at": 23.86
+     }
+    ]
+   }
+  },
+  {
+   "start": 25.56,
+   "num": "03",
+   "label": "Why it matters",
+   "end": 35.42,
+   "main": {
+    "text": "A switch can be the feeling *arriving*.",
+    "from": 25.68,
+    "to": 28.8
+   },
+   "diagram": {
+    "type": "doors",
+    "a": "HOME",
+    "b": "SHARED",
+    "leave": 25.97,
+    "arrive": 30.85,
+    "draw": 25.66
+   }
+  },
+  {
+   "start": 35.42,
+   "num": "04",
+   "label": "Three things to try",
+   "list": {
+    "top": 420,
+    "gap": 72,
+    "size": 58,
+    "items": [
+     {
+      "text": "Ask which language they'd *argue* in.",
+      "at": 35.52
+     },
+     {
+      "text": "Ask which one they'd *comfort* you in.",
+      "at": 39.32
+     },
+     {
+      "text": "Watch the film: The language of the *heart*.",
+      "at": 41.59
+     }
+    ],
+    "allAt": 44.63
+   },
+   "foot": {
+    "text": "Every culture starts with a conversation",
+    "at": 44.63
+   }
+  }
+ ],
+ "pad_alone_db": -20
+}
